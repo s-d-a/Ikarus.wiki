@@ -17,7 +17,7 @@
   * *[Funktionen eines Instrumentes](#Funktionen_eines_Instrumentes)*
   * *[Schalter](#Schalter)*
   * *[Lampen](#Lampen)*
-  * *[Accessories](#Accessories)*
+  * *[Accessoires](#Accessoires)*
 6. [Editieren eines vorhandenen Ikarus-Profils](#Editieren_eines_vorhandenen_Ikarus-Profils)
 7. [Bestimmungen für die verwendeten Grafiken](#Bestimmungen_für_die_verwendeten_Grafiken)
 8. [Windows Bildschirmeinstellungen und Ikarus Konfiguration](#Windows_Bildschirmeinstellungen_und_Ikarus_Konfiguration)
@@ -364,7 +364,7 @@ Nun können Sie das Instrument mit der Maus an die gewünschte Position verschie
 Um das Instrument in der Größe zu ändern, positionieren Sie den Mauszeiger über das Instrument und drehen Sie am Mausrad.
 Die Position, Größe und die Rotation des Instrumentes können sie auch bei den jeweiligen Spalten in der Liste Ändern. Die Ansicht wird aber erst nach einem klick auf den „Refresh“ Button aktualisiert.
 
-<a name="Funktionen eines Instrumentes" />
+<a name="Funktionen_eines_Instrumentes" />
 ###Funktionen eines Instrumentes###
 Welche Daten das Instrument anzeigen soll, wird auf den Karteireiter „Intrumentfunction“ eingestellt. 
 Dazu muss vorher das einzustellende Instrument angeklickt werden. Anschließend wird auf dem Karteireiter „Intrumentfunction“ durch einen Klick auf den Button „Add Record“ ein neuer Eintrag erzeugt. Durch bewegen des Sliders sehen Sie auf welche Instrumenten Funktion dieser Eingangswert sich auswirkt.
@@ -426,20 +426,20 @@ Nach einem klick auf den „Refresh“ Button, wird die neue Lampe auf den Panel
 Falls sie einen Fehler gemacht haben, öffnen Sie das Detail-Fenster noch einmal und korrigieren Sie die Einstellungen. Nach einem erneuten „Refresh“ werden die Änderungen dargestellt.
 Die Position, Größe und Rotation der Lampe lässt sich, wie unter Instrumente beschrieben, ändern.
 
-<a name="Accessories" />
-###Accessories###
+<a name="Accessoires" />
+###Accessoires###
 Auf dem Karteireiter „Accessories“ den Button „Add Record“ klicken.
 Bei dem neu erstellten Eintrag in der Liste, auf den Button „Detail“ klicken.
 In dem sich öffnenden Fenster müssen folgende Daten angegeben werden.
-- Panel: Auswahl des Panels auf dem das Accessories angezeigt werden soll.
+- Panel: Auswahl des Panels auf dem das Accessoire angezeigt werden soll.
 - Image: Name der Bilddatei.
-- Pos. X / Pos. Y: Vertikale und horizontale Position des Accessories auf dem Panel, die Koordinaten beschreiben die obere linke Ecke der Lampe. (Optional)
-- Size: Die Größe (Breite), in Pixel, in der das Accessories dargestellt werden soll. (Optional)
+- Pos. X / Pos. Y: Vertikale und horizontale Position des Accessoire auf dem Panel, die Koordinaten beschreiben die obere linke Ecke der Lampe. (Optional)
+- Size: Die Größe (Breite), in Pixel, in der das Accessoire dargestellt werden soll. (Optional)
 Alle mit Optional gekennzeichneten Einstellungen können auch später erfolgen.
 Mit einem klick auf den Button „Transfer“ werden die Einstellungen in die Liste übernommen.
-Nach einem klick auf den „Refresh“ Button, wird das neue Accessories auf den Panel angezeigt.
+Nach einem klick auf den „Refresh“ Button, wird das neue Accessoire auf den Panel angezeigt.
 Falls sie einen Fehler gemacht haben, öffnen Sie das Detail-Fenster noch einmal und korrigieren Sie die Einstellungen. Nach einem erneuten „Refresh“ werden die Änderungen dargestellt.
-Die Position, Größe und Rotation des Accessories lässt sich, wie unter Instrumente beschrieben, ändern.
+Die Position, Größe und Rotation des Accessoire lässt sich, wie unter Instrumente beschrieben, ändern.
 
 <a name="Editieren_eines_vorhandenen_Ikarus-Profils" />
 ##Editieren eines vorhandenen Ikarus-Profils##
