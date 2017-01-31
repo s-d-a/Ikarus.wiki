@@ -29,7 +29,7 @@ Ikarus ist eine Software um Virtuelle Cockpits für den Flugsimulator DCS World 
 Dafür werden über 200 Instrumente verschiedener Flugzeuge und Helikopter bereitgestellt.
 Zusätzlich gibt es noch unterschiedliche Arten von Schaltern, um über das Virtuelle Cockpit mit dem Simulator zu kommunizieren.
 
-<a name="Download und Einrichten" />
+<a name="Download_und_Einrichten" />
 ##Download und Einrichten##
 
 Die neueste Version von Ikarus finden Sie auf unser GitHub Seite unter https://github.com/s-d-a/Ikarus/archive/master.zip
