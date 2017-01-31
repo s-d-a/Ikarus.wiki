@@ -162,18 +162,31 @@ Für alle durch das DCS ExportScript unterstütze Module gibt es eine passende D
 
 Es gibt verschiedene Typen von Tastern, Schaltern und Drehregler die alle für unterschiedliche Funktionen vorgesehen sind.
 
-Button: Ein Taster mit einer mittigen Schaltfläche. Dieser Taster sendet bei einem klick einen Wert.
-Button mit Off Wert: Ein Taster ähnlich dem Button. Dieser Taster sendet aber nach dem klick noch einen Off Wert.
-ButtonOffOn: Ein Druckschalter der in der jeweiligen Position verbleibt.
-SwitchOffOn: On-Off Kippschalter mit je eine Schaltfläche für den On und Off Bereich.
-SwitchOnOffOn: On-Off-On Kippschalter mit zwei Schaltflächen über die man in die jeweilige ON Stellung oder wieder zurück in die Off Stellung wechselt.
-SwitchOff_On: (On)-Off Kipptaster mit je eine Schaltfläche für den On und Off Bereich. Nach dem aktivieren der On Stellung, springt der Schalter selbstständig in die Off Stellung.
-SwitchOn_OffOn: (On)-Off-On Kippschalter mit zwei Schaltflächen über die man in die jeweilige ON Stellung oder wieder zurück in die Off Stellung wechselt. Die in Klammern gefasste On Stellung ist eine Tastfunktion, der Schalter springt nach aktivieren selbständig in die Off Stellung.
-SwitchOn_Off_On: (On)-Off-(On) Kipptaster mit zwei Schaltflächen über die man die jeweilige ON Stellung aktiviert, anschließend springt der Schalter wieder zurück in die Off Stellung.
-MultiSwitch: Ein Drehschalter/Stuffenschalter der mehre Schaltpostionen einnehmen kann. Die Anzahl der Schaltpositionen und der jeweilige Drehwinkel wird über die Werte in der Input und Output Spalte vorgegeben, z.B. Input: 0.0,0.1,0.2,0.3,0.4 - Output: 0,45,90,135,180 – Es gibt 5 Schaltpositionen mit den 5 zu sendenden Werten  0.0,0.1,0.2,0.3 oder 0.4 , definiert in der Input Spalte. In der Output Spalte sind den 5 Schaltpositionen der Drehwinkel der Grafik zugeordnet, wobei 0 Grad bedeutet, das die Grafik nicht gedreht wird. Es ist wichtig, das die Anzahl der Werte in der Input und Output Spalte übereinstimmt. Die Schaltflächen zum vor und zurück schalten des Drehschalters befinden sich immer links und rechts der Mitte, da nur die Grafik gedreht wird.
-Rotary: Ein Drehregler, z.B. ein Volumen Regler eines Funkgerätes. Auch hier wird über die Input und Output Spalte definiert welche Werte der Drehregler sendet und wie sich die Grafik dabei verhält. Z.B. Input: 0.0,1.0,0.05 – Output: 0.0,360 – Der Drehregler sendet Werte zwischen 0.0 und 1.0 die bei jedem klick 0.05 hoch oder runter gerechnet werden. Dabei dreht sich die Grafik des Drehreglers bis zu 360 Grad.  Die Schaltflächen zum vor und zurück stellen des Drehreglers befinden sich immer links und rechts der Mitte.
-SwitchPanelOffOn: Dieser Schalter verhält sich wie ein SwitchOffOn Schalter, blendet aber je nach Schalterstellung das angegebene Panel ein oder aus. In der Input Spalte wird die ID des anzuzeigenden Panels angegeben. Die Output Spalte bleibt dabei leer.
-ButtonPanelOffOn: Dieser Taster verhält sich wie ein ButtonOffOn, blendet aber das angegebene Panel ein oder aus. In der Input Spalte wird die ID des anzuzeigenden Panels angegeben. Die Output Spalte bleibt dabei leer.
+*Button:* Ein Taster mit einer mittigen Schaltfläche. Dieser Taster sendet bei einem klic
+
+*ButtonWithRelease:* Ein Taster ähnlich dem Button. Dieser Taster sendet aber nach dem klick noch einen Wert für das wieder loslassen.
+
+*ButtonWithRepeat:* Ein Taster ähnlich dem Button. Dieser Taster sendet wiederholt einen Wert solange er gedrückt wird.
+
+*ButtonOffOn:* Ein Druckschalter der in der jeweiligen Position verbleibt.
+
+*SwitchOffOn:* On-Off Kippschalter mit je eine Schaltfläche für den On und Off Bereich.
+
+*SwitchOnOffOn:* On-Off-On Kippschalter mit zwei Schaltflächen über die man in die jeweilige ON Stellung oder wieder zurück in die Off Stellung wechselt.
+
+*SwitchOff_On:* (On)-Off Kipptaster mit je eine Schaltfläche für den On und Off Bereich. Nach dem aktivieren der On Stellung, springt der Schalter selbstständig in die Off Stellung.
+
+*SwitchOn_OffOn:* (On)-Off-On Kippschalter mit zwei Schaltflächen über die man in die jeweilige ON Stellung oder wieder zurück in die Off Stellung wechselt. Die in Klammern gefasste On Stellung ist eine Tastfunktion, der Schalter springt nach aktivieren selbständig in die Off Stellung.
+
+*SwitchOn_Off_On:* (On)-Off-(On) Kipptaster mit zwei Schaltflächen über die man die jeweilige ON Stellung aktiviert, anschließend springt der Schalter wieder zurück in die Off Stellung.
+
+*MultiSwitch:* Ein Drehschalter/Stuffenschalter der mehre Schaltpostionen einnehmen kann. Die Anzahl der Schaltpositionen und der jeweilige Drehwinkel wird über die Werte in der Input und Output Spalte vorgegeben, z.B. Input: 0.0,0.1,0.2,0.3,0.4 - Output: 0,45,90,135,180 – Es gibt 5 Schaltpositionen mit den 5 zu sendenden Werten  0.0,0.1,0.2,0.3 oder 0.4 , definiert in der Input Spalte. In der Output Spalte sind den 5 Schaltpositionen der Drehwinkel der Grafik zugeordnet, wobei 0 Grad bedeutet, das die Grafik nicht gedreht wird. Es ist wichtig, das die Anzahl der Werte in der Input und Output Spalte übereinstimmt. Die Schaltflächen zum vor und zurück schalten des Drehschalters befinden sich immer links und rechts der Mitte, da nur die Grafik gedreht wird.
+
+*Rotary:* Ein Drehregler, z.B. ein Volumen Regler eines Funkgerätes. Auch hier wird über die Input und Output Spalte definiert welche Werte der Drehregler sendet und wie sich die Grafik dabei verhält. Z.B. Input: 0.0,1.0,0.05 – Output: 0.0,360 – Der Drehregler sendet Werte zwischen 0.0 und 1.0 die bei jedem klick 0.05 hoch oder runter gerechnet werden. Dabei dreht sich die Grafik des Drehreglers bis zu 360 Grad.  Die Schaltflächen zum vor und zurück stellen des Drehreglers befinden sich immer links und rechts der Mitte.
+
+*SwitchPanelOffOn:* Dieser Schalter verhält sich wie ein SwitchOffOn Schalter, blendet aber je nach Schalterstellung das angegebene Panel ein oder aus. In der Input Spalte wird die ID des anzuzeigenden Panels angegeben. Die Output Spalte bleibt dabei leer.
+
+*ButtonPanelOffOn:* Dieser Taster verhält sich wie ein ButtonOffOn, blendet aber das angegebene Panel ein oder aus. In der Input Spalte wird die ID des anzuzeigenden Panels angegeben. Die Output Spalte bleibt dabei leer.
 
 <a name="Lamps" />
 ###Lamps###
