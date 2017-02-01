@@ -50,13 +50,13 @@ Am besten nutzen Sie unser DCS ExportScript, das Sie auf unsere GitHub Seite fin
 ##Ikarus Übersicht##
 
 Das Ikarus Hauptfenster ist grob in drei Teile aufgeteilt.
-Ganz oben ist der Karteireiter-Bereich, zum umschalten zwischen den einzelnen Bereichen.
+Ganz oben ist der Karteireiter-Bereich, zum Umschalten zwischen den einzelnen Bereichen.
 Es gibt hier die Karteireiter „Instruments“, „Intrumentfunction“, „Switches“, „Lamps“, „Accessories“, „Configuration“ und „Log“.
 Darunter befindet sich der eigentliche Konfigurationsbereich, des jeweiligen Karteireiters.
 Ganz unten befindest sich der Bereich für die Buttons.
 Hier gibt es die Buttons „Add Record“, „Delete Record“, „Capture“, „Exit“, „Show/Close Cockpit“, „Load“ und „Save“.
 
-Die Buttons „Add Record“ und „Delete Record“ dienen zum Erzeugen und entfernen von neuen Einträgen (für Instrumenten, Instrumentenfunktion, Schaltern, Lampen und Zubehör) auf den angezeigten Karteireiter-Bereich.
+Die Buttons „Add Record“ und „Delete Record“ dienen zum Erzeugen und Entfernen von neuen Einträgen (für Instrumenten, Instrumentenfunktion, Schaltern, Lampen und Zubehör) auf den angezeigten Karteireiter-Bereich.
 Der Button „Capture“ erzeugt einen Screenshot von Ikarus.
 Mit dem Button „Exit“ wird Ikarus beendet.
 Der  Button „Show Cockpit“ zeigt das Cockpit-Panel des geladenen Profils an, dabei ändert sich die Bezeichnung des Buttons zu „Close Cockpit“. Bei einem Klick auf dem Button „Close Cockpit“ wird das Cockpit-Panel wieder geschlossen.
@@ -69,11 +69,11 @@ Die einzelnen Karteireiter und ihre Funktionen.
 ###Instruments###
 
 Unter dem Karteireiter „Instrumentes“ werden alle vorhandenen Instrumente des Profils aufgelistet.
-Hier kann man über den Button „Add Record“ auch ein neues Instrument anlegen und nach dem markieren eines Eintrages diesen durch den Button „Delete Record“ löschen.
+Hier kann man über den Button „Add Record“ auch ein neues Instrument anlegen und nach dem Markieren eines Eintrages diesen durch den Button „Delete Record“ löschen.
 
 Die Liste der Instrumente beinhaltet folgende Spalten.
 
-Ohne Namen: Für den Button „Detail“ zum definieren des Instrumentes.
+Ohne Namen: Für den Button „Detail“ zum Definieren des Instrumentes.
 ID: Eindeutige ID der angelegten Instrumente.
 Panel: ID des Panels auf dem das Instrument dargestellt werden soll.
 Name: Benennung des Instrumentes.
@@ -97,7 +97,7 @@ Rotate: Die Rotation, in Grad, des Instrumentes.
 Image for Frame/Image for Glass: Name der jeweiligen Bilddatei. 
 
 Nach einem Klick auf dem Ordnersymbol, öffnet sich ein Dateidialog zum Auswählen der Bilddatei.
-Button Transfer: Zum übernehmen der Einstellungen in die Übersicht.
+Button Transfer: Zum Übernehmen der Einstellungen in die Übersicht.
 
 <a name="Instrumentfunctions" />
 ###Instrumentfunctions###
@@ -112,13 +112,13 @@ Name: Bezeichnung/Beschreibung des Eingangswertes.
 DCS ID: Export ID aus dem DCS ExportScript. Siehe dazu das passende Script des Moduls.
 Asci: Angabe ob die empfangenen Werte als ASCI Zeichen zu interpretieren und darzustellen sind, z.B. für Displays.
 Input: Beschreibung des Input Wertes, z.B. Wertebereich von 0.0 bis 1.0 (0.0,1.0) (Default-Wert) oder -1.0 bis 1.0 (-1.0,1.0), siehe dazu die Angaben im passenden Export Script. Handelt es sich bei diesem Eingangswert um einen ASCI Wert, dann kann hier die Farbe des Textes angegeben werden, z.B. RGB-Werte (149,226,149) für ein helles Grün.
-Output: Beschreibung des Output Wertes, z.B. Angezeigter Wert von 0 bis 10 (0,10) (Default-Wert) oder -180 bis 180 (-180,180). Bei einem ASCI wert bleibt diese Spalte frei.
+Output: Beschreibung des Output Wertes, z.B. Angezeigter Wert von 0 bis 10 (0,10) (Default-Wert) oder -180 bis 180 (-180,180). Bei einem ASCI Wert bleibt diese Spalte frei.
 Test: Befindet sich Ikarus in dem „Editor Mode“ (Karteireiter Configuration), kann hier durch bewegen des Sliders die Instrumentenfunktion für den Eingangswert getestet werden. Damit ist es z.B. möglich festzustellen auf welchen Zeiger sich der Eintrag auswirkt.
 
 <a name="Switch" />
 ###Switch###
 
-Unter dem Karteireiter „Switch“ werden die Schalter, Taster und Drehregler angezeigt. Hier kann man über den Button „Add Record“ auch einen neuen Schalter anlegen und nach dem markieren eines Eintrages diesen durch den Button „Delete Record“ löschen.
+Unter dem Karteireiter „Switch“ werden die Schalter, Taster und Drehregler angezeigt. Hier kann man über den Button „Add Record“ auch einen neuen Schalter anlegen und nach dem Markieren eines Eintrages diesen durch den Button „Delete Record“ löschen.
 
 Die „Switch“ Liste beinhaltet folgende Spalten.
 
@@ -162,9 +162,9 @@ Für alle durch das DCS ExportScript unterstütze Module gibt es eine passende D
 
 Es gibt verschiedene Typen von Tastern, Schaltern und Drehregler die alle für unterschiedliche Funktionen vorgesehen sind.
 
-*Button:* Ein Taster mit einer mittigen Schaltfläche. Dieser Taster sendet bei einem klic
+*Button:* Ein Taster mit einer mittigen Schaltfläche. Dieser Taster sendet bei einem Klick.
 
-*ButtonWithRelease:* Ein Taster ähnlich dem Button. Dieser Taster sendet aber nach dem klick noch einen Wert für das wieder loslassen.
+*ButtonWithRelease:* Ein Taster ähnlich dem Button. Dieser Taster sendet aber nach dem Klick noch einen Wert für das wieder loslassen.
 
 *ButtonWithRepeat:* Ein Taster ähnlich dem Button. Dieser Taster sendet wiederholt einen Wert solange er gedrückt wird.
 
@@ -176,13 +176,13 @@ Es gibt verschiedene Typen von Tastern, Schaltern und Drehregler die alle für u
 
 *SwitchOff_On:* (On)-Off Kipptaster mit je eine Schaltfläche für den On und Off Bereich. Nach dem aktivieren der On Stellung, springt der Schalter selbstständig in die Off Stellung.
 
-*SwitchOn_OffOn:* (On)-Off-On Kippschalter mit zwei Schaltflächen über die man in die jeweilige ON Stellung oder wieder zurück in die Off Stellung wechselt. Die in Klammern gefasste On Stellung ist eine Tastfunktion, der Schalter springt nach aktivieren selbständig in die Off Stellung.
+*SwitchOn_OffOn:* (On)-Off-On Kippschalter mit zwei Schaltflächen über die man in die jeweilige ON Stellung oder wieder zurück in die Off Stellung wechselt. Die in Klammern gefasste On Stellung ist eine Tastfunktion. Der Schalter springt nach dem Aktivieren selbständig in die Off Stellung zurück.
 
-*SwitchOn_Off_On:* (On)-Off-(On) Kipptaster mit zwei Schaltflächen über die man die jeweilige ON Stellung aktiviert, anschließend springt der Schalter wieder zurück in die Off Stellung.
+*SwitchOn_Off_On:* (On)-Off-(On) Kipptaster mit zwei Schaltflächen über die man die jeweilige ON Stellung aktiviert. Anschließend springt der Schalter wieder zurück in die Off Stellung.
 
-*MultiSwitch:* Ein Drehschalter/Stuffenschalter der mehre Schaltpostionen einnehmen kann. Die Anzahl der Schaltpositionen und der jeweilige Drehwinkel wird über die Werte in der Input und Output Spalte vorgegeben, z.B. Input: 0.0,0.1,0.2,0.3,0.4 - Output: 0,45,90,135,180 – Es gibt 5 Schaltpositionen mit den 5 zu sendenden Werten  0.0,0.1,0.2,0.3 oder 0.4 , definiert in der Input Spalte. In der Output Spalte sind den 5 Schaltpositionen der Drehwinkel der Grafik zugeordnet, wobei 0 Grad bedeutet, das die Grafik nicht gedreht wird. Es ist wichtig, das die Anzahl der Werte in der Input und Output Spalte übereinstimmt. Die Schaltflächen zum vor und zurück schalten des Drehschalters befinden sich immer links und rechts der Mitte, da nur die Grafik gedreht wird.
+*MultiSwitch:* Ein Drehschalter/Stuffenschalter der mehre Schaltpostionen einnehmen kann. Die Anzahl der Schaltpositionen und der jeweilige Drehwinkel wird über die Werte in der Input und Output Spalte vorgegeben, z.B. Input: 0.0,0.1,0.2,0.3,0.4 - Output: 0,45,90,135,180 – Es gibt 5 Schaltpositionen mit den 5 zu sendenden Werten  0.0,0.1,0.2,0.3 oder 0.4 , definiert in der Input Spalte. In der Output Spalte sind den 5 Schaltpositionen der Drehwinkel der Grafik zugeordnet, wobei 0 Grad bedeutet, das die Grafik nicht gedreht wird. Es ist wichtig, dass die Anzahl der Werte in der Input und Output Spalte übereinstimmt. Die Schaltflächen zum Vor- und Zurückschalten des Drehschalters befinden sich immer links und rechts der Mitte, da nur die Grafik gedreht wird.
 
-*Rotary:* Ein Drehregler, z.B. ein Volumen Regler eines Funkgerätes. Auch hier wird über die Input und Output Spalte definiert welche Werte der Drehregler sendet und wie sich die Grafik dabei verhält. Z.B. Input: 0.0,1.0,0.05 – Output: 0.0,360 – Der Drehregler sendet Werte zwischen 0.0 und 1.0 die bei jedem klick 0.05 hoch oder runter gerechnet werden. Dabei dreht sich die Grafik des Drehreglers bis zu 360 Grad.  Die Schaltflächen zum vor und zurück stellen des Drehreglers befinden sich immer links und rechts der Mitte.
+*Rotary:* Ein Drehregler, z.B. ein Volumen Regler eines Funkgerätes. Auch hier wird über die Input und Output Spalte definiert welche Werte der Drehregler sendet und wie sich die Grafik dabei verhält. Z.B. Input: 0.0,1.0,0.05 – Output: 0.0,360 – Der Drehregler sendet Werte zwischen 0.0 und 1.0 die bei jedem Klick 0.05 hoch oder runter gerechnet werden. Dabei dreht sich die Grafik des Drehreglers bis zu 360 Grad.  Die Schaltflächen zum Vor- und Zurückstellen des Drehreglers befinden sich immer links und rechts der Mitte.
 
 *SwitchPanelOffOn:* Dieser Schalter verhält sich wie ein SwitchOffOn Schalter, blendet aber je nach Schalterstellung das angegebene Panel ein oder aus. In der Input Spalte wird die ID des anzuzeigenden Panels angegeben. Die Output Spalte bleibt dabei leer.
 
@@ -195,7 +195,7 @@ Unter dem Karteireiter „Lamps“ werden die Lampen angezeigt. Hier kann man ü
 
 Die Liste der „Lamps“ beinhaltet folgende Spalten.
 
-Ohne Namen: Für den Button „Detail“ zum definieren der Lampe.
+Ohne Namen: Für den Button „Detail“ zum Definieren der Lampe.
 ID: Eindeutige ID der angelegten Lampen.
 Panel: ID des Panels auf dem die Lampe dargestellt werden soll.
 Function: Beschreibung der Lampenfunktion.
@@ -217,8 +217,8 @@ Image OFF: Name der Bilddatei, die den Aus Modus darstellt.
 Pos. X / Pos. Y: Vertikale und horizontale Position der Lampe auf dem Panel, die Koordinaten beschreiben die obere linke Ecke der Lampe.
 Size: Die Größe (Breite), in Pixel, in der die Lampe dargestellt werden soll.
 
-Nach einem klick auf dem Ordnersymbol, öffnet sich ein Dateidialog zum auswählen der Bilddatei.
-Button Transfer: Zum übernehmen der Einstellungen in die Übersicht.
+Nach einem Klick auf dem Ordnersymbol, öffnet sich ein Dateidialog zum Auswählen der Bilddatei.
+Button Transfer: Zum Übernehmen der Einstellungen in die Übersicht.
 
 
 >**Achtung**:
@@ -255,7 +255,7 @@ Size: Die Größe, in Pixel, in der das Accessoire dargestellt werden soll.
 Rotate: Die Rotation, in Grad, des Accessoire
 Image: Name der Bilddatei des Accessoire. 
 
-Nach einem klick auf dem Ordnersymbol, öffnet sich ein Dateidialog zum auswählen der Bilddatei.
+Nach einem Klick auf dem Ordnersymbol, öffnet sich ein Dateidialog zum auswählen der Bilddatei.
 Button Transfer: Zum übernehmen der Einstellungen in die Übersicht.
 
 <a name="Configuration" />
@@ -277,7 +277,7 @@ Gauges Backlight: Aktiviert die Nacht-Ansicht des Profils, dazu sollte bei den P
 Editor Mode: Aktiviert den Editor Mode von Ikarus, dazu später mehr.
 Log Details: Aktiviert das detaillierte Aufzeichnen der Eingangswerte und ihrer Verarbeitung.
 Log Switches only: Aktiviert das detaillierte Aufzeichnen der Ausgangswerte für die Schalter.
-Button „New Profil“: Erzeugt ein neues leeres Profil.
+Button „New Profil“: Erzeugt ein neues, leeres Profil.
 
 In der Übersicht der „Cockpit Panels“ werden die Panels für das Profil aufgelistet. Hier kann über den Button „Add Record“ ein neues Panel angelegt und nach dem markieren eines Eintrages diesen durch den Button „Delete Record“ gelöscht werden.
 
@@ -304,8 +304,8 @@ Width/Height: Die Größe (Breite und Höhe) der Panels, in Pixel.
 Background Day: Name der Bilddatei, für den Normalen Hintergrund des Panels.
 Background Night: Name der Bilddatei, für den Nacht-Ansicht Hintergrund des Panels.
 
-Nach einem klick auf dem Ordnersymbol, öffnet sich ein Dateidialog zum auswählen der Bilddatei.
-Button Transfer: Zum übernehmen der Einstellungen in die Übersicht.
+Nach einem Klick auf dem Ordnersymbol, öffnet sich ein Dateidialog zum Auswählen der Bilddatei.
+Button Transfer: Zum Übernehmen der Einstellungen in die Übersicht.
 
 
 >**Achtung**:
@@ -322,7 +322,7 @@ Dazu muss einfach der Button „Copy to clipboard“ gedrückt werden und dann d
 Der Button „Refresh“ aktualisiert die Log Ansicht.
 
 >**Achtung**:
-Das Loggen sollte nur im Fehlerfall und zur Analyse kurzzeitig aktiviert werden, ansonsten können große Datenmengen generiert werden die zu einer hohen Speicherauslastung führen.
+Das Loggen sollte nur im Fehlerfall und zur Analyse kurzzeitig aktiviert werden, ansonsten können große Datenmengen generiert werden, die zu einer hohen Speicherauslastung führen.
 
 
 <a name="Beschreibung_des_Editor_Mode" />
@@ -331,10 +331,10 @@ Das Loggen sollte nur im Fehlerfall und zur Analyse kurzzeitig aktiviert werden,
 Wenn der Editor Mode aktiviert ist, wird im unteren Bereich des Ikarus Hauptfensters der zusätzliche Button „Refresh“ angezeigt.
 Dieser Button dient dazu die Ansicht des Cockpit-Panels zu aktualisieren.
 
-Im Editor Mode ist es möglich alle Objekte (Instrumente, Schalter, Lampen und Accessoire) mit der Maus zu positionieren, dazu muss das Objekt mit der linken Maustaste angeklickt und dann mit gedrückter Taste verschoben werden. Zusätzlich ist es möglich das Objekt in der Größe zu skalieren, dazu muss die Maus über das Objekt positioniert und am Mausrad gedreht werden.
+Im Editor Mode ist es möglich alle Objekte (Instrumente, Schalter, Lampen und Accessoire) mit der Maus zu positionieren, dazu muss das Objekt mit der linken Maustaste angeklickt und dann mit gedrückter Taste verschoben werden. Zusätzlich ist es möglich, das Objekt in der Größe zu skalieren, dazu muss die Maus über das Objekt positioniert und am Mausrad gedreht werden.
 
 Bei Schaltern und Lampen wird jeweils ein Orangefarbener Rahmen um das Objekt gezeichnet, damit bei Transparenten Grafiken die Positionierung erleichtert wird.
-Bei Schaltern wird zusätzlich, je nach Typ, ein oder zwei rot umrahmte Flächen eingezeichnet. Diese Bereiche stellen die Fläche dar, die für das Klick-Ereignis, zum Betätigen des Schalters, zuständig sind. Es ist darauf zu achten, das sich die Roten Flächen bei benachbarten Schaltern nicht überdecken. Ansonsten könnte es schwierig werden den Schalter zu betätigen.
+Bei Schaltern wird zusätzlich, je nach Typ, ein oder zwei rot umrahmte Flächen eingezeichnet. Diese Bereiche stellen die Fläche dar, die für das Klick-Ereignis, zum Betätigen des Schalters, zuständig sind. Es ist darauf zu achten, das sich die roten Flächen bei benachbarten Schaltern nicht überdecken. Ansonsten könnte es schwierig werden den Schalter zu betätigen.
 Schalter lassen sich nur verschieben, wenn der Mausklick innerhalb des Orangefarbenen Bereiches erfolgt.
 
 >**Achtung**:
@@ -388,7 +388,7 @@ Dazu folgendes Beispiel: A-10C Variometer (VVI), das Instrument hat eine positiv
 Im A-10C.lua ExportScript ist zu diesem Instrument folgendes vermerkt: 
 `[12] = "%.4f", -- Variometer (VVI) {-1.0, -0.5, -0.29, 0.29, 0.5, 1.0} {-6000, -2000, -1000, 1000, 2000, 6000}`
 
-Uns interessieren die Angaben in den geschweiften Klammern. Der erste Klammernblock gibt die Input Werte an und der zweite Klammernblock das was angezeigt werden soll. Der Inhalt des ersten Klammernblock kann so in die Input Spalte übernommen werden und muss nur in der Mitte um eine 0 erweitert werden. Für die Output Spalte wird es ein wenig komplizierter. Hier sollte man sich ein Screenshot des Instruments erzeugen und diesen in einen Grafikprogramm laden. Dann muss mit einer Winkelmessfunktion ausgemessen werden wie groß der Winkel zwischen der 0 Stellung und 1000 ist, dieser Wert wird dann zu dem entsprechenden Input Wert in der Output Spalte geschrieben. Das ausmessen muss für alle Werte erfolgen und immer den Winkel von der 0 Stellung aus angeben. Zum Schluss sollte folgendes in der Input und Output Spalte stehen.
+Uns interessieren die Angaben in den geschweiften Klammern. Der erste Klammernblock gibt die Input Werte an und der zweite Klammernblock das was angezeigt werden soll. Der Inhalt des ersten Klammernblock kann so in die Input Spalte übernommen werden und muss nur in der Mitte um eine 0 erweitert werden. Für die Output Spalte wird es ein wenig komplizierter. Hier sollte man sich ein Screenshot des Instruments erzeugen und diesen in einen Grafikprogramm laden. Dann muss mit einer Winkelmessfunktion ausgemessen werden wie groß der Winkel zwischen der 0 Stellung und 1000 ist, dieser Wert wird dann zu dem entsprechenden Input Wert in der Output Spalte geschrieben. Das Ausmessen muss für alle Werte erfolgen und immer den Winkel von der 0 Stellung aus angeben. Zum Schluss sollte folgendes in der Input und Output Spalte stehen.
 Input: -1.0, -0.5, -0.29, 0, 0.29, 0.5, 1.0
 Output: -170, -85, -50, 0, 50, 85, 170
 Die Anzahl der Werte in der Input und Output Spalte müssen immer übereinstimmen.
