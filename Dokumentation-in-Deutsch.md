@@ -446,11 +446,11 @@ Bei dem neu erstellten Eintrag in der Liste, auf den Button „Detail“ klicken
 In dem sich öffnenden Fenster müssen folgende Daten angegeben werden.
 - Panel: Auswahl des Panels auf dem das Accessoire angezeigt werden soll.
 - Image: Name der Bilddatei.
-- Pos. X / Pos. Y: Vertikale und horizontale Position des Accessoire auf dem Panel, die Koordinaten beschreiben die obere linke Ecke der Lampe. (Optional)
+- Pos. X / Pos. Y: Vertikale und horizontale Position des Accessoire auf dem Panel. Die Koordinaten beschreiben die obere linke Ecke der Lampe. (Optional)
 - Size: Die Größe (Breite), in Pixel, in der das Accessoire dargestellt werden soll. (Optional)
 Alle mit Optional gekennzeichneten Einstellungen können auch später erfolgen.
 Mit einem klick auf den Button „Transfer“ werden die Einstellungen in die Liste übernommen.
-Nach einem klick auf den „Refresh“ Button, wird das neue Accessoire auf den Panel angezeigt.
+Nach einem Klick auf den „Refresh“ Button, wird das neue Accessoire auf den Panel angezeigt.
 Falls sie einen Fehler gemacht haben, öffnen Sie das Detail-Fenster noch einmal und korrigieren Sie die Einstellungen. Nach einem erneuten „Refresh“ werden die Änderungen dargestellt.
 Die Position, Größe und Rotation des Accessoire lässt sich, wie unter Instrumente beschrieben, ändern.
 
@@ -458,22 +458,22 @@ Die Position, Größe und Rotation des Accessoire lässt sich, wie unter Instrum
 ##Editieren eines vorhandenen Ikarus-Profils##
 
 Bei bestehenden Profilen können Sie alles ändern, ob nun die Position, Größe und Anzahl der Panels, oder der anderen Objekte, wie den Instrumenten, Schaltern, Lampen und Accessoire, oder einfach nur die Grafiken.
-Dazu nutzen Sie einfach nur das unter „Erstellen eines neuen Ikarus-Profils“ beschriebene vorgehen.
+Dazu nutzen Sie einfach nur das unter „Erstellen eines neuen Ikarus-Profils“ beschriebene Vorgehen.
 
 <a name="Bestimmungen_für_die_verwendeten_Grafiken" />
 ##Bestimmungen für die verwendeten Grafiken##
 
 Alle Grafiken für die Hintergründe, Rahmen, Instrumentenglässer, Schalter, Lampen und Accessoire bitte im PNG Format abspeichern, da nur dieses Format eine Vernünftige Unterstützung für Transparenz bietet. Die dabei genutzte Farbtiefe spielt keine Rolle.
 
-Grafiken für Schalter müssen immer so erstellt werden das die Basis des Schalters in allen Positionen übereinstimmt.
-Bei einen Kippschalter muss z.B. die Basis immer in der (vertikalen)Mitte liegen.
+Grafiken für Schalter müssen immer so erstellt werden, dass die Basis des Schalters in allen Positionen übereinstimmt.
+Bei einen Kippschalter muss z.B. die Basis immer in der (vertikalen) Mitte liegen.
 
 Für Drehregler (Rotarys) und Drehschalter (MultiSwiches) wird nur eine Grafik benötigt, da die Grafik hier nur gedreht wird. Daher ist es wichtig, das die Grafik quadratisch ist und die Mitte des Drehgriffes in der Mitte der Grafik liegt.
 
 <a name="Windows_Bildschirmeinstellungen_und_Ikarus_Konfiguration" />
 ##Windows Bildschirmeinstellungen und Ikarus Konfiguration##
 
-Unter Windows kann man Monitore unterschiedlich positionieren, dies hat dann entsprechende Auswirkungen auf die Einstellungen in Ikarus.
+Unter Windows kann man Monitore unterschiedlich positionieren. Dies hat dann entsprechende Auswirkungen auf die Einstellungen in Ikarus.
 
 Dazu folgende zwei Beispiele:
 
