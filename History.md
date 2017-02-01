@@ -1,4 +1,3 @@
-### History:
 
 ## Update 0.9945
 - Kneeboard, for bmpmaps (png/jpg - files)
