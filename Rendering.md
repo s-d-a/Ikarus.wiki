@@ -1,5 +1,3 @@
-##Rendering:##
-
 Today we have 5 render layers. How renders Ikarus this layers?
 
 - Background
