@@ -246,7 +246,7 @@ Image: Name der Bilddatei, die als Accessoire gezeichnet werden soll.
 
 Die Werte in den Spalten lassen sich alle Nachträglich bearbeiten, dies ist aber nur für die Spalten „Pos. X“, „Pos.Y“, „Size px“ und „Rotate“ zum genauen Positionieren des Accessoire sinnvoll.
 
-Bei einem klick auf den Button „Detail“ öffnet sich ein kleines Unterfenster zum einfachen Definieren des Accessoire. Hier kann man unter folgenden Punkten seine Einstellungen machen.
+Bei einem Klick auf den Button „Detail“ öffnet sich ein kleines Unterfenster zum einfachen Definieren des Accessoire. Hier kann man unter folgenden Punkten seine Einstellungen machen.
 
 Panel: Auswahl des Panels auf dem das Accessoire angezeigt werden soll. (Panels müssen vorher unter dem Karteireiter „Configuration“ angelegt werden.)
 Name: Für die Beschreibung des Accessoire.
@@ -255,8 +255,8 @@ Size: Die Größe, in Pixel, in der das Accessoire dargestellt werden soll.
 Rotate: Die Rotation, in Grad, des Accessoire
 Image: Name der Bilddatei des Accessoire. 
 
-Nach einem Klick auf dem Ordnersymbol, öffnet sich ein Dateidialog zum auswählen der Bilddatei.
-Button Transfer: Zum übernehmen der Einstellungen in die Übersicht.
+Nach einem Klick auf dem Ordnersymbol, öffnet sich ein Dateidialog zum Auswählen der Bilddatei.
+Button Transfer: Zum Übernehmen der Einstellungen in die Übersicht.
 
 <a name="Configuration" />
 ###Configuration###
@@ -273,17 +273,17 @@ Rechter Bereich
 
 Donate Button: Falls Sie die Entwicklung Finanziell unterstützen wollen.
 
-Gauges Backlight: Aktiviert die Nacht-Ansicht des Profils, dazu sollte bei den Panels „Background Night“ und bei den Instrumenten „Images for Glass“ mit passenden Grafiken bestückt sein.
+Gauges Backlight: Aktiviert die Nacht-Ansicht des Profils. Dazu sollte bei den Panels „Background Night“ und bei den Instrumenten „Images for Glass“ mit passenden Grafiken bestückt sein.
 Editor Mode: Aktiviert den Editor Mode von Ikarus, dazu später mehr.
 Log Details: Aktiviert das detaillierte Aufzeichnen der Eingangswerte und ihrer Verarbeitung.
 Log Switches only: Aktiviert das detaillierte Aufzeichnen der Ausgangswerte für die Schalter.
 Button „New Profil“: Erzeugt ein neues, leeres Profil.
 
-In der Übersicht der „Cockpit Panels“ werden die Panels für das Profil aufgelistet. Hier kann über den Button „Add Record“ ein neues Panel angelegt und nach dem markieren eines Eintrages diesen durch den Button „Delete Record“ gelöscht werden.
+In der Übersicht der „Cockpit Panels“ werden die Panels für das Profil aufgelistet. Hier kann über den Button „Add Record“ ein neues Panel angelegt und nach dem Markieren eines Eintrages diesen durch den Button „Delete Record“ gelöscht werden.
 
 Die Liste der „Cockpit Panels“ beinhaltet folgende Spalten.
 
-Ohne Namen: Für den Button „Detail“ zum definieren eines Panels.
+Ohne Namen: Für den Button „Detail“ zum Definieren eines Panels.
 Refresh: Hier einen Hacken setzen, wenn das Panel über einem anderen liegt und dieses Panel immer oben liegen soll.
 Panel: Eindeutige ID der angelegten Panels.
 Description: Benennung des Panels, wird später in den Detail Fenster angezeigt.
@@ -299,7 +299,7 @@ Bei einem Klick auf den Button „Detail“ öffnet sich ein kleines Unterfenste
 
 Panel: Eindeutige ID des Panels.
 Description: Für die Beschreibung des Panels, wird später in den Detail Fenster angezeigt
-Pos. X / Pos. Y: Vertikale und horizontale Position des Panels, die Koordinaten beschreiben die obere linke Ecke des Panels.
+Pos. X / Pos. Y: Vertikale und horizontale Position des Panels. Die Koordinaten beschreiben die obere linke Ecke des Panels.
 Width/Height: Die Größe (Breite und Höhe) der Panels, in Pixel.
 Background Day: Name der Bilddatei, für den Normalen Hintergrund des Panels.
 Background Night: Name der Bilddatei, für den Nacht-Ansicht Hintergrund des Panels.
