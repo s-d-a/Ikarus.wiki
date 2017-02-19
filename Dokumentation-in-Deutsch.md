@@ -37,8 +37,16 @@ Als Stabil gekennzeichnet Versionen von Ikarus finden sie auf unserer GitHub Sei
 
 Downloaden Sie die passende Version und entpacken Sie die Zip-Datei an einem Ort Ihrer Wahl, z.B. „Dieser PC → Dokumente“.
 Ikarus muss nicht weiter installiert werden, Sie können es direkt nach dem Entpacken ausführen.
-Dazu wechseln Sie in den Unterordner Ikarus und starten dort das Programm Ikarus.
+Für die Displays und Monitor Anzeigen benötigt Ikarus einige spezielle Schriftarten. Diese befinden sich im Unterordner Font und müssen in Windows installiert werden. Machen Sie dazu einen Doppelklick auf die Schriftart und klicken Sie anschließend auf "Installieren".
+
+Um Ikarus zu starten wechseln Sie in den Unterordner Ikarus und doppelklicken Sie dort das Programm Ikarus.
+
 Wenn Windows das Ausführen des Programms verhindert, müssen Sie dies explizit erlauben.
+
+[[images/Sicherheitswarnung.png]]
+
+Dazu 1. den Hacken entfernen und 2. auf "Ausführen" klicken.
+
 Beim ersten Start fragt die Windows Firewall ob Sie Ikarus die Kommunikation in Ihrem Netzwerk erlauben wollen. Dies sollten Sie zulassen, ansonsten kann Ikarus keine Daten von DCS empfangen und an DCS senden.
 
 >**Achtung**:
@@ -466,7 +474,9 @@ Dazu nutzen Sie einfach nur das unter „Erstellen eines neuen Ikarus-Profils“
 Alle Grafiken für die Hintergründe, Rahmen, Instrumentenglässer, Schalter, Lampen und Accessoire bitte im PNG Format abspeichern, da nur dieses Format eine Vernünftige Unterstützung für Transparenz bietet. Die dabei genutzte Farbtiefe spielt keine Rolle.
 
 Grafiken für Schalter müssen immer so erstellt werden, dass die Basis des Schalters in allen Positionen übereinstimmt.
-Bei einen Kippschalter muss z.B. die Basis immer in der (vertikalen) Mitte liegen.
+Bei einen Kippschalter muss z.B. die Basis immer in der Mitte liegen.
+
+[[images/Switches.png]]
 
 Für Drehregler (Rotarys) und Drehschalter (MultiSwiches) wird nur eine Grafik benötigt, da die Grafik hier nur gedreht wird. Daher ist es wichtig, das die Grafik quadratisch ist und die Mitte des Drehgriffes in der Mitte der Grafik liegt.
 
@@ -479,16 +489,21 @@ Dazu folgende zwei Beispiele:
 
 Zwei Monitore nebeneinander, wobei der Monitor Nummer 1 für das Spiel vorgesehen ist.
 
+[[images/Monitoroptions-H-1.PNG]] [[images/Monitoroptions-H-2.PNG]]
 
+Windows Bildschirmeinstellungen
 
-Bild					Bild
+[[images/Ikarus-Optionen-H.PNG]]
 
-Windows Bildschirmeinstellungen			Ikarus Konfiguration
+Ikarus Konfiguration
 
 
 Zwei Monitore untereinander, wobei der Monitor Nummer 1 für das Spiel vorgesehen ist.
 
+[[images/Monitoroptions-V-1.PNG]] [[images/Monitoroptions-V-2.PNG]]
 
-Bild					Bild
+Windows Bildschirmeinstellungen	
 
-Windows Bildschirmeinstellungen			Ikarus Konfiguration
+[[images/Ikarus-Optionen-H.PNG]]
+
+Ikarus Konfiguration
