@@ -45,7 +45,7 @@ Wenn Windows das Ausführen des Programms verhindert, müssen Sie dies explizit 
 
 [[images/Sicherheitswarnung.png]]
 
-Dazu 1. den Hacken entfernen und 2. auf "Ausführen" klicken.
+Dazu 1. den Haken entfernen und 2. auf "Ausführen" klicken.
 
 Beim ersten Start fragt die Windows Firewall ob Sie Ikarus die Kommunikation in Ihrem Netzwerk erlauben wollen. Dies sollten Sie zulassen, ansonsten kann Ikarus keine Daten von DCS empfangen und an DCS senden.
 
@@ -292,7 +292,7 @@ In der Übersicht der „Cockpit Panels“ werden die Panels für das Profil auf
 Die Liste der „Cockpit Panels“ beinhaltet folgende Spalten.
 
 Ohne Namen: Für den Button „Detail“ zum Definieren eines Panels.
-Refresh: Hier einen Hacken setzen, wenn das Panel über einem anderen liegt und dieses Panel immer oben liegen soll.
+Refresh: Hier einen Haken setzen, wenn das Panel über einem anderen liegt und dieses Panel immer oben liegen soll.
 Panel: Eindeutige ID der angelegten Panels.
 Description: Benennung des Panels, wird später in den Detail Fenster angezeigt.
 Pos. X: Horizontale Position des Panels, in Pixel. Die Angabe bezieht sich auf alle Monitore, z.B. ist 0 ganz links auf dem ersten Windows Monitor.
@@ -408,7 +408,7 @@ Variometer.input			= {-6000, -2000, -1000, 1000, 2000, 6000}
 Variometer.output			= {-1.0, -0.5, -0.29, 0.29, 0.5, 1.0}
 Variometer.controller		= controllers.Variometer
 ```
-Falls es sich bei den Instrument um ein Display handelt, muss in der Spalte „Asci“ der Hacken gesetzt werden. Damit wird der Eingangswert nicht weiter ausgewertet, sondern direkt angezeigt.
+Falls es sich bei den Instrument um ein Display handelt, muss in der Spalte „Asci“ der Haken gesetzt werden. Damit wird der Eingangswert nicht weiter ausgewertet, sondern direkt angezeigt.
 
 <a name="Schalter" />
 ###Schalter###
