@@ -167,6 +167,12 @@ Die Liste der „Instrumentfunctions“ beinhaltet folgende Spalten.
 
 *Test:* Befindet sich Ikarus in dem „Editor Mode“ (Karteireiter Configuration), kann hier durch bewegen des Sliders die Instrumentenfunktion für den Eingangswert getestet werden. Damit ist es z.B. möglich festzustellen auf welchen Zeiger sich der Eintrag auswirkt.
 
+>**Achtung:**
+Bei einem Monitor muss folgendes beachtet werden.
+Die Textfarbe und die Anzahl der Zeichen und Zeilen muss nur in der ersten Zeile der Instrumentfunction eingetragen werden. 
+In jede Zeile gehört die entsprechende DCS ID, auch in die aller erste.
+
+
 <a name="Switch" />
 
 ### Switch
@@ -565,12 +571,17 @@ Variometer.input			= {-6000, -2000, -1000, 1000, 2000, 6000}
 Variometer.output			= {-1.0, -0.5, -0.29, 0.29, 0.5, 1.0}
 Variometer.controller		= controllers.Variometer
 ```
+**Achtung**
 Falls es sich bei den Instrument um ein Display oder Monitor handelt, muss in der Spalte „Asci“ der Haken gesetzt werden. Damit wird der an Ikarus gesendete Wert nicht verändert.
 
 In der Input Spalte kann ein Farbwert in Form eines HEX Wertes angegeben werden, z.B. 95E295  für ein Helles Grün.
 
 In der Output Spalte muss bei einem Display die Anzahl der dargestellten Zeichen angegeben werden, z.B. 8 .
 Bei einem Monitor wird zusätzlich zu der Anzahl der dargestellten Zeichen noch die Anzahl der Zeilen angegeben, z.B. 24,10 .
+
+Die Textfarbe und die Anzahl der Zeichen/Zeilen muss nur in der ersten Zeile der Instrumentfunction eingetragen werden.
+
+In jede Zeile gehört die entsprechende DCS ID, auch in die aller erste.
 
 <a name="Schalter" />
 
