@@ -27,7 +27,9 @@
 ## Einleitung
 
 Ikarus ist eine Software um Virtuelle Cockpits für den Flugsimulator DCS World zu erstellen und zu nutzen.
+
 Dafür werden über 200 Instrumente verschiedener Flugzeuge und Helikopter bereitgestellt.
+
 Zusätzlich gibt es noch unterschiedliche Arten von Schaltern, um über das Virtuelle Cockpit mit dem Simulator zu kommunizieren.
 
 <a name="Download_und_Einrichten" />
@@ -38,7 +40,9 @@ Die neueste Version von Ikarus finden Sie auf unser GitHub Seite unter https://g
 Als Stabil gekennzeichnet Versionen von Ikarus finden sie auf unserer GitHub Seite unter Release (https://github.com/s-d-a/Ikarus/releases).
 
 Downloaden Sie die passende Version und entpacken Sie die Zip-Datei an einem Ort Ihrer Wahl, z.B. „Dieser PC → Dokumente“.
+
 Ikarus muss nicht weiter installiert werden, Sie können es direkt nach dem Entpacken ausführen.
+
 Für die Displays und Monitor Anzeigen benötigt Ikarus einige spezielle Schriftarten. Diese befinden sich im Unterordner Font und müssen in Windows installiert werden. Machen Sie dazu einen Doppelklick auf die Schriftart und klicken Sie anschließend auf "Installieren".
 
 Um Ikarus zu starten wechseln Sie in den Unterordner Ikarus und doppelklicken Sie dort das Programm Ikarus.
@@ -61,20 +65,29 @@ Am besten nutzen Sie unser DCS ExportScript, das Sie auf unsere GitHub Seite fin
 ## Ikarus Übersicht
 
 Das Ikarus Hauptfenster ist grob in drei Teile aufgeteilt.
+
 Ganz oben ist der Karteireiter-Bereich, zum Umschalten zwischen den einzelnen Bereichen.
 Es gibt hier die Karteireiter „Instruments“, „Intrumentfunction“, „Switches“, „Lamps“, „Accessories“, „Configuration“ und „Log“.
+
 Darunter befindet sich der eigentliche Konfigurationsbereich, des jeweiligen Karteireiters.
+
 Ganz unten befindest sich der Bereich für die Buttons.
 Hier gibt es die Buttons „Add Record“, „Delete Record“, „Capture“, „Exit“, „Show/Close Cockpit“, „Load“ und „Save“.
 
 Die Buttons „Add Record“ und „Delete Record“ dienen zum Erzeugen und Entfernen von neuen Einträgen (für Instrumenten, Instrumentenfunktion, Schaltern, Lampen und Zubehör) auf den angezeigten Karteireiter-Bereich.
+
 Der Button „Capture“ erzeugt einen Screenshot von Ikarus.
+
 Mit dem Button „Exit“ wird Ikarus beendet.
+
 Der  Button „Show Cockpit“ zeigt das Cockpit-Panel des geladenen Profils an, dabei ändert sich die Bezeichnung des Buttons zu „Close Cockpit“. Bei einem Klick auf dem Button „Close Cockpit“ wird das Cockpit-Panel wieder geschlossen.
+
 Der Button „Load“ öffnet einen Dialog zum Laden von Ikarus-Profilen.
+
 Zum Speichern von Ikarus-Profilen muss der Button „Save“ benutzt werden.
 
-Die einzelnen Karteireiter und ihre Funktionen.
+
+## Die einzelnen Karteireiter und ihre Funktionen
 
 <a name="Instruments" />
 
@@ -85,28 +98,47 @@ Hier kann man über den Button „Add Record“ auch ein neues Instrument anlege
 
 Die Liste der Instrumente beinhaltet folgende Spalten.
 
-Ohne Namen: Für den Button „Detail“ zum Definieren des Instrumentes.
-ID: Eindeutige ID der angelegten Instrumente.
-Panel: ID des Panels auf dem das Instrument dargestellt werden soll.
-Name: Benennung des Instrumentes.
-Class: Interne Bezeichnung der Instrumenten Klasse.
-Pos. X: Horizontale Position des Instrumentes auf dem jeweiligen Panel, in Pixel.
-Pos. Y: Vertikale Position des Instrumentes auf dem jeweiligen Panel, in Pixel.
-Size px: Größe (Breite) des Instrumentes in Pixel, die Höhe wird dazu passend skaliert.
-Rotate: Die Angabe in Grad rotiert das Instrument im Uhrzeigersinn.
-Image of Frame: Name der Bilddatei, die als Rahmen um das Instrument gezeichnet werden soll.
-Image of Glass: Name der Bilddatei, die für den Beleuchtungseffekt des Instrumentes genutzt werden soll.
+*Ohne Namen:* Für den Button „Detail“ zum Definieren des Instrumentes.
+
+*ID:* Eindeutige ID der angelegten Instrumente.
+
+*Panel:* ID des Panels auf dem das Instrument dargestellt werden soll.
+
+*Name:* Benennung des Instrumentes.
+
+*Class:* Interne Bezeichnung der Instrumenten Klasse.
+
+*Pos. X:* Horizontale Position des Instrumentes auf dem jeweiligen Panel, in Pixel.
+
+*Pos. Y:* Vertikale Position des Instrumentes auf dem jeweiligen Panel, in Pixel.
+
+*Size px:* Größe (Breite) des Instrumentes in Pixel, die Höhe wird dazu passend skaliert.
+
+*Rotate:* Die Angabe in Grad rotiert das Instrument im Uhrzeigersinn.
+
+*Image of Frame:* Name der Bilddatei, die als Rahmen um das Instrument gezeichnet werden soll.
+
+*Image of Glass:* Name der Bilddatei, die für den Beleuchtungseffekt des Instrumentes genutzt werden soll.
+
 
 Die Werte in den Spalten lassen sich alle Nachträglich bearbeiten, dies ist aber nur für die Spalten „Pos. X“, „Pos.Y“, „Size px“ und „Rotate“ zum genauen Positionieren des Instrumentes sinnvoll.
 
 Bei einem Klick auf den Button „Detail“ öffnet sich ein kleines Unterfenster zum einfachen Definieren des Instrumentes. Hier kann man unter folgenden Punkten seine Einstellungen machen.
-Panel: Auswahl des Panels auf dem das Instrument angezeigt werden soll. (Panels müssen vorher unter dem Karteireiter „Configuration“ angelegt werden.)
-Class: Liste aller Instrumente und Anzeigen die Ikarus unterstützt. Hier muss nur das passende Instrument ausgewählt werden.
-Name: Für die Benennung des Instrumentes.
-Pos. X / Pos. Y: Vertikale und horizontale Position des Instrumentes auf dem Panel, die Koordinaten beschreiben die obere linke Ecke des Instrumentes.
-Size: Die Größe, in Pixel, in der das Instrument dargestellt werden soll.
-Rotate: Die Rotation, in Grad, des Instrumentes.
-Image for Frame/Image for Glass: Name der jeweiligen Bilddatei. 
+
+*Panel:* Auswahl des Panels auf dem das Instrument angezeigt werden soll. (Panels müssen vorher unter dem Karteireiter „Configuration“ angelegt werden.)
+
+*Class:* Liste aller Instrumente und Anzeigen die Ikarus unterstützt. Hier muss nur das passende Instrument ausgewählt werden.
+
+*Name:* Für die Benennung des Instrumentes.
+
+*Pos. X / Pos. Y:* Vertikale und horizontale Position des Instrumentes auf dem Panel, die Koordinaten beschreiben die obere linke Ecke des Instrumentes.
+
+*Size:* Die Größe, in Pixel, in der das Instrument dargestellt werden soll.
+
+*Rotate:* Die Rotation, in Grad, des Instrumentes.
+
+*Image for Frame/Image for Glass:* Name der jeweiligen Bilddatei. 
+
 
 Nach einem Klick auf dem Ordnersymbol, öffnet sich ein Dateidialog zum Auswählen der Bilddatei.
 Button Transfer: Zum Übernehmen der Einstellungen in die Übersicht.
@@ -119,14 +151,21 @@ Unter dem Karteireiter „Instrumentfunctions“ werden die Eingangswerte des au
 
 Die Liste der „Instrumentfunctions“ beinhaltet folgende Spalten.
 
-ID: ID des Instrumentes für den dieser Eintrag gilt.
-ID Fct: Eindeutige ID der Einträge.
-Name: Bezeichnung/Beschreibung des Eingangswertes.
-DCS ID: Export ID aus dem DCS ExportScript. Siehe dazu das passende Script des Moduls.
-Asci: Angabe ob die empfangenen Werte als ASCI Zeichen zu interpretieren und darzustellen sind, z.B. für Displays.
-Input: Beschreibung des Input Wertes, z.B. Wertebereich von 0.0 bis 1.0 (0.0,1.0) (Default-Wert) oder -1.0 bis 1.0 (-1.0,1.0), siehe dazu die Angaben im passenden Export Script. Handelt es sich bei diesem Eingangswert um einen ASCI Wert, dann kann hier die Farbe des Textes angegeben werden, z.B. RGB-Werte (149,226,149) für ein helles Grün.
-Output: Beschreibung des Output Wertes, z.B. Angezeigter Wert von 0 bis 10 (0,10) (Default-Wert) oder -180 bis 180 (-180,180). Bei einem ASCI Wert bleibt diese Spalte frei.
-Test: Befindet sich Ikarus in dem „Editor Mode“ (Karteireiter Configuration), kann hier durch bewegen des Sliders die Instrumentenfunktion für den Eingangswert getestet werden. Damit ist es z.B. möglich festzustellen auf welchen Zeiger sich der Eintrag auswirkt.
+*ID:* ID des Instrumentes für den dieser Eintrag gilt.
+
+*ID Fct:* Eindeutige ID der Einträge.
+
+*Name:* Bezeichnung/Beschreibung des Eingangswertes.
+
+*DCS ID:* Export ID aus dem DCS ExportScript. Siehe dazu das passende Script des Moduls.
+
+*Asci:* Angabe ob die empfangenen Werte als ASCI Zeichen zu interpretieren und darzustellen sind, z.B. für Displays oder Monitore.
+
+*Input:* Beschreibung des Input Wertes, z.B. Wertebereich von 0.0 bis 1.0 (0.0,1.0) (Default-Wert) oder -1.0 bis 1.0 (-1.0,1.0), siehe dazu die Angaben im passenden Export Script. Handelt es sich bei diesem Instrument um ein Display oder Monitor, dann kann hier die Farbe des Textes angegeben werden, z.B. HEX-Werte 95E295 für ein helles Grün.
+
+*Output:* Beschreibung des Output Wertes, z.B. Angezeigter Wert von 0 bis 10 (0,10) (Default-Wert) oder -180 bis 180 (-180,180). Bei einem Display oder Monitor Instrument wird hier die Auswahl der dargestellten Zeichen oder Zeichen, Zeilen angegeben (z.B. 8 <- für ein 8 Zeichen Display, oder 24,10 <- für ein Monitor mit 24 Zeichen pro Zeile und 10 Zeilen).
+
+*Test:* Befindet sich Ikarus in dem „Editor Mode“ (Karteireiter Configuration), kann hier durch bewegen des Sliders die Instrumentenfunktion für den Eingangswert getestet werden. Damit ist es z.B. möglich festzustellen auf welchen Zeiger sich der Eintrag auswirkt.
 
 <a name="Switch" />
 
@@ -137,32 +176,52 @@ Unter dem Karteireiter „Switch“ werden die Schalter, Taster und Drehregler a
 Die „Switch“ Liste beinhaltet folgende Spalten.
 
 Ohne Namen: Für den Button „Detail“ zum definieren des Schalters.
-ID: Eindeutige ID des angelegten Schalters.
-Panel: ID des Panels auf dem der Schalter dargestellt werden soll.
-Class: Typ und interne Bezeichnung der Schalter Klasse.
-Function: Beschreibung der Schalter-Funktion.
-Pos. X: Horizontale Position des Schalters auf dem jeweiligen Panel, in Pixel.
-Pos. Y: Vertikale Position des Schalters auf dem jeweiligen Panel, in Pixel.
-Size px: Größe (Breite) des Schalters in Pixel, die Höhe wird dazu passend skaliert.
-Rotate: Die Angabe in Grad rotiert den Schalter im Uhrzeigersinn.
-Input: Beschreibung des Input Wertes, z.B. Wertebereich von 0.0 bis 1.0 (0.0,1.0) (Default-Wert) oder -1.0 über 0.0 zu 1.0 (-1.0,0.0,1.0), siehe dazu die Angaben im passenden Export Script. 
-Output: Beschreibung des Output Wertes, z.B. Angezeigter Wert von 0 bis 10 (0,10) (Default-Wert) oder -1.0 über 0.0 zu 1.0 (-1.0,0.0,1.0). 
-Image ON / Knob: Name der Bilddatei, die die ON Stellung des Schalters oder den Griff des Drehreglers darstellt.
-Image OFF / Base: Name der Bilddatei, die die OFF Stellung eines einfachen Schalters oder die Mittelstellung eines On-Off-On Schalters darstellt.
-Image ON: Name der Bilddatei, die die zweite ON Stellung des On-Off-On Schalters darstellt.
+*ID:* Eindeutige ID des angelegten Schalters.
+
+*Panel:* ID des Panels auf dem der Schalter dargestellt werden soll.
+
+*Class:* Typ und interne Bezeichnung der Schalter Klasse.
+
+*Function:* Beschreibung der Schalter-Funktion.
+
+*Pos. X:* Horizontale Position des Schalters auf dem jeweiligen Panel, in Pixel.
+
+*Pos. Y:* Vertikale Position des Schalters auf dem jeweiligen Panel, in Pixel.
+
+*Size px:* Größe (Breite) des Schalters in Pixel, die Höhe wird dazu passend skaliert.
+
+*Rotate:* Die Angabe in Grad rotiert den Schalter im Uhrzeigersinn.
+
+*Input:* Beschreibung des Input Wertes, z.B. Wertebereich von 0.0 bis 1.0 (0.0,1.0) (Default-Wert) oder -1.0 über 0.0 zu 1.0 (-1.0,0.0,1.0), siehe dazu die Angaben im passenden Export Script. 
+
+*Output:* Beschreibung des Output Wertes, z.B. Angezeigter Wert von 0 bis 10 (0,10) (Default-Wert) oder -1.0 über 0.0 zu 1.0 (-1.0,0.0,1.0). 
+
+*Image ON / Knob:* Name der Bilddatei, die die ON Stellung des Schalters oder den Griff des Drehreglers darstellt.
+
+*Image OFF / Base:* Name der Bilddatei, die die OFF Stellung eines einfachen Schalters oder die Mittelstellung eines On-Off-On Schalters darstellt.
+
+*Image ON:* Name der Bilddatei, die die zweite ON Stellung des On-Off-On Schalters darstellt.
+
 
 Die Werte in den Spalten lassen sich alle Nachträglich bearbeiten, dies ist aber nur für die Spalten „Pos. X“, „Pos.Y“, „Size px“ und „Rotate“ zum genauen Positionieren des Schalters sinnvoll.
 
 Bei einem Klick auf den Button „Detail“ öffnet sich ein kleines Unterfenster zum einfachen Definieren des Schalters/Buttons oder Drehreglers. Hier kann man unter folgenden Punkten seine Einstellungen machen.
 
-Panel: Auswahl des Panels auf dem der Schalter angezeigt werden soll. (Panels müssen vorher unter dem Karteireiter „Configuration“ angelegt werden.)
-Class name: Liste aller Schalter die Ikarus unterstützt. Hier muss nur der passende Typ des Schalters ausgewählt werden.
-Liste ohne Name: Auswahl der Schalter-Funktion und ID, die Liste ist abhängig von der vorher ausgewählten Schalter Class.
-Image ON: Name der Bilddatei, die die ON Stellung des Schalters oder den Griff des Drehreglers darstellt.
-Image OFF: Name der Bilddatei, die die OFF Stellung eines einfachen Schalters oder die Mittelstellung eines On-Off-On Schalters darstellt.
-Image ON: Name der Bilddatei, die die zweite ON Stellung des On-Off-On Schalters darstellt.
-Pos. X / Pos. Y: Vertikale und horizontale Position des Schalters auf dem Panel, die Koordinaten beschreiben die obere linke Ecke des Schalters.
-Size: Die Größe (Breite), in Pixel, in der der Schalter dargestellt werden soll.
+*Panel:* Auswahl des Panels auf dem der Schalter angezeigt werden soll. (Panels müssen vorher unter dem Karteireiter „Configuration“ angelegt werden.)
+
+*Class name:* Liste aller Schalter die Ikarus unterstützt. Hier muss nur der passende Typ des Schalters ausgewählt werden.
+
+*Liste ohne Name:* Auswahl der Schalter-Funktion und ID, die Liste ist abhängig von der vorher ausgewählten Schalter Class.
+
+*Image ON:* Name der Bilddatei, die die ON Stellung des Schalters oder den Griff des Drehreglers darstellt.
+
+*Image OFF:* Name der Bilddatei, die die OFF Stellung eines einfachen Schalters oder die Mittelstellung eines On-Off-On Schalters darstellt.
+
+*Image ON:* Name der Bilddatei, die die zweite ON Stellung des On-Off-On Schalters darstellt.
+
+*Pos. X / Pos. Y:* Vertikale und horizontale Position des Schalters auf dem Panel, die Koordinaten beschreiben die obere linke Ecke des Schalters.
+
+*Size:* Die Größe (Breite), in Pixel, in der der Schalter dargestellt werden soll.
 
 Nach einem Klick auf dem Ordnersymbol, öffnet sich ein Dateidialog zum Auswählen der Bilddatei.
 Button Transfer: Zum Übernehmen der Einstellungen in die Übersicht.
@@ -210,27 +269,43 @@ Unter dem Karteireiter „Lamps“ werden die Lampen angezeigt. Hier kann man ü
 
 Die Liste der „Lamps“ beinhaltet folgende Spalten.
 
-Ohne Namen: Für den Button „Detail“ zum Definieren der Lampe.
-ID: Eindeutige ID der angelegten Lampen.
-Panel: ID des Panels auf dem die Lampe dargestellt werden soll.
-Function: Beschreibung der Lampenfunktion.
-Pos. X: Horizontale Position der Lampe auf dem jeweiligen Panel, in Pixel.
-Pos. Y: Vertikale Position der Lampe auf dem jeweiligen Panel, in Pixel.
-Size px: Größe (Breite) der Lampe in Pixel, die Höhe wird dazu passend skaliert.
-Rotate: Die Angabe in Grad rotiert die Lampe im Uhrzeigersinn.
-Image ON: Name der Bilddatei, die die Lampe im An Modus darstellt.
-Image OFF: Name der Bilddatei, die die Lampe im Aus Modus darstellt.
+*Ohne Namen:* Für den Button „Detail“ zum Definieren der Lampe.
+
+*ID:* Eindeutige ID der angelegten Lampen.
+
+*Panel:* ID des Panels auf dem die Lampe dargestellt werden soll.
+
+*Function:* Beschreibung der Lampenfunktion.
+
+*Pos. X:* Horizontale Position der Lampe auf dem jeweiligen Panel, in Pixel.
+
+*Pos. Y:* Vertikale Position der Lampe auf dem jeweiligen Panel, in Pixel.
+
+*Size px:* Größe (Breite) der Lampe in Pixel, die Höhe wird dazu passend skaliert.
+
+*Rotate:* Die Angabe in Grad rotiert die Lampe im Uhrzeigersinn.
+
+*Image ON:* Name der Bilddatei, die die Lampe im An Modus darstellt.
+
+*Image OFF:* Name der Bilddatei, die die Lampe im Aus Modus darstellt.
+
 
 Die Werte in den Spalten lassen sich alle Nachträglich bearbeiten, dies ist aber nur für die Spalten „Pos. X“, „Pos.Y“, „Size px“ und „Rotate“ zum genauen Positionieren der Lampe sinnvoll.
 
 Bei einem Klick auf den Button „Detail“ öffnet sich ein kleines Unterfenster zum einfachen Definieren des Instrumentes. Hier kann man unter folgenden Punkten seine Einstellungen machen.
 
-Panel: Auswahl des Panels auf dem der Schalter angezeigt werden soll. (Panels müssen vorher unter dem Karteireiter „Configuration“ angelegt werden.)
-Liste ohne Name: Auswahl der Lampen-Funktion und ID.
-Image ON: Name der Bilddatei, die den An Modus darstellt.
-Image OFF: Name der Bilddatei, die den Aus Modus darstellt.
-Pos. X / Pos. Y: Vertikale und horizontale Position der Lampe auf dem Panel, die Koordinaten beschreiben die obere linke Ecke der Lampe.
-Size: Die Größe (Breite), in Pixel, in der die Lampe dargestellt werden soll.
+*Panel:* Auswahl des Panels auf dem der Schalter angezeigt werden soll. (Panels müssen vorher unter dem Karteireiter „Configuration“ angelegt werden.)
+
+*Liste ohne Name:* Auswahl der Lampen-Funktion und ID.
+
+*Image ON:* Name der Bilddatei, die den An Modus darstellt.
+
+*Image OFF:* Name der Bilddatei, die den Aus Modus darstellt.
+
+*Pos. X / Pos. Y:* Vertikale und horizontale Position der Lampe auf dem Panel, die Koordinaten beschreiben die obere linke Ecke der Lampe.
+
+*Size:* Die Größe (Breite), in Pixel, in der die Lampe dargestellt werden soll.
+
 
 Nach einem Klick auf dem Ordnersymbol, öffnet sich ein Dateidialog zum Auswählen der Bilddatei.
 Button Transfer: Zum Übernehmen der Einstellungen in die Übersicht.
@@ -250,26 +325,39 @@ Hier kann man über den Button „Add Record“ auch ein neues Accessoire anlege
 
 Die Liste der „Accessories“ beinhaltet folgende Spalten.
 
-Ohne Namen: Für den Button „Detail“ zum definieren des Accessoire.
-ID: Eindeutige ID der angelegten Accessoire.
-Panel: ID des Panels auf dem das Accessoire dargestellt werden soll.
-Description: Benennung des Accessoire.
-Pos. X: Horizontale Position des Accessoire auf dem jeweiligen Panel, in Pixel.
-Pos. Y: Vertikale Position des Accessoire auf dem jeweiligen Panel, in Pixel.
-Size px: Größe (Breite) des Accessoire in Pixel, die Höhe wird dazu passend skaliert.
-Rotate: Die Angabe in Grad rotiert das Accessoire im Uhrzeigersinn.
-Image: Name der Bilddatei, die als Accessoire gezeichnet werden soll.
+*Ohne Namen:* Für den Button „Detail“ zum definieren des Accessoire.
+
+*ID:* Eindeutige ID der angelegten Accessoire.
+
+*Panel:* ID des Panels auf dem das Accessoire dargestellt werden soll.
+
+*Description:* Benennung des Accessoire.
+
+*Pos. X:* Horizontale Position des Accessoire auf dem jeweiligen Panel, in Pixel.
+
+*Pos. Y:* Vertikale Position des Accessoire auf dem jeweiligen Panel, in Pixel.
+
+*Size px:* Größe (Breite) des Accessoire in Pixel, die Höhe wird dazu passend skaliert.
+
+*Rotate:* Die Angabe in Grad rotiert das Accessoire im Uhrzeigersinn.
+
+*Image:* Name der Bilddatei, die als Accessoire gezeichnet werden soll.
 
 Die Werte in den Spalten lassen sich alle Nachträglich bearbeiten, dies ist aber nur für die Spalten „Pos. X“, „Pos.Y“, „Size px“ und „Rotate“ zum genauen Positionieren des Accessoire sinnvoll.
 
 Bei einem Klick auf den Button „Detail“ öffnet sich ein kleines Unterfenster zum einfachen Definieren des Accessoire. Hier kann man unter folgenden Punkten seine Einstellungen machen.
 
-Panel: Auswahl des Panels auf dem das Accessoire angezeigt werden soll. (Panels müssen vorher unter dem Karteireiter „Configuration“ angelegt werden.)
-Name: Für die Beschreibung des Accessoire.
-Pos. X / Pos. Y: Vertikale und horizontale Position des Accessoire auf dem Panel, die Koordinaten beschreiben die obere linke Ecke des Accessoire.
-Size: Die Größe, in Pixel, in der das Accessoire dargestellt werden soll.
-Rotate: Die Rotation, in Grad, des Accessoire
-Image: Name der Bilddatei des Accessoire. 
+*Panel:* Auswahl des Panels auf dem das Accessoire angezeigt werden soll. (Panels müssen vorher unter dem Karteireiter „Configuration“ angelegt werden.)
+
+*Name:* Für die Beschreibung des Accessoire.
+
+*Pos. X / Pos. Y:* Vertikale und horizontale Position des Accessoire auf dem Panel, die Koordinaten beschreiben die obere linke Ecke des Accessoire.
+
+*Size:* Die Größe, in Pixel, in der das Accessoire dargestellt werden soll.
+
+*Rotate:* Die Rotation, in Grad, des Accessoire
+
+*Image:* Name der Bilddatei des Accessoire. 
 
 Nach einem Klick auf dem Ordnersymbol, öffnet sich ein Dateidialog zum Auswählen der Bilddatei.
 Button Transfer: Zum Übernehmen der Einstellungen in die Übersicht.
@@ -281,45 +369,65 @@ Button Transfer: Zum Übernehmen der Einstellungen in die Übersicht.
 Unter dem Karteireiter „Configuration“ können im oberen Bereich „Network“  die Netzwerkeinstellungen für Ikarus getätigt werden.
 
 Hier können die IP, Listener und Send Ports eingetragen werden.
-IP: Die IP Adresse unter der das DCS ExportScript erreichbar ist, im Normalfall ist es 127.0.0.1 für Localhost, wenn DCS mit dem ExportScript und Ikarus auf dem selben Computer laufen. Ansonsten kommt hier die IP Adresse des Computers rein auf dem DCS und das ExportScript läuft.
-Port Listener: Port Nummer unter der Ikarus auf die Daten vom DCS ExportScript lauscht, Default-Wert 1625.
-Port Sender: Port Nummer an dem Ikarus die Daten für das DCS ExportScript sendet Default-Wert 26027.
+
+*IP:* Die IP Adresse unter der das DCS ExportScript erreichbar ist, im Normalfall ist es 127.0.0.1 für Localhost, wenn DCS mit dem ExportScript und Ikarus auf dem selben Computer laufen. Ansonsten kommt hier die IP Adresse des Computers rein auf dem DCS und das ExportScript läuft.
+
+*Port Listener:* Port Nummer unter der Ikarus auf die Daten vom DCS ExportScript lauscht, Default-Wert 1625.
+
+*Port Sender:* Port Nummer an dem Ikarus die Daten für das DCS ExportScript sendet Default-Wert 26027.
 
 
 Rechter Bereich
 
-Donate Button: Falls Sie die Entwicklung Finanziell unterstützen wollen.
+*Donate Button: *Falls Sie die Entwicklung Finanziell unterstützen wollen.
 
-Gauges Backlight: Aktiviert die Nacht-Ansicht des Profils. Dazu sollte bei den Panels „Background Night“ und bei den Instrumenten „Images for Glass“ mit passenden Grafiken bestückt sein.
-Editor Mode: Aktiviert den Editor Mode von Ikarus, dazu später mehr.
-Log Details: Aktiviert das detaillierte Aufzeichnen der Eingangswerte und ihrer Verarbeitung.
-Log Switches only: Aktiviert das detaillierte Aufzeichnen der Ausgangswerte für die Schalter.
-Button „New Profil“: Erzeugt ein neues, leeres Profil.
+*Gauges Backlight:* Aktiviert die Nacht-Ansicht des Profils. Dazu sollte bei den Panels „Background Night“ und bei den Instrumenten „Images for Glass“ mit passenden Grafiken bestückt sein.
+
+*Editor Mode:* Aktiviert den Editor Mode von Ikarus, dazu später mehr.
+
+*Log Details:* Aktiviert das detaillierte Aufzeichnen der Eingangswerte und ihrer Verarbeitung.
+
+*Log Switches only:* Aktiviert das detaillierte Aufzeichnen der Ausgangswerte für die Schalter.
+
+*Button „New Profil“:* Erzeugt ein neues, leeres Profil.
 
 In der Übersicht der „Cockpit Panels“ werden die Panels für das Profil aufgelistet. Hier kann über den Button „Add Record“ ein neues Panel angelegt und nach dem Markieren eines Eintrages diesen durch den Button „Delete Record“ gelöscht werden.
 
 Die Liste der „Cockpit Panels“ beinhaltet folgende Spalten.
 
-Ohne Namen: Für den Button „Detail“ zum Definieren eines Panels.
-Refresh: Hier einen Haken setzen, wenn das Panel über einem anderen liegt und dieses Panel immer oben liegen soll.
-Panel: Eindeutige ID der angelegten Panels.
-Description: Benennung des Panels, wird später in den Detail Fenster angezeigt.
-Pos. X: Horizontale Position des Panels, in Pixel. Die Angabe bezieht sich auf alle Monitore, z.B. ist 0 ganz links auf dem ersten Windows Monitor.
-Pos. Y: Vertikale Position des Panels, in Pixel. Die Angabe bezieht sich auf alle Monitore, z.B. ist 0 ganz oben auf dem ersten Windows Monitor.
-Width/Height: Größe (Breite und Höhe) der Panels in Pixel.
-Background Day: Name der Bilddatei, für den Normalen Hintergrund des Panels.
-Background Night: Name der Bilddatei, für den Nacht-Ansicht Hintergrund des Panels.
+*Ohne Namen:* Für den Button „Detail“ zum Definieren eines Panels.
+
+*Refresh:* Hier einen Haken setzen, wenn das Panel über einem anderen liegt und dieses Panel immer oben liegen soll.
+
+*Panel:* Eindeutige ID der angelegten Panels.
+
+*Description:* Benennung des Panels, wird später in den Detail Fenster angezeigt.
+
+*Pos. X:* Horizontale Position des Panels, in Pixel. Die Angabe bezieht sich auf alle Monitore, z.B. ist 0 ganz links auf dem ersten Windows Monitor.
+
+*Pos. Y:* Vertikale Position des Panels, in Pixel. Die Angabe bezieht sich auf alle Monitore, z.B. ist 0 ganz oben auf dem ersten Windows Monitor.
+
+*Width/Height:* Größe (Breite und Höhe) der Panels in Pixel.
+
+*Background Day:* Name der Bilddatei, für den Normalen Hintergrund des Panels.
+
+*Background Night:* Name der Bilddatei, für den Nacht-Ansicht Hintergrund des Panels.
 
 Die Werte in den Spalten lassen sich alle nachträglich bearbeiten. Dies ist aber nur für die Spalten „Pos. X“, „Pos.Y“, „Width“ und „Height“ zum genauen Positionieren des Panels sinnvoll.
 
 Bei einem Klick auf den Button „Detail“ öffnet sich ein kleines Unterfenster zum einfachen Definieren des Panels. Hier kann man unter folgende Punkte seine Einstellungen machen.
 
-Panel: Eindeutige ID des Panels.
-Description: Für die Beschreibung des Panels, wird später in den Detail Fenster angezeigt
-Pos. X / Pos. Y: Vertikale und horizontale Position des Panels. Die Koordinaten beschreiben die obere linke Ecke des Panels.
-Width/Height: Die Größe (Breite und Höhe) der Panels, in Pixel.
-Background Day: Name der Bilddatei, für den Normalen Hintergrund des Panels.
-Background Night: Name der Bilddatei, für den Nacht-Ansicht Hintergrund des Panels.
+*Panel:* Eindeutige ID des Panels.
+
+*Description:* Für die Beschreibung des Panels, wird später in den Detail Fenster angezeigt
+
+*Pos. X / Pos. Y:* Vertikale und horizontale Position des Panels. Die Koordinaten beschreiben die obere linke Ecke des Panels.
+
+*Width/Height:* Die Größe (Breite und Höhe) der Panels, in Pixel.
+
+*Background Day:* Name der Bilddatei, für den Normalen Hintergrund des Panels.
+
+*Background Night:* Name der Bilddatei, für den Nacht-Ansicht Hintergrund des Panels.
 
 Nach einem Klick auf dem Ordnersymbol, öffnet sich ein Dateidialog zum Auswählen der Bilddatei.
 Button Transfer: Zum Übernehmen der Einstellungen in die Übersicht.
@@ -371,7 +479,9 @@ Um ein neues Ikarus-Profil zu erstellen, kann wie folgt vorgegangen werden.
 
 Auf den „Configuration“ Karteireiter den Button „New Profile“ klicken um ein neues leeres Profil zu erstellen.
 Aktivieren Sie den „Editor Mode“!
+
 Auf dem selben Karteireiter muss ein Cockpit Panel angelegt werden. Dazu den Button „Add Record“ klicken und in der Liste der „Cockpit Panels“ auf den Button „Detail“ klicken.
+
 In dem sich öffnenden Fenster müssen folgende Daten angegeben werden.
 - Description: Für die Beschreibung des Panels, wird später in den Detail Fenster angezeigt
 - Pos. X / Pos. Y: Vertikale und horizontale Position des Panels, die Koordinaten beschreiben die obere linke Ecke des Panels.
@@ -384,7 +494,9 @@ In dem sich öffnenden Fenster müssen folgende Daten angegeben werden.
 ### Instrumente
 
 Auf den „Instrumentes“ Karteireiter den Button „Add Record“ klicken.
+
 Bei dem neu erstellten Eintrag in der Liste, auf den Button „Detail“ klicken.
+
 In dem sich öffnenden Fenster müssen folgende Daten angegeben werden.
 - Panel: Das Panel auf dem das Instrument angezeigt werden soll.
 - Class: Das gewünschte Instrument auswählen, siehe dazu die Instrumenten-Übersicht.
@@ -393,12 +505,19 @@ In dem sich öffnenden Fenster müssen folgende Daten angegeben werden.
 - Size: Die Größe, in Pixel, in der das Instrument dargestellt werden soll. (Optional)
 - Rotate: Die Rotation, in Grad, des Instrumentes. (Optional)
 - Image for Frame/Image for Glass: Name der jeweiligen Bilddatei. (Optional)
+
 Alle mit Optional gekennzeichneten Einstellungen können auch später erfolgen.
+
 Mit einem klick auf den Button „Transfer“ werden die Einstellungen in die Liste übernommen.
+
 Nach einem klick auf den „Refresh“ Button, wird das neue Instrument auf den Panel angezeigt.
+
 Falls Sie nun feststellen, das Sie das verkehrte Instrument ausgewählt haben, öffnen Sie einfach das Detail Fenster und ändern dort das Instrument. Danach müssen Sie wieder mit den „Refresh“ Button die Ansicht aktualisieren.
+
 Nun können Sie das Instrument mit der Maus an die gewünschte Position verschieben. Dazu klicken Sie das Instrument mit der linken Maustaste an und halten sie gedrückt.
+
 Um das Instrument in der Größe zu ändern, positionieren Sie den Mauszeiger über das Instrument und drehen Sie am Mausrad.
+
 Die Position, Größe und die Rotation des Instrumentes können sie auch bei den jeweiligen Spalten in der Liste Ändern. Die Ansicht wird aber erst nach einem klick auf den „Refresh“ Button aktualisiert.
 
 <a name="Funktionen_eines_Instrumentes" />
@@ -406,19 +525,39 @@ Die Position, Größe und die Rotation des Instrumentes können sie auch bei den
 ### Funktionen eines Instrumentes
 
 Welche Daten das Instrument anzeigen soll, wird auf den Karteireiter „Intrumentfunction“ eingestellt. 
-Dazu muss vorher das einzustellende Instrument angeklickt werden. Anschließend wird auf dem Karteireiter „Intrumentfunction“ durch einen Klick auf den Button „Add Record“ ein neuer Eintrag erzeugt. Durch bewegen des Sliders sehen Sie auf welche Instrumenten Funktion dieser Eingangswert sich auswirkt.
-Suchen Sie sich aus der Export Datei die ID der entsprechenden Funktion raus und tragen Sie diese in die Spalte „DCS ID“ ein. In die Spalte „ID Fct“ können Sie einfach die entsprechende Beschreibung übernehmen.
+
+Dazu muss vorher das einzustellende Instrument angeklickt werden. 
+
+Anschließend wird auf dem Karteireiter „Intrumentfunction“ durch einen Klick auf den Button „Add Record“ ein neuer Eintrag erzeugt. 
+
+Durch bewegen des Sliders sehen Sie auf welche Instrumenten Funktion dieser Eingangswert sich auswirkt.
+
+Suchen Sie sich aus der Export Datei die ID der entsprechenden Funktion raus und tragen Sie diese in die Spalte „DCS ID“ ein. 
+
+In die Spalte „ID Fct“ können Sie einfach die entsprechende Beschreibung übernehmen.
+
 Im Normalfall können Sie die Default-Werte in der Input und Output Spalte belassen.
 Bei Instrumenten, die keinen linearen Verlauf der Skala haben, müssen in der Input und Output Spalte die Werte eingegeben werden, die den nicht linearen Verlauf beschreiben. 
+
 Dazu folgendes Beispiel: A-10C Variometer (VVI), das Instrument hat eine positive und negative Skala mit nicht linearen Verlauf.
+
 Im A-10C.lua ExportScript ist zu diesem Instrument folgendes vermerkt: 
 `[12] = "%.4f", -- Variometer (VVI) {-1.0, -0.5, -0.29, 0.29, 0.5, 1.0} {-6000, -2000, -1000, 1000, 2000, 6000}`
 
-Uns interessieren die Angaben in den geschweiften Klammern. Der erste Klammernblock gibt die Input Werte an und der zweite Klammernblock das was angezeigt werden soll. Der Inhalt des ersten Klammernblock kann so in die Input Spalte übernommen werden und muss nur in der Mitte um eine 0 erweitert werden. Für die Output Spalte wird es ein wenig komplizierter. Hier sollte man sich ein Screenshot des Instruments erzeugen und diesen in einen Grafikprogramm laden. Dann muss mit einer Winkelmessfunktion ausgemessen werden wie groß der Winkel zwischen der 0 Stellung und 1000 ist, dieser Wert wird dann zu dem entsprechenden Input Wert in der Output Spalte geschrieben. Das Ausmessen muss für alle Werte erfolgen und immer den Winkel von der 0 Stellung aus angeben. Zum Schluss sollte folgendes in der Input und Output Spalte stehen.
+Uns interessieren die Angaben in den geschweiften Klammern. Der erste Klammernblock gibt die Input Werte an und der zweite Klammernblock das was angezeigt werden soll. Der Inhalt des ersten Klammernblock kann so in die Input Spalte übernommen werden und muss nur in der Mitte um eine 0 erweitert werden. 
+
+Für die Output Spalte wird es ein wenig komplizierter. Hier sollte man sich ein Screenshot des Instruments erzeugen und diesen in einen Grafikprogramm laden. Dann muss mit einer Winkelmessfunktion ausgemessen werden wie groß der Winkel zwischen der 0 Stellung und 1000 ist, dieser Wert wird dann zu dem entsprechenden Input Wert in der Output Spalte geschrieben. Das Ausmessen muss für alle Werte erfolgen und immer den Winkel von der 0 Stellung aus angeben. 
+
+Zum Schluss sollte folgendes in der Input und Output Spalte stehen.
+
 Input: -1.0, -0.5, -0.29, 0, 0.29, 0.5, 1.0
 Output: -170, -85, -50, 0, 50, 85, 170
+
 Die Anzahl der Werte in der Input und Output Spalte müssen immer übereinstimmen.
-Falls es die entsprechenden Werte nicht in der ExportScript Datei gibt, schauen Sie bitte in der mainpanel_ini.lua Datei des Modules nach. Folgendes Beispiel für das VVI der A-10C:
+
+Falls es die entsprechenden Werte nicht in der ExportScript Datei gibt, schauen Sie bitte in der mainpanel_ini.lua Datei des Modules nach. 
+
+Folgendes Beispiel für das VVI der A-10C:
 ```lua
 Variometer					= CreateGauge()
 Variometer.arg_number		= 12
@@ -426,14 +565,21 @@ Variometer.input			= {-6000, -2000, -1000, 1000, 2000, 6000}
 Variometer.output			= {-1.0, -0.5, -0.29, 0.29, 0.5, 1.0}
 Variometer.controller		= controllers.Variometer
 ```
-Falls es sich bei den Instrument um ein Display handelt, muss in der Spalte „Asci“ der Haken gesetzt werden. Damit wird der Eingangswert nicht weiter ausgewertet, sondern direkt angezeigt.
+Falls es sich bei den Instrument um ein Display oder Monitor handelt, muss in der Spalte „Asci“ der Haken gesetzt werden. Damit wird der an Ikarus gesendete Wert nicht verändert.
+
+In der Input Spalte kann ein Farbwert in Form eines HEX Wertes angegeben werden, z.B. 95E295  für ein Helles Grün.
+
+In der Output Spalte muss bei einem Display die Anzahl der dargestellten Zeichen angegeben werden, z.B. 8 .
+Bei einem Monitor wird zusätzlich zu der Anzahl der dargestellten Zeichen noch die Anzahl der Zeilen angegeben, z.B. 24,10 .
 
 <a name="Schalter" />
 
 ### Schalter
 
 Auf dem Karteireiter „Switch“ den Button „Add Record“ klicken.
+
 Bei dem neu erstellten Eintrag in der Liste, auf den Button „Detail“ klicken.
+
 In dem sich öffnenden Fenster müssen folgende Daten angegeben werden.
 - Panel: Auswahl des Panels auf dem der Schalter angezeigt werden soll.
 - Class name: Auswahl des passenden Typ des Schalters.
@@ -443,19 +589,27 @@ In dem sich öffnenden Fenster müssen folgende Daten angegeben werden.
 - Image ON: Name der Bilddatei, die die zweite ON Stellung des On-Off-On Schalters darstellt. (Optional oder leer)
 - Pos. X / Pos. Y: Vertikale und horizontale Position des Schalters auf dem Panel, die Koordinaten beschreiben die obere linke Ecke des Schalters. (Optional)
 - Size: Die Größe (Breite), in Pixel, in der der Schalter dargestellt werden soll. (Optional)
+
 Alle mit Optional gekennzeichneten Einstellungen können auch später erfolgen.
+
 Mit einem klick auf den Button „Transfer“ werden die Einstellungen in die Liste übernommen.
+
 Nach einem klick auf den „Refresh“ Button, wird der neue Schalter auf den Panel angezeigt.
+
 Falls sie einen Fehler gemacht haben, öffnen Sie das Detail-Fenster noch einmal und korrigieren Sie die Einstellungen. Nach einem erneuten „Refresh“ werden die Änderungen dargestellt.
+
 Die Position, Größe und Rotation des Schalters lässt sich, wie unter Instrumente beschrieben, ändern.
-Die roten Schaltflächen verschiedener Schalter sollten sich nicht überdecken, ansonsten läst sich die Schalter nicht eindeutig bedienen.
+
+Die roten Schaltflächen verschiedener Schalter sollten sich nicht überdecken, ansonsten lassen sich die Schalter nicht eindeutig bedienen.
 
 <a name="Lampen" />
 
 ### Lampen
 
 Auf dem Karteireiter „Lamps“ den Button „Add Record“ klicken.
+
 Bei dem neu erstellten Eintrag in der Liste, auf den Button „Detail“ klicken.
+
 In dem sich öffnenden Fenster müssen folgende Daten angegeben werden.
 - Panel: Auswahl des Panels auf dem die Lampe angezeigt werden soll.
 - Liste ohne Name: Auswahl der Lampen-Funktion und ID.
@@ -463,10 +617,15 @@ In dem sich öffnenden Fenster müssen folgende Daten angegeben werden.
 - Image OFF: Name der Bilddatei, die den Aus Modus darstellt.
 - Pos. X / Pos. Y: Vertikale und horizontale Position der Lampe auf dem Panel, die Koordinaten beschreiben die obere linke Ecke der Lampe. (Optional)
 - Size: Die Größe (Breite), in Pixel, in der die Lampe dargestellt werden soll. (Optional)
+
 Alle mit Optional gekennzeichneten Einstellungen können auch später erfolgen.
+
 Mit einem klick auf den Button „Transfer“ werden die Einstellungen in die Liste übernommen.
+
 Nach einem klick auf den „Refresh“ Button, wird die neue Lampe auf den Panel angezeigt.
+
 Falls sie einen Fehler gemacht haben, öffnen Sie das Detail-Fenster noch einmal und korrigieren Sie die Einstellungen. Nach einem erneuten „Refresh“ werden die Änderungen dargestellt.
+
 Die Position, Größe und Rotation der Lampe lässt sich, wie unter Instrumente beschrieben, ändern.
 
 <a name="Accessoires" />
@@ -474,16 +633,24 @@ Die Position, Größe und Rotation der Lampe lässt sich, wie unter Instrumente 
 ### Accessoires
 
 Auf dem Karteireiter „Accessories“ den Button „Add Record“ klicken.
+
 Bei dem neu erstellten Eintrag in der Liste, auf den Button „Detail“ klicken.
+
 In dem sich öffnenden Fenster müssen folgende Daten angegeben werden.
+
 - Panel: Auswahl des Panels auf dem das Accessoire angezeigt werden soll.
 - Image: Name der Bilddatei.
 - Pos. X / Pos. Y: Vertikale und horizontale Position des Accessoire auf dem Panel. Die Koordinaten beschreiben die obere linke Ecke der Lampe. (Optional)
 - Size: Die Größe (Breite), in Pixel, in der das Accessoire dargestellt werden soll. (Optional)
+
 Alle mit Optional gekennzeichneten Einstellungen können auch später erfolgen.
+
 Mit einem klick auf den Button „Transfer“ werden die Einstellungen in die Liste übernommen.
+
 Nach einem Klick auf den „Refresh“ Button, wird das neue Accessoire auf den Panel angezeigt.
+
 Falls sie einen Fehler gemacht haben, öffnen Sie das Detail-Fenster noch einmal und korrigieren Sie die Einstellungen. Nach einem erneuten „Refresh“ werden die Änderungen dargestellt.
+
 Die Position, Größe und Rotation des Accessoire lässt sich, wie unter Instrumente beschrieben, ändern.
 
 <a name="Editieren_eines_vorhandenen_Ikarus-Profils" />
@@ -491,13 +658,14 @@ Die Position, Größe und Rotation des Accessoire lässt sich, wie unter Instrum
 ## Editieren eines vorhandenen Ikarus-Profils
 
 Bei bestehenden Profilen können Sie alles ändern, ob nun die Position, Größe und Anzahl der Panels, oder der anderen Objekte, wie den Instrumenten, Schaltern, Lampen und Accessoire, oder einfach nur die Grafiken.
+
 Dazu nutzen Sie einfach nur das unter „Erstellen eines neuen Ikarus-Profils“ beschriebene Vorgehen.
 
 <a name="Bestimmungen_für_die_verwendeten_Grafiken" />
 
 ## Bestimmungen für die verwendeten Grafiken
 
-Alle Grafiken für die Hintergründe, Rahmen, Instrumentenglässer, Schalter, Lampen und Accessoire bitte im PNG Format abspeichern, da nur dieses Format eine Vernünftige Unterstützung für Transparenz bietet. Die dabei genutzte Farbtiefe spielt keine Rolle.
+Alle Grafiken für die Hintergründe, Rahmen, Instrumentenglässer, Schalter, Lampen und Accessoire bitte im PNG Format abspeichern, da nur dieses Format eine Vernünftige Unterstützung für Transparenz bietet. Die dabei genutzte Farbtiefe sollte 8bit oder 32bit betragen.
 
 Grafiken für Schalter müssen immer so erstellt werden, dass die Basis des Schalters in allen Positionen übereinstimmt.
 Bei einen Kippschalter muss z.B. die Basis immer in der Mitte liegen.
