@@ -1,6 +1,6 @@
 # Ikarus
 
-## Version 0.9 Beta
+## Version 1.0
 
 Copyright by HJP and tomcat97 (graphics)
 
