@@ -143,6 +143,58 @@ Bei einem Klick auf den Button „Detail“ öffnet sich ein kleines Unterfenste
 Nach einem Klick auf dem Ordnersymbol, öffnet sich ein Dateidialog zum Auswählen der Bilddatei.
 Button Transfer: Zum Übernehmen der Einstellungen in die Übersicht.
 
+###### Besondere Instrumente
+Es gibt drei besondere "Instrumente". Das sind zum einen das Display, der Monitor und das Kneeboard.
+
+Displays zeigen die übergebenen Daten an und eigenen sich vor allem für Frequenzen oder andere numerische Werte.
+
+Es gibt drei verschiedenen Arten von Displays, die sich in der dargestellten Schriftart unterscheiden.
+
+*Display* Standard Windows Font "New Courier".
+
+*Display7Segment* Font im Design einer 7-Seqment Anzeige.
+
+*DisplayDotMatrix* Font im Design einer Dot-Matrix Anzeige.
+
+Monitore zeigen die übergebenen Daten an und eignen sich für mehrzeilige Ausgaben, wie z.B. die CDU der A-10C oder das Ekran des Ka-50. 
+
+*Monitor* Standard Windows Font "New Courier".
+
+*Monitor7Segment* Font im Design einer 7-Seqment Anzeige.
+
+*MonitorDotMatrix* Font im Design einer Dot-Matrix Anzeige.
+
+>**Achtung: **
+Durch die Einschränkung der Fonts kann es zu Darstellungsproblemen bei Sonderzeichen und NICHT lateinische Schriftsystem (z.B. Kyrillisch) kommen.
+
+
+Das Kneeboard Instrument ist etwas ganz spezielles, es ist die Ikarus eigene Implementierung eines Kniebrettes für den Flugplan und weitere nützliche Informationen.
+
+Das Kneeboard bezieht seine Inhalte nicht aus DCS World, sondern aus einem Ordnerstruktur im Ikarus Ordner  ```...\Ikarus\Kneeboards```.
+Hierunter befindet sich unter anderem der Ordner 'AirportCharts' mit den Unterordnern für die einzelnen Maps und einigen Airport Charts als Beispiele.
+Der andere Ordner heißt 'Mods' und enthält weitere Unterordner mit Dokumenten der einzelnen Module. Die Unterordner unter Mods heißen genauso wie die entsprechenden Ordner in der DCS World Installation.
+
+Die entsprechenden Unterordner können um eigene Inhalte ergänzt werden.  
+Hierzu bietet es sich an die einzelnen Seiten des Kneeboard als Grafiken in PNG oder JPEG Format zu speichern.
+Das Ideale Seitenverhältnis wäre DIN A4 Hochformat.
+
+Das Kneeboard stellt die Inhalte alpahnumerisch Sortiert da, wenn den Dateinamen eine Nummer vorangestellt wird, werden die Grafiken auch in der Reihenfolge dargestellt.
+
+Das Kneeboard selber hat folgende Funktionen:
+
+*Vorblättern:* klick auf den rechten Bereich des Kneeboards.
+
+*Zurückblättern:* klick auf den linken Bereich des Kneeboards.
+
+*Rein zoomen:* klick in die rechte obere Ecke.
+
+*Raus zoomen:* klick in die linke obere Ecke.
+
+*rechtsherum drehen:* klick in die untere rechte Ecke.
+
+*linksherum drehen:* klick in die untere linke Ecke.
+
+
 <a name="Instrumentfunctions" />
 
 ### Instrumentfunctions
@@ -171,7 +223,6 @@ Die Liste der „Instrumentfunctions“ beinhaltet folgende Spalten.
 Bei einem Monitor muss folgendes beachtet werden.
 Die Textfarbe und die Anzahl der Zeichen und Zeilen muss nur in der ersten Zeile der Instrumentfunction eingetragen werden. 
 In jede Zeile gehört die entsprechende DCS ID, auch in die aller erste.
-
 
 <a name="Switch" />
 
@@ -385,7 +436,7 @@ Hier können die IP, Listener und Send Ports eingetragen werden.
 
 Rechter Bereich
 
-*Donate Button: *Falls Sie die Entwicklung Finanziell unterstützen wollen.
+*Donate Button:* Falls Sie die Entwicklung Finanziell unterstützen wollen.
 
 *Gauges Backlight:* Aktiviert die Nacht-Ansicht des Profils. Dazu sollte bei den Panels „Background Night“ und bei den Instrumenten „Images for Glass“ mit passenden Grafiken bestückt sein.
 
