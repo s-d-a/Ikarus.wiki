@@ -1,4 +1,4 @@
-##Inhaltsverzeichnis
+## Inhaltsverzeichnis
 
 1. [Einleitung](#Einleitung)
 2. [Download und Einrichten](#Download_und_Einrichten)
@@ -23,14 +23,16 @@
 8. [Windows Bildschirmeinstellungen und Ikarus Konfiguration](#Windows_Bildschirmeinstellungen_und_Ikarus_Konfiguration)
 
 <a name="Einleitung" />
-##Einleitung##
+
+## Einleitung
 
 Ikarus ist eine Software um Virtuelle Cockpits für den Flugsimulator DCS World zu erstellen und zu nutzen.
 Dafür werden über 200 Instrumente verschiedener Flugzeuge und Helikopter bereitgestellt.
 Zusätzlich gibt es noch unterschiedliche Arten von Schaltern, um über das Virtuelle Cockpit mit dem Simulator zu kommunizieren.
 
 <a name="Download_und_Einrichten" />
-##Download und Einrichten##
+
+## Download und Einrichten
 
 Die neueste Version von Ikarus finden Sie auf unser GitHub Seite unter https://github.com/s-d-a/Ikarus/archive/master.zip
 Als Stabil gekennzeichnet Versionen von Ikarus finden sie auf unserer GitHub Seite unter Release (https://github.com/s-d-a/Ikarus/releases).
@@ -55,7 +57,8 @@ Am besten nutzen Sie unser DCS ExportScript, das Sie auf unsere GitHub Seite fin
 
 
 <a name="Ikarus_Übersicht" />
-##Ikarus Übersicht##
+
+## Ikarus Übersicht
 
 Das Ikarus Hauptfenster ist grob in drei Teile aufgeteilt.
 Ganz oben ist der Karteireiter-Bereich, zum Umschalten zwischen den einzelnen Bereichen.
@@ -74,7 +77,8 @@ Zum Speichern von Ikarus-Profilen muss der Button „Save“ benutzt werden.
 Die einzelnen Karteireiter und ihre Funktionen.
 
 <a name="Instruments" />
-###Instruments###
+
+### Instruments
 
 Unter dem Karteireiter „Instrumentes“ werden alle vorhandenen Instrumente des Profils aufgelistet.
 Hier kann man über den Button „Add Record“ auch ein neues Instrument anlegen und nach dem Markieren eines Eintrages diesen durch den Button „Delete Record“ löschen.
@@ -108,7 +112,8 @@ Nach einem Klick auf dem Ordnersymbol, öffnet sich ein Dateidialog zum Auswähl
 Button Transfer: Zum Übernehmen der Einstellungen in die Übersicht.
 
 <a name="Instrumentfunctions" />
-###Instrumentfunctions###
+
+### Instrumentfunctions
 
 Unter dem Karteireiter „Instrumentfunctions“ werden die Eingangswerte des ausgewählten Instrumentes angezeigt. Hier kann man über den Button „Add Record“ auch einen neuen Eingangswert für das Instrument anlegen und nach dem Markieren eines Eintrages diesen durch den Button „Delete Record“ löschen.
 
@@ -124,7 +129,8 @@ Output: Beschreibung des Output Wertes, z.B. Angezeigter Wert von 0 bis 10 (0,10
 Test: Befindet sich Ikarus in dem „Editor Mode“ (Karteireiter Configuration), kann hier durch bewegen des Sliders die Instrumentenfunktion für den Eingangswert getestet werden. Damit ist es z.B. möglich festzustellen auf welchen Zeiger sich der Eintrag auswirkt.
 
 <a name="Switch" />
-###Switch###
+
+### Switch
 
 Unter dem Karteireiter „Switch“ werden die Schalter, Taster und Drehregler angezeigt. Hier kann man über den Button „Add Record“ auch einen neuen Schalter anlegen und nach dem Markieren eines Eintrages diesen durch den Button „Delete Record“ löschen.
 
@@ -197,7 +203,8 @@ Es gibt verschiedene Typen von Tastern, Schaltern und Drehregler die alle für u
 *ButtonPanelOffOn:* Dieser Taster verhält sich wie ein ButtonOffOn, blendet aber das angegebene Panel ein oder aus. In der Input Spalte wird die ID des anzuzeigenden Panels angegeben. Die Output Spalte bleibt dabei leer.
 
 <a name="Lamps" />
-###Lamps###
+
+### Lamps
 
 Unter dem Karteireiter „Lamps“ werden die Lampen angezeigt. Hier kann man über den Button „Add Record“ auch eine neue Lampe anlegen und nach dem markieren eines Eintrages diesen durch den Button „Delete Record“ löschen.
 
@@ -235,7 +242,8 @@ Siehe dazu die Dokumentation vom DCS ExportScript zum Thema „Erstellen einer E
 Für alle durch das DCS ExportScript unterstütze Module gibt es eine passende Datei, die mit Ikarus mit geliefert wird.
 
 <a name="Accessories" />
-###Accessories###
+
+### Accessories
 
 Unter dem Karteireiter „Accessories“ werden alle vorhandenen Accessoire des Profils aufgelistet.
 Hier kann man über den Button „Add Record“ auch ein neues Accessoire anlegen und nach dem markieren eines Eintrages diesen durch den Button „Delete Record“ löschen.
@@ -267,7 +275,8 @@ Nach einem Klick auf dem Ordnersymbol, öffnet sich ein Dateidialog zum Auswähl
 Button Transfer: Zum Übernehmen der Einstellungen in die Übersicht.
 
 <a name="Configuration" />
-###Configuration###
+
+### Configuration
 
 Unter dem Karteireiter „Configuration“ können im oberen Bereich „Network“  die Netzwerkeinstellungen für Ikarus getätigt werden.
 
@@ -320,7 +329,8 @@ Button Transfer: Zum Übernehmen der Einstellungen in die Übersicht.
 Die Panel Hintergrundgrafiken sollten der in Width und Hight angegebenen Größe entsprechen, ansonsten wird die Grafik abgeschnitten oder der Rest des Panels transparent dargestellt.
 
 <a name="Log" />
-###Log###
+
+### Log
 
 Die „Log“ Übersicht beinhaltet, je nachdem welche Log Option unter Configuration aktiviert wurde, die aufgezeichneten Datenein- und ausgänge sowie mögliche Fehlermeldungen.
 
@@ -334,7 +344,8 @@ Das Loggen sollte nur im Fehlerfall und zur Analyse kurzzeitig aktiviert werden,
 
 
 <a name="Beschreibung_des_Editor_Mode" />
-##Beschreibung des Editor Mode##
+
+## Beschreibung des Editor Mode
 
 Wenn der Editor Mode aktiviert ist, wird im unteren Bereich des Ikarus Hauptfensters der zusätzliche Button „Refresh“ angezeigt.
 Dieser Button dient dazu die Ansicht des Cockpit-Panels zu aktualisieren.
@@ -349,12 +360,15 @@ Schalter lassen sich nur verschieben, wenn der Mausklick innerhalb des Orangefar
 Falls Objekte beim Bewegen anfangen herum zuspringen, vergrößern Sie sie einfach oder editieren Sie die Position über die X und Y Werte.
 
 <a name="Erstellen_eines_neuen_Ikarus-Profils" />
-##Erstellen eines neuen Ikarus-Profils##
+
+## Erstellen eines neuen Ikarus-Profils
 
 Um ein neues Ikarus-Profil zu erstellen, kann wie folgt vorgegangen werden.
 
 <a name="Vorbereiten" />
-###Vorbereiten###
+
+### Vorbereiten
+
 Auf den „Configuration“ Karteireiter den Button „New Profile“ klicken um ein neues leeres Profil zu erstellen.
 Aktivieren Sie den „Editor Mode“!
 Auf dem selben Karteireiter muss ein Cockpit Panel angelegt werden. Dazu den Button „Add Record“ klicken und in der Liste der „Cockpit Panels“ auf den Button „Detail“ klicken.
@@ -366,7 +380,9 @@ In dem sich öffnenden Fenster müssen folgende Daten angegeben werden.
 - Background Night: Bilddatei für den Nacht-Ansicht Hintergrund des Panels. (Optional)
 
 <a name="Instrumente" />
-###Instrumente###
+
+### Instrumente
+
 Auf den „Instrumentes“ Karteireiter den Button „Add Record“ klicken.
 Bei dem neu erstellten Eintrag in der Liste, auf den Button „Detail“ klicken.
 In dem sich öffnenden Fenster müssen folgende Daten angegeben werden.
@@ -386,7 +402,9 @@ Um das Instrument in der Größe zu ändern, positionieren Sie den Mauszeiger ü
 Die Position, Größe und die Rotation des Instrumentes können sie auch bei den jeweiligen Spalten in der Liste Ändern. Die Ansicht wird aber erst nach einem klick auf den „Refresh“ Button aktualisiert.
 
 <a name="Funktionen_eines_Instrumentes" />
-###Funktionen eines Instrumentes###
+
+### Funktionen eines Instrumentes
+
 Welche Daten das Instrument anzeigen soll, wird auf den Karteireiter „Intrumentfunction“ eingestellt. 
 Dazu muss vorher das einzustellende Instrument angeklickt werden. Anschließend wird auf dem Karteireiter „Intrumentfunction“ durch einen Klick auf den Button „Add Record“ ein neuer Eintrag erzeugt. Durch bewegen des Sliders sehen Sie auf welche Instrumenten Funktion dieser Eingangswert sich auswirkt.
 Suchen Sie sich aus der Export Datei die ID der entsprechenden Funktion raus und tragen Sie diese in die Spalte „DCS ID“ ein. In die Spalte „ID Fct“ können Sie einfach die entsprechende Beschreibung übernehmen.
@@ -411,7 +429,9 @@ Variometer.controller		= controllers.Variometer
 Falls es sich bei den Instrument um ein Display handelt, muss in der Spalte „Asci“ der Haken gesetzt werden. Damit wird der Eingangswert nicht weiter ausgewertet, sondern direkt angezeigt.
 
 <a name="Schalter" />
-###Schalter###
+
+### Schalter
+
 Auf dem Karteireiter „Switch“ den Button „Add Record“ klicken.
 Bei dem neu erstellten Eintrag in der Liste, auf den Button „Detail“ klicken.
 In dem sich öffnenden Fenster müssen folgende Daten angegeben werden.
@@ -431,7 +451,9 @@ Die Position, Größe und Rotation des Schalters lässt sich, wie unter Instrume
 Die roten Schaltflächen verschiedener Schalter sollten sich nicht überdecken, ansonsten läst sich die Schalter nicht eindeutig bedienen.
 
 <a name="Lampen" />
-###Lampen###
+
+### Lampen
+
 Auf dem Karteireiter „Lamps“ den Button „Add Record“ klicken.
 Bei dem neu erstellten Eintrag in der Liste, auf den Button „Detail“ klicken.
 In dem sich öffnenden Fenster müssen folgende Daten angegeben werden.
@@ -448,7 +470,9 @@ Falls sie einen Fehler gemacht haben, öffnen Sie das Detail-Fenster noch einmal
 Die Position, Größe und Rotation der Lampe lässt sich, wie unter Instrumente beschrieben, ändern.
 
 <a name="Accessoires" />
-###Accessoires###
+
+### Accessoires
+
 Auf dem Karteireiter „Accessories“ den Button „Add Record“ klicken.
 Bei dem neu erstellten Eintrag in der Liste, auf den Button „Detail“ klicken.
 In dem sich öffnenden Fenster müssen folgende Daten angegeben werden.
@@ -463,13 +487,15 @@ Falls sie einen Fehler gemacht haben, öffnen Sie das Detail-Fenster noch einmal
 Die Position, Größe und Rotation des Accessoire lässt sich, wie unter Instrumente beschrieben, ändern.
 
 <a name="Editieren_eines_vorhandenen_Ikarus-Profils" />
-##Editieren eines vorhandenen Ikarus-Profils##
+
+## Editieren eines vorhandenen Ikarus-Profils
 
 Bei bestehenden Profilen können Sie alles ändern, ob nun die Position, Größe und Anzahl der Panels, oder der anderen Objekte, wie den Instrumenten, Schaltern, Lampen und Accessoire, oder einfach nur die Grafiken.
 Dazu nutzen Sie einfach nur das unter „Erstellen eines neuen Ikarus-Profils“ beschriebene Vorgehen.
 
 <a name="Bestimmungen_für_die_verwendeten_Grafiken" />
-##Bestimmungen für die verwendeten Grafiken##
+
+## Bestimmungen für die verwendeten Grafiken
 
 Alle Grafiken für die Hintergründe, Rahmen, Instrumentenglässer, Schalter, Lampen und Accessoire bitte im PNG Format abspeichern, da nur dieses Format eine Vernünftige Unterstützung für Transparenz bietet. Die dabei genutzte Farbtiefe spielt keine Rolle.
 
@@ -481,7 +507,8 @@ Bei einen Kippschalter muss z.B. die Basis immer in der Mitte liegen.
 Für Drehregler (Rotarys) und Drehschalter (MultiSwiches) wird nur eine Grafik benötigt, da die Grafik hier nur gedreht wird. Daher ist es wichtig, das die Grafik quadratisch ist und die Mitte des Drehgriffes in der Mitte der Grafik liegt.
 
 <a name="Windows_Bildschirmeinstellungen_und_Ikarus_Konfiguration" />
-##Windows Bildschirmeinstellungen und Ikarus Konfiguration##
+
+## Windows Bildschirmeinstellungen und Ikarus Konfiguration
 
 Unter Windows kann man Monitore unterschiedlich positionieren. Dies hat dann entsprechende Auswirkungen auf die Einstellungen in Ikarus.
 
