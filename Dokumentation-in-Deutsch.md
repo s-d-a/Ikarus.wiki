@@ -69,10 +69,14 @@ Das Ikarus Hauptfenster ist grob in drei Teile aufgeteilt.
 Ganz oben ist der Karteireiter-Bereich, zum Umschalten zwischen den einzelnen Bereichen.
 Es gibt hier die Karteireiter „Instruments“, „Intrumentfunction“, „Switches“, „Lamps“, „Accessories“, „Configuration“ und „Log“.
 
+[[images/Ikarus-Main-Menu.png]]
+
 Darunter befindet sich der eigentliche Konfigurationsbereich, des jeweiligen Karteireiters.
 
 Ganz unten befindest sich der Bereich für die Buttons.
 Hier gibt es die Buttons „Add Record“, „Delete Record“, „Capture“, „Exit“, „Show/Close Cockpit“, „Load“ und „Save“.
+
+[[images/Ikarus-Main-Buttons.png]]
 
 Die Buttons „Add Record“ und „Delete Record“ dienen zum Erzeugen und Entfernen von neuen Einträgen (für Instrumenten, Instrumentenfunktion, Schaltern, Lampen und Zubehör) auf den angezeigten Karteireiter-Bereich.
 
@@ -438,6 +442,8 @@ Rechter Bereich
 
 *Donate Button:* Falls Sie die Entwicklung Finanziell unterstützen wollen.
 
+*Light Color ADI:* Hier kann ein Hexadezimaler Farbwert der Beleuchtung der ADI Kugel angegeben werden, wenn das "Gauges Backlight" aktiviert ist.
+
 *Gauges Backlight:* Aktiviert die Nacht-Ansicht des Profils. Dazu sollte bei den Panels „Background Night“ und bei den Instrumenten „Images for Glass“ mit passenden Grafiken bestückt sein.
 
 *Editor Mode:* Aktiviert den Editor Mode von Ikarus, dazu später mehr.
@@ -447,6 +453,8 @@ Rechter Bereich
 *Log Switches only:* Aktiviert das detaillierte Aufzeichnen der Ausgangswerte für die Schalter.
 
 *Button „New Profil“:* Erzeugt ein neues, leeres Profil.
+
+[[images/Ikarus-Main-CheckBoxes.png]]
 
 In der Übersicht der „Cockpit Panels“ werden die Panels für das Profil aufgelistet. Hier kann über den Button „Add Record“ ein neues Panel angelegt und nach dem Markieren eines Eintrages diesen durch den Button „Delete Record“ gelöscht werden.
 
@@ -761,6 +769,6 @@ Zwei Monitore untereinander, wobei der Monitor Nummer 1 für das Spiel vorgesehe
 
 Windows Bildschirmeinstellungen	
 
-[[images/Ikarus-Optionen-H.PNG]]
+[[images/Ikarus-Optionen-V.PNG]]
 
 Ikarus Konfiguration
