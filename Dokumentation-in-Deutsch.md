@@ -160,6 +160,8 @@ Es gibt drei verschiedenen Arten von Displays, die sich in der dargestellten Sch
 
 *DisplayDotMatrix* Font im Design einer Dot-Matrix Anzeige.
 
+[[images/Display.PNG]]
+
 Monitore zeigen die übergebenen Daten an und eignen sich für mehrzeilige Ausgaben, wie z.B. die CDU der A-10C oder das Ekran des Ka-50. 
 
 *Monitor* Standard Windows Font "New Courier".
@@ -522,6 +524,8 @@ Das Loggen sollte nur im Fehlerfall und zur Analyse kurzzeitig aktiviert werden,
 
 Wenn der Editor Mode aktiviert ist, wird im unteren Bereich des Ikarus Hauptfensters der zusätzliche Button „Refresh“ angezeigt.
 Dieser Button dient dazu die Ansicht des Cockpit-Panels zu aktualisieren.
+
+Der Editor Mode aktiviert den Test Slider auf dem Instrumentfunctions Karteireiter. Dadurch ist es möglich zusehen welche Eingabewerte sich auf welchen Zeiger auswirken.
 
 Im Editor Mode ist es möglich alle Objekte (Instrumente, Schalter, Lampen und Accessoire) mit der Maus zu positionieren, dazu muss das Objekt mit der linken Maustaste angeklickt und dann mit gedrückter Taste verschoben werden. Zusätzlich ist es möglich, das Objekt in der Größe zu skalieren, dazu muss die Maus über das Objekt positioniert und am Mausrad gedreht werden.
 
