@@ -17,6 +17,7 @@ You get pre-configured solutions for the DCS modules:
 - MiG-29G
 - Mig-29S
 - P-51D
+- SpitfireLFMkIX
 - SU-25
 - SU-27
 - SU-33
