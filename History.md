@@ -43,3 +43,5 @@ Please use the generic class Label.
 - LampOnOff80x200
 
 Please use the generic class LampOnOff.
+
+And for Displays please use the generic Display class.
