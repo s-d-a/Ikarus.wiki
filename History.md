@@ -44,4 +44,4 @@ Please use the generic class Label.
 
 Please use the generic class LampOnOff.
 
-And for Displays please use the generic Display class.
+For Displays please use the generic DisplayDefault, Display7Segment or DisplayDotMatrix class.
