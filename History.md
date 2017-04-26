@@ -1,3 +1,5 @@
+## Update 1.1.0.0
+- Spitfire added (Beta)
 
 ## Update 0.9945
 - Kneeboard, for bmpmaps (png/jpg - files)
