@@ -23,7 +23,7 @@ The bitmap size and the contour now define the following controls:
 - LampOnOff
 - Label
 
-###The following classes are no longer supported:
+## The following classes are no longer supported:
 
 - Button45x45
 - Button70x70
