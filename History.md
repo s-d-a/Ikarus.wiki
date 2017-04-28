@@ -25,7 +25,7 @@ The bitmap size and the contour now define the following controls:
 
 #### For Displays please use the generic DisplayDefault, Display7Segment or DisplayDotMatrix class.
 
-## The following classes are no longer supported:
+### The following classes are no longer supported:
 
 - Button45x45
 - Button70x70
