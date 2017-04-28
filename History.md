@@ -25,7 +25,7 @@ The bitmap size and the contour now define the following controls:
 
 #### For Displays please use the new generic DisplayDefault, Display7Segment or DisplayDotMatrix class.
 
-- Input field:  The color ( 95E298 for green )
+- Input field:  The color  of displayed characters ( 95E298 for green )
 - Output field: The number of displayed characters
 
 Please look at our examples.
