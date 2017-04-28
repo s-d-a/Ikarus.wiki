@@ -23,6 +23,8 @@ The bitmap size and the contour now define the following controls:
 - LampOnOff
 - Label
 
+#### For Displays please use the generic DisplayDefault, Display7Segment or DisplayDotMatrix class.
+
 ## The following classes are no longer supported:
 
 - Button45x45
@@ -45,5 +47,3 @@ Please use the generic class Label.
 - LampOnOff80x200
 
 Please use the generic class LampOnOff.
-
-#### For Displays please use the generic DisplayDefault, Display7Segment or DisplayDotMatrix class.
