@@ -23,7 +23,12 @@ The bitmap size and the contour now define the following controls:
 - LampOnOff
 - Label
 
-#### For Displays please use the generic DisplayDefault, Display7Segment or DisplayDotMatrix class.
+#### For Displays please use the new generic DisplayDefault, Display7Segment or DisplayDotMatrix class.
+
+- Input field:  The color ( 95E298 for green )
+- Output field: The number of displayed characters
+
+Please look at our examples.
 
 ### The following classes are no longer supported:
 
