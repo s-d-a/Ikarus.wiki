@@ -35,7 +35,7 @@ Please look at our examples.
 - Button45x45
 - Button70x70
 
-Please use the generic class Button.
+#### Please use the generic class Button.
 
 - Label200x100
 - Label200x200
@@ -43,7 +43,7 @@ Please use the generic class Button.
 - Label300x200
 - Label400x400
 
-Please use the generic class Label.
+#### Please use the generic class Label.
 
 - LampOnOff100x40
 - LampOnOff200x80
@@ -51,4 +51,4 @@ Please use the generic class Label.
 - LampOnOff70x70
 - LampOnOff80x200
 
-Please use the generic class LampOnOff.
+#### Please use the generic class LampOnOff.
