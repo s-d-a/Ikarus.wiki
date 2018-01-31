@@ -102,7 +102,7 @@ The list of instruments includes the following columns.
 
 *Pos. Y:* Vertical position of the instrument on the respective panel, in pixels.
 
-*Size px:* size (width) of the instrument in pixels, the height is scaled to fit.
+*Size px:* Size (width) of the instrument in pixels, the height is scaled to fit.
 
 *Rotate:* The indication in degrees rotates the instrument clockwise.
 
@@ -315,7 +315,7 @@ Without name: For the "Detail" button for defining the lamp.
 
 *Pos. Y:* Vertical position of the lamp on the respective panel, in pixels.
 
-*Size px:* size (width) of the lamp in pixels, the height is scaled to fit.
+*Size px:* Size (width) of the lamp in pixels, the height is scaled to fit.
 
 *Rotate:* The indication in degrees rotates the lamp clockwise.
 
@@ -363,7 +363,7 @@ The list of accessories includes the following columns.
 
 *Pos. Y:* Vertical position of the accessory on the respective panel, in pixels.
 
-*Size px:* size (width) of the accessory in pixels, the height is scaled to fit.
+*Size px:* Size (width) of the accessory in pixels, the height is scaled to fit.
 
 *Rotate:* The indication in degrees rotates the accessory in a clockwise direction.
 
@@ -439,7 +439,7 @@ The list of "Cockpit Panels" includes the following columns.
 
 *Background Day:* Name of the image file, for the normal background of the panel.
 
-*Background Night:* name of the image file, for the night view background of the panel.
+*Background Night:* Name of the image file, for the night view background of the panel.
 
 The values ​​in the columns can all be edited later. But this is only for the columns "Pos. X "," Pos.Y "," Width "and" Height "for exact positioning of the panel makes sense.
 
@@ -455,7 +455,7 @@ Pos. X / Pos. Y:* Vertical and horizontal position of the panel. The coordinates
 
 *Background Day:* Name of the image file, for the normal background of the panel.
 
-*Background Night:* name of the image file, for the night view background of the panel.
+*Background Night:* Name of the image file, for the night view background of the panel.
 
 After clicking on the folder icon, a file dialog opens for selecting the image file. Button Transfer: To apply the settings to the overview. 
 
