@@ -2,6 +2,7 @@ You get pre-configured solutions for the DCS modules:
 
 - A-10A
 - A-10C
+- AJS37
 - BF-109-K
 - F-15C
 - F-5E
@@ -17,6 +18,7 @@ You get pre-configured solutions for the DCS modules:
 - MiG-29G
 - Mig-29S
 - P-51D
+- SA342
 - SpitfireLFMkIX
 - SU-25
 - SU-27
