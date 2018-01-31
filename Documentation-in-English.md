@@ -708,7 +708,7 @@ Two monitors next to each other, with the monitor number 1 intended for the game
 
 Windows screen settings
 
-[[images/Ikarus-Optionen-H.PNG]]
+[[images/Ikarus-Optionen-V.PNG]]
 
 Two monitors with each other, with the monitor number 1 is intended for the game.
 
@@ -716,4 +716,4 @@ Two monitors with each other, with the monitor number 1 is intended for the game
 
 Windows screen settings
 
-[[images/Ikarus-Optionen-V.PNG]]
+[[images/Ikarus-Optionen-H.PNG]]
