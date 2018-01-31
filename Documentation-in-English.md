@@ -12,12 +12,15 @@
   * *[Log](#Log)*
 4. [Description of editor mode](#Description_of_editor_mode)  
 5. [Create a new Ikarus profile](#Create_a_new_Ikarus_profile)
-  * *[Vorbereiten](#Vorbereiten)*
-  * *[Instrumente](#Instrumente)*
-  * *[Funktionen eines Instrumentes](#Funktionen_eines_Instrumentes)*
-  * *[Schalter](#Schalter)*
-  * *[Lampen](#Lampen)*
+  * *[To prepare](#To_prepare)*
+  * *[Instruments](#Instruments)*
+  * *[Functions of instrument](#Functions_of_instrument)*
+  * *[Switch](#Switch)*
+  * *[Lamps](#Lamps)*
   * *[Accessoires](#Accessoires)*
+6. [Editing an existing Icarus profile](#Editing_an_existing_Icarus_profile)
+7. [Provisions for the graphics used](#Provisions_for_the_graphics_used)
+8. [Windows screen settings and icarus configuration](#Windows_screen_settings_and_icarus_configuration)
 
 Instruments
 
