@@ -1,6 +1,6 @@
 ## Table of Contents
 
-1. [Instruction](#Instruction)
+1. [Instructions](#Instruction)
 2. [Download and setup](#Download_and_setup)
 3. [Ikarus over view](#Ikarus_overview)
   * *[Instruments](#Instruments)*
