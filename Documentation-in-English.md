@@ -347,25 +347,167 @@ After clicking on the folder icon, a file dialog opens for selecting the image f
 
 ### Accessories
 
+Under the tab "Accessories" all existing accessories of the profile are listed. Here you can create a new accessory via the button "Add Record" and delete it after marking an entry by clicking the button "Delete Record".
+
+The list of accessories includes the following columns.
+
+*Without name:* For the button "Detail" to define the accessory.
+
+*ID:* Unique ID of the created accessory.
+
+*Panel:* ID of the panel on which the accessory is to be displayed.
+
+*Description:* Designation of the accessory.
+
+*Pos. X:* Horizontal position of the accessory on the respective panel, in pixels.
+
+*Pos. Y:* Vertical position of the accessory on the respective panel, in pixels.
+
+*Size px:* size (width) of the accessory in pixels, the height is scaled to fit.
+
+*Rotate:* The indication in degrees rotates the accessory in a clockwise direction.
+
+*Image:* Name of the image file to be drawn as an accessory.
+
+The values ​​in the columns can all be edited later, but this is only possible for the columns "Pos. X "," Pos.Y "," Size px "and" Rotate "for exact positioning of the accessory makes sense.
+
+Clicking on the "Detail" button opens a small subwindow for easy definition of the accessory. Here you can make his settings under the following points.
+
+Panel: Selection of the panel on which the accessory should be displayed. (Panels must first be created under the tab "Configuration".)
+
+*Name:* For the description of the accessory.
+
+*Pos. X / Pos. Y:* Vertical and horizontal position of the accessory on the panel, the coordinates describe the upper left corner of the accessory.
+
+*Size:* The size, in pixels, in which the accessory should be displayed.
+
+*Rotate:* The rotation, in degrees, of the accessory
+
+*Image:* Name of the image file of the accessory.
+
+After clicking on the folder icon, a file dialog opens for selecting the image file. Button Transfer: To apply the settings to the overview. 
+
 <a name="Configuration" />
 
 ### Configuration
+
+Under the tab "Configuration" the network settings for Ikarus can be made in the upper section "Network".
+
+Here the IP, listener and send ports can be entered.
+
+*IP:* The IP address under which the DCS ExportScript is accessible, normally it is 127.0.0.1 for Localhost, if DCS with the ExportScript and Ikarus are running on the same computer. Otherwise, here comes the IP address of the computer purely on the DCS and the ExportScript is running.
+
+*Port Listener:* Port number under which Ikarus listens to the data from the DCS ExportScript, default value 1625.
+
+*Port Sender:* Port number at the Ikarus the data for the DCS ExportScript sends default value 26027.
+
+Right area
+
+*Donate Button:* If you want to support the development financially.
+
+*Light Color ADI:* Here, a hexadecimal color value of the illumination of the ADI sphere can be specified, if the "Gauges Backlight" is activated.
+
+Gauges Backlight: Activates the night view of the profile. This should be equipped with the panels "Background Night" and the instruments "Images for Glass" with appropriate graphics.
+
+*Editor Mode*: Activates Ikarus Editor Mode, more on that later.
+
+*Log Details:* Enables detailed recording of input values ​​and their processing.
+
+*Log Switches only:* Enables detailed recording of the output values ​​for the switches.
+
+*Button "New profile":* Creates a new, empty profile. 
+
+[[images/Ikarus-Main-CheckBoxes.png]]
+
+The overview of the "Cockpit Panels" lists the panels for the profile. Here you can create a new panel via the button "Add Record" and delete it after marking an entry by clicking the button "Delete Record".
+
+The list of "Cockpit Panels" includes the following columns.
+
+*Without name:* For the button "Detail" for defining a panel.
+
+*Refresh:* Check this box if the panel is above another and this panel should always be on top.
+
+*Panel:* Unique ID of the created panels.
+
+*Description:* Name of the panel, will be displayed later in the detail window.
+
+*Pos. X:* Horizontal position of the panel, in pixels. The specification refers to all monitors, eg 0 is on the far left of the first Windows monitor.
+
+*Pos. Y:* Vertical position of the panel, in pixels. The specification refers to all monitors, eg 0 is at the top of the first Windows monitor.
+
+*Width / Height:* The size (width and height) of the panels in pixels.
+
+*Background Day:* Name of the image file, for the normal background of the panel.
+
+*Background Night:* name of the image file, for the night view background of the panel.
+
+The values ​​in the columns can all be edited later. But this is only for the columns "Pos. X "," Pos.Y "," Width "and" Height "for exact positioning of the panel makes sense.
+
+Clicking on the "Detail" button opens a small subwindow for easy definition of the panel. Here you can make his settings under the following points.
+
+*Panel:* Unique ID of the panel.
+
+*Description:* For the description of the panel, the window will be displayed later in the detail
+
+Pos. X / Pos. Y:* Vertical and horizontal position of the panel. The coordinates describe the upper left corner of the panel.
+
+*Width / Height:* The size (width and height) of the panels, in pixels.
+
+*Background Day:* Name of the image file, for the normal background of the panel.
+
+*Background Night:* name of the image file, for the night view background of the panel.
+
+After clicking on the folder icon, a file dialog opens for selecting the image file. Button Transfer: To apply the settings to the overview. 
+
+>**Attention**: The panel background graphics should match the size specified in Width and Hight, otherwise the graphic will be cropped or the rest of the panel will be transparent.
 
 <a name="Log" />
 
 ### Log
 
+Depending on which Log option was activated under Configuration, the "Log" overview contains the recorded data inputs and outputs as well as possible error messages.
+
+This data is needed in case of an error for more detailed analysis. Simply click on the "Copy to clipboard" button and paste the contents of the clipboard into a text document or e-mail.
+
+The button "Refresh" updates the log view.
+
+>**Attention:** The logging should only be activated for a short time in case of an error and for analysis, otherwise large amounts of data can be generated which lead to a high memory load. 
+
 <a name="Description_of_editor_mode" />
 
 ## Description of editor mode
+
+If Editor Mode is activated, the additional button "Refresh" will be displayed at the bottom of the Ikarus main window. This button is used to update the cockpit panel view.
+
+The editor mode activates the test slider on the instrument functions tab. This makes it possible to see which input values ​​affect which pointer.
+
+In the editor mode it is possible to position all objects (instruments, switches, lamps and accessories) with the mouse. For this, the object must be clicked with the left mouse button and then moved with the button pressed. In addition, it is possible to resize the object by positioning the mouse over the object and rotating it on the mouse wheel.
+
+For switches and lamps, an orange frame is drawn around the object to make positioning easier for transparent graphics. For switches, one or two red framed areas are additionally drawn, depending on the type. These areas represent the area responsible for the click event, for operating the switch. Care must be taken that the red areas on adjacent switches do not overlap. Otherwise it could be difficult to operate the switch. Switches can only be moved if the mouse clicks within the orange area.
+
+>**Attention:** If objects start to jump around when moving, just zoom in or edit the position above the X and Y values. 
 
 <a name="Create_a_new_Ikarus_profile" />
 
 ## Create a new Ikarus profile
 
+To create a new Icarus profile, proceed as follows.
+
 <a name="To_prepare" />
 
 ### To prepare
+
+Click the button "New Profile" on the "Configuration" tab to create a new empty profile. Activate the "Editor Mode"!
+
+A cockpit panel must be created on the same tab. Click on the button "Add Record" and click on the button "Detail" in the list of "Cockpit Panels".
+
+The following data must be specified in the window that opens.
+
+- Description: For the description of the panel, the window will be displayed later in the detail
+- Pos. X / Pos. Y: Vertical and horizontal position of the panel, the coordinates describe the upper left corner of the panel.
+- Width / Height: The size (width and height) of the panel, in pixels.
+- Background Day: Image file for the normal background of the panel.
+- Background Night: Image file for the night view Background of the panel. (Optional) 
 
 <a name="Instruments" />
 
