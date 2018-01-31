@@ -762,7 +762,7 @@ Zwei Monitore nebeneinander, wobei der Monitor Nummer 1 für das Spiel vorgesehe
 
 Windows Bildschirmeinstellungen
 
-[[images/Ikarus-Optionen-H.PNG]]
+[[images/Ikarus-Optionen-V.PNG]]
 
 Ikarus Konfiguration
 
@@ -773,6 +773,6 @@ Zwei Monitore untereinander, wobei der Monitor Nummer 1 für das Spiel vorgesehe
 
 Windows Bildschirmeinstellungen	
 
-[[images/Ikarus-Optionen-V.PNG]]
+[[images/Ikarus-Optionen-H.PNG]]
 
 Ikarus Konfiguration
