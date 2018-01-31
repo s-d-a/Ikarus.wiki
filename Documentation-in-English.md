@@ -22,21 +22,13 @@
 7. [Provisions for the graphics used](#Provisions_for_the_graphics_used)
 8. [Windows screen settings and icarus configuration](#Windows_screen_settings_and_icarus_configuration)
 
-Instruments
-
-Instruments functions
-
-Switch
-
-Lamps
-
-Accessories
-
-Log
-
 <a name="Instruction" />
 
 ## Instruction
+
+Ikarus is a software to create and use Virtual Cockpits for the flight simulator DCS World.
+For more than 200 instruments of various aircraft and helicopters are provided.
+In addition, there are different types of switches to communicate with the simulator via the Virtual Cockpit. 
 
 <a name="Download_and_setup" />
 
