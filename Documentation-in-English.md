@@ -154,7 +154,7 @@ Monitors display the transferred data and are suitable for multi-line editions, 
 
 *MonitorDotMatrix* Font in the design of a dot-matrix display. 
 
->**Attention: ** 
+>**Attention:** 
 Due to the limitation of the fonts there can be problems with special characters and NOT latin writing system (eg Cyrillic).
 
 The Kneeboard Instrument is something very special, it is Ikarus own implementation of a knee board for the flight plan and other useful information.
