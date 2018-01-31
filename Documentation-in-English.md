@@ -2,7 +2,7 @@
 
 1. [Instructions](#Instruction)
 2. [Download and setup](#Download_and_setup)
-3. [A Ikarus over view](#Ikarus_overview)
+3. [The Ikarus over view](#Ikarus_overview)
   * *[Instruments](#Instruments)*
   * *[Instrumentfunctions](#Instrumentfunctions)*
   * *[Switch](#Switch)*
@@ -10,8 +10,8 @@
   * *[Accessories](#Accessories)*
   * *[Configuration](#Configuration)*
   * *[Log](#Log)*
-4. [A description of editor mode](#Description_of_editor_mode)  
-5. [Create a new Ikarus profile](#Create_a_new_Ikarus_profile)
+4. [The description of editor mode](#Description_of_editor_mode)  
+5. [How to create a new Ikarus profile](#Create_a_new_Ikarus_profile)
   * *[To prepare](#To_prepare)*
   * *[Instruments](#Instruments)*
   * *[Functions of instrument](#Functions_of_instrument)*
@@ -56,7 +56,7 @@ For the operation of Ikarus a suitable export script is needed so that Icarus ca
 
 <a name="Ikarus_overview" />
 
-## Ikarus overview
+## The Ikarus overview
 The Ikarus main window is roughly divided into three parts.
 
 At the top is the tab area, for switching between the individual areas. There are the tabs "Instruments", "Intrumentfunction", "Switches", "Lamps", "Accessories", "Configuration" and "Log". 
