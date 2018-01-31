@@ -130,7 +130,7 @@ Click on the button "Detail" to open a small subwindow for easy definition of th
 
 After clicking on the folder icon, a file dialog opens for selecting the image file. Button Transfer: To apply the settings to the overview.
 
-Special instruments
+###### Special instruments
 
 There are three special "instruments". These are the display, the monitor and the Kneeboard.
 
@@ -138,11 +138,14 @@ Displays show the transferred data and are especially suitable for frequencies o
 
 There are three different types of displays that differ in the font shown.
 
-Display Standard Windows Font "New Courier".
+*Display* Standard Windows Font "New Courier".
 
-Display7Segment Font in the design of a 7-segment display.
+*Display7Segment* Font in the design of a 7-segment display.
 
-DisplayDotMatrix Font in the design of a dot-matrix display. 
+*DisplayDotMatrix* Font in the design of a dot-matrix display. 
+
+[[images/Display.PNG]]
+
 <a name="Instrumentfunctions" />
 
 ### Instrumentfunctions
