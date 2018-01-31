@@ -513,9 +513,85 @@ The following data must be specified in the window that opens.
 
 ### Instruments
 
+Click on the button "Add Record" on the "Instruments" tab.
+
+For the newly created entry in the list, click on the button "Detail".
+
+The following data must be specified in the window that opens.
+
+- Panel: The panel on which the instrument is to be displayed.
+- Class: Select the desired instrument, see the instrument overview.
+- Name: For the naming of the instrument. (Optional)
+- Pos. X / Pos. Y: Vertical and horizontal position of the instrument on the panel, the coordinates describe the upper left corner of the instrument. (Optional)
+- Size: The size, in pixels, in which the instrument should be displayed. (Optional)
+- Rotate: The rotation, in degrees, of the instrument. (Optional)
+- Image for Frame / Image for Glass: Name of the respective image file. (Optional) 
+
+All settings marked Optional can also be made later.
+
+With a click on the "Transfer" button, the settings are transferred to the list.
+
+After clicking on the "Refresh" button, the new instrument will be displayed on the panel.
+
+If you now find that you have selected the wrong instrument, just open the detail window and change the instrument there. Then you have to refresh the view again with the "Refresh" button.
+
+Now you can move the instrument to the desired position with the mouse. Click on the instrument with the left mouse button and keep it pressed.
+
+To resize the instrument, position the pointer over the instrument and rotate the mouse wheel.
+
+You can also change the position, size and rotation of the instrument in the respective columns in the list. The view is updated but only after a click on the "Refresh" button. 
+
 <a name="Functions_of_instrument" />
 
 ### Functions of instrument
+
+The data to be displayed by the instrument is set to the "Intrument function" tab.
+
+For this purpose, the instrument to be set must first be clicked.
+
+Then a new entry is created on the tab "Intrumentfunction" by clicking on the button "Add Record".
+
+By moving the slider you can see which instrument function this input value has.
+
+Select the ID of the corresponding function from the export file and enter it in the column "DCS ID".
+
+In the column "ID Fct" you can simply adopt the corresponding description.
+
+Normally you can leave the default values ​​in the input and output column. For instruments that do not have a linear progression of the scale, enter the values ​​that describe the non-linear progression in the Input and Output column.
+
+Example: A-10C Variometer (VVI), the instrument has a positive and negative scale with non-linear gradient.
+
+In the A-10C.lua ExportScript the following is noted for this instrument: [12] = "%.4f", -- Variometer (VVI) {-1.0, -0.5, -0.29, 0.29, 0.5, 1.0} {-6000, -2000, -1000, 1000, 2000, 6000}
+
+We are interested in the information in the curly brackets. The first parenthesis block indicates the input values ​​and the second parenthesis block indicates what should be displayed. The content of the first brackets block can be adopted in the input column and only needs to be extended by a 0 in the middle.
+
+For the output column it gets a little bit more complicated. Here you should create a screenshot of the instrument and load it into a graphics program. Then it has to be measured with an angle measurement function how big the angle between the 0 position and 1000 is, this value is then written to the corresponding input value in the output column. The measurement must be made for all values ​​and always specify the angle from the 0 position.
+
+Finally, the following should be in the input and output column.
+
+Input: -1.0, -0.5, -0.29, 0, 0.29, 0.5, 1.0 Output: -170, -85, -50, 0, 50, 85, 170
+
+The number of values ​​in the input and output column must always match.
+
+If the corresponding values ​​do not exist in the ExportScript file, please refer to the mainpanel_ini.lua file of the module.
+
+The following example for the VVI of the A-10C:
+
+ Variometer = CreateGauge ()
+ Variometer.  arg_number = 12
+ Variometer.  input = { - 6000 , - 2000 , - 1000 , 1000 , 2000 , 6000 }
+ Variometer.  output = { - 1.0 , - 0.5 , - 0.29 , 0.29 , 0.5 , 1.0 }
+ Variometer.  controller = controllers.  variometers 
+
+Attention If the instrument is a display or a monitor, the tick must be set in the "Asci" column. This will not change the value sent to Ikarus.
+
+In the input column, a color value can be specified in the form of a HEX value, eg 95E295 for a light green.
+
+In the Output column, the number of displayed characters must be specified for a display, eg 8. For a monitor, in addition to the number of characters displayed, the number of lines is specified, eg 24.10.
+
+The text color and the number of characters / lines must only be entered in the first line of the instrument function.
+
+Each line contains the corresponding DCS ID, including the first one. 
 
 <a name="Switch" />
 
