@@ -767,6 +767,8 @@ Windows Bildschirmeinstellungen
 Ikarus Konfiguration
 
 
+Das Panel 3 und 4 werden jetzt auf dem Monitor 2 angezeigt.
+
 Zwei Monitore untereinander, wobei der Monitor Nummer 1 für das Spiel vorgesehen ist.
 
 [[images/Monitoroptions-V-1.PNG]] [[images/Monitoroptions-V-2.PNG]]
