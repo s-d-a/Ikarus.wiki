@@ -463,7 +463,7 @@ After clicking on the folder icon, a file dialog opens for selecting the image f
 
 <a name="Log" />
 
-### Log
+### The Log
 
 Depending on which Log option was activated under Configuration, the "Log" overview contains the recorded data inputs and outputs as well as possible error messages.
 
