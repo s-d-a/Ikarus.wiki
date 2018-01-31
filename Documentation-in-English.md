@@ -146,6 +146,40 @@ There are three different types of displays that differ in the font shown.
 
 [[images/Display.PNG]]
 
+Monitors display the transferred data and are suitable for multi-line editions, such as the CDU of the A-10C or the Ekran of the Ka-50.
+
+*Monitor* Standard Windows Font "New Courier".
+
+*Monitor7Segment* Font in the design of a 7-segment display.
+
+*MonitorDotMatrix* Font in the design of a dot-matrix display. 
+
+>**Attention: ** 
+Due to the limitation of the fonts there can be problems with special characters and NOT latin writing system (eg Cyrillic).
+
+The Kneeboard Instrument is something very special, it is Ikarus own implementation of a knee board for the flight plan and other useful information.
+
+The Kneeboard draws its contents not from DCS World, but from a folder structure in the Ikarus folder ...\Ikarus\Kneeboards . Among them is the folder 'AirportCharts' with the subfolders for the individual maps and some airport charts as examples. The other folder is called 'Mods' and contains further subfolders with documents of the individual modules. The subfolders under Mods are named as well as the corresponding folders in the DCS World installation.
+
+The corresponding subfolders can be supplemented by their own content.
+For this purpose, it is useful to save the individual pages of the Kneeboard as graphics in PNG or JPEG format. The ideal aspect ratio would be A4 portrait format.
+
+The Kneeboard displays the contents sorted by alphanumeric because if the file name is preceded by a number, the graphics are also displayed in order.
+
+The Kneeboard itself has the following functions:
+
+*Forwards:* Click on the right area of ​​the Kneeboard.
+
+*Scroll back:* Click on the left area of ​​the Kneeboard.
+
+*Zoom in:* Click in the upper right corner.
+
+*Zoom out*: Click in the top left corner.
+
+*Turn clockwise:* Click in the lower right corner.
+
+*Turn left:* Click in the lower left corner. 
+
 <a name="Instrumentfunctions" />
 
 ### Instrumentfunctions
