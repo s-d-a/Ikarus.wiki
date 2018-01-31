@@ -184,13 +184,164 @@ The Kneeboard itself has the following functions:
 
 ### Instrumentfunctions
 
+Under the tab "Instrumentfunctions" the input values ​​of the selected instrument are displayed. Here you can also create a new input value for the instrument via the button "Add Record" and delete it after marking an entry by clicking the button "Delete Record".
+
+The list of instrument functions includes the following columns.
+
+*ID:* ID of the instrument to which this entry applies.
+
+*ID Fct:* Unique ID of the entries.
+
+*Name:* Name / description of the input value.
+
+*DCS ID:* Export ID from the DCS ExportScript. See the appropriate script of the module.
+
+*Asci:* Specifies whether the received values ​​are to be interpreted and displayed as ASCI characters, eg for displays or monitors.
+
+*Input:* Description of the input value, eg value range from 0.0 to 1.0 (0.0.1.0) (default value) or -1.0 to 1.0 (-1.0.1.0), see the information in the appropriate export script. If this instrument is a display or monitor, then the color of the text can be specified here, eg HEX values ​​95E295 for a bright green.
+
+*Output:* Description of the output value, eg Displayed value from 0 to 10 (0,10) (default value) or -180 to 180 (-180,180). In the case of a display or monitor instrument, the selection of displayed characters or characters, lines is specified here (eg 8 <- for an 8-character display, or 24.10 <- for a monitor with 24 characters per line and 10 lines).
+
+*Test:* If Icarus is in the "Editor Mode" (tab Configuration), the instrument function for the input value can be tested here by moving the slider. This makes it possible to determine, for example, which pointer the entry has. 
+<a name="Switch" />
+
+>**Attention:** For a monitor, the following must be observed. The text color and the number of characters and lines must only be entered in the first line of the instrument function. Each line contains the corresponding DCS ID, including the first one.
+
 <a name="Switch" />
 
 ### Switch
 
+The switches, buttons and knobs are displayed under the "Switch" tab. Here you can also create a new switch via the button "Add Record" and delete it after marking an entry with the button "Delete Record".
+
+The "Switch" list contains the following columns.
+
+*Without name:* For the button "Detail" to define the switch. ID: Unique ID of the created switch.
+
+*Panel:* ID of the panel on which the switch is to be displayed.
+
+*Class:* Type and internal name of the switch class.
+
+*Function:* Description of the switch function.
+
+*Pos. X:* Horizontal position of the switch on the respective panel, in pixels.
+
+*Pos. Y:* Vertical position of the switch on the respective panel, in pixels.
+
+*Size px:* Size (width) of the switch in pixels, the height is scaled to fit.
+
+*Rotate:* The indication in degrees rotates the switch clockwise.
+
+*Input:* Description of the input value, eg value range from 0.0 to 1.0 (0.0.1.0) (default value) or -1.0 via 0.0 to 1.0 (-1.0.0.0.1.0), see the information in the appropriate export script.
+
+*Output:* Description of the output value, eg Displayed value from 0 to 10 (0,10) (default value) or -1.0 over 0.0 to 1.0 (-1.0,0.0,1.0).
+
+*Image ON / Knob:* Name of the image file that represents the ON position of the switch or the handle of the knob.
+
+*Image OFF / Base:* Name of the image file that represents the OFF position of a simple switch or the center of an on-off-on switch.
+
+*Image ON:* Name of the image file that represents the second ON position of the on-off-on switch.
+
+The values ​​in the columns can all be edited later, but this is only possible for the columns "Pos. X "," Pos.Y "," Size px "and" Rotate "for exact positioning of the switch makes sense.
+
+Clicking on the "Detail" button opens a small subwindow for easy definition of the switch / button or rotary control. Here you can make his settings under the following points.
+
+*Panel:* Selection of the panel on which the switch is to be displayed. (Panels must first be created under the tab "Configuration".)
+
+*Class name:* List of all switches Ikarus supports. Here only the suitable type of switch has to be selected.
+
+*List without name:* Selection of the switch function and ID, the list depends on the previously selected Switch Class.
+
+*Image ON:* Name of the image file that represents the ON position of the switch or the handle of the knob.
+
+*Image OFF*: Name of the image file that represents the OFF position of a simple switch or the center of an on-off-on switch.
+
+*Image ON:* Name of the image file that represents the second ON position of the on-off-on switch.
+
+*Pos. X / Pos. Y:* Vertical and horizontal position of the switch on the panel, the coordinates describe the upper left corner of the switch.
+
+*Size:* The size (width), in pixels, in which the switch should be displayed.
+
+After clicking on the folder icon, a file dialog opens for selecting the image file. Button Transfer: To apply the settings to the overview.
+
+>**Attention:** For a switch function to be displayed and used in the detail window, it must be defined beforehand. See the DCS ExportScript documentation on "Creating an export file". https://github.com/sda/DCS-ExportScripts/wiki/Dokumentation-in-English For all modules supported by the DCS ExportScript, there is a matching file that comes with Ikarus. 
+
+###Overview of the switch types.###
+
+There are various types of buttons, switches and knobs that are all designed for different functions.
+
+*Button:* A button with a central button. This button sends with a click.
+
+*ButtonWithRelease:* A button similar to the button. This button sends but after the click another value for releasing.
+
+*ButtonWithRepeat:* A button similar to the button. This button repeatedly sends a value as long as it is pressed.
+
+*ButtonOffOn:* A pressure switch that remains in the respective position.
+
+*SwitchOffOn:* On-Off toggle switch with one button each for the On and Off area.
+
+*SwitchOnOffOn:* On-Off-On toggle switch with two buttons to switch to the respective ON position or back to the Off position.
+
+*SwitchOff_On:* (On) -Off Toggle button with one button each for the On and Off area. After activating the On position, the switch automatically jumps to the Off position.
+
+*SwitchOn_OffOn:* (On) -Off-On toggle switch with two buttons to switch to the respective ON position or back to the OFF position. The bracketed On position is a tactile function. The switch automatically returns to the off position after activation.
+
+*SwitchOn_Off_On:* (On) -Off- (On) Toggle button with two buttons to activate the respective ON position. Then the switch jumps back to the off position.
+
+*MultiSwitch:* A rotary switch / step switch which can take several switching positions. The number of switching positions and the respective angle of rotation is specified by the values ​​in the input and output column, eg Input: 0.0,0.1,0.2,0.3,0.4 - Output: 0,45,90,135,180 - There are 5 switching positions with the 5 to send Values ​​0.0,0.1,0.2,0.3 or 0.4, defined in the Input column. In the output column, the 5 switching positions are assigned the angle of rotation of the graphic, where 0 degrees means that the graphic is not rotated. It is important that the number of values ​​in the input and output column matches. The buttons for switching the rotary switch back and forth are always located on the left and right of the center, as only the graphic is rotated.
+
+*Rotary:* A knob, eg a volume knob of a radio. Again, the input and output column defines which values ​​the encoder sends and how the graphics behave. Eg Input: 0.0,1.0,0.05 - Output: 0.0,360 - The control dial sends values ​​between 0.0 and 1.0, which are counted up or down with every click 0.05. The graphics of the rotary knob rotate up to 360 degrees. The buttons for moving the knob back and forth are always to the left and right of the center.
+
+*SwitchPanelOffOn:* This switch behaves like a SwitchOffOn switch, but shows or hides the specified panel depending on the switch setting. In the input column, the ID of the panel to be displayed is indicated. The output column remains empty.
+
+*ButtonPanelOffOn:* This button behaves like a ButtonOffOn, but shows or hides the specified panel. In the input column, the ID of the panel to be displayed is indicated. The output column remains empty. 
+
 <a name="Lamps" />
 
 ### Lamps
+
+The lamps are displayed under the tab "Lamps". Here you can also create a new lamp via the "Add Record" button and after marking an entry, delete it with the "Delete Record" button.
+
+The list of "Lamps" includes the following columns.
+
+Without name: For the "Detail" button for defining the lamp.
+
+*ID:* Unique ID of the applied lamps.
+
+*Panel:* ID of the panel on which the lamp is to be displayed.
+
+*Function:* Description of the lamp function.
+
+*Pos. X:* Horizontal position of the lamp on the respective panel, in pixels.
+
+*Pos. Y:* Vertical position of the lamp on the respective panel, in pixels.
+
+*Size px:* size (width) of the lamp in pixels, the height is scaled to fit.
+
+*Rotate:* The indication in degrees rotates the lamp clockwise.
+
+*Image ON:* Name of the image file representing the lamp in on mode.
+
+*Image OFF:* Name of the image file that represents the lamp in Off mode.
+
+The values ​​in the columns can all be edited later, but this is only possible for the columns "Pos. X "," Pos.Y "," Size px "and" Rotate "for exact positioning of the lamp makes sense.
+
+Click on the button "Detail" to open a small subwindow for easy definition of the instrument. Here you can make his settings under the following points.
+
+*Panel:* Selection of the panel on which the switch is to be displayed. (Panels must first be created under the tab "Configuration".)
+
+*List without name:* Selection of the lamp function and ID.
+
+*Image ON:* Name of the image file representing the on mode.
+
+*Image OFF:* Name of the image file that represents the Off mode.
+
+*Pos. X / Pos. Y:* Vertical and horizontal position of the lamp on the panel, the coordinates describe the upper left corner of the lamp.
+
+*Size:* The size (width), in pixels, in which the lamp is to be displayed.
+
+After clicking on the folder icon, a file dialog opens for selecting the image file. Button Transfer: To apply the settings to the overview.
+
+>**Attention:** In order for a lamp function to be displayed and used in the detail window, this must be defined beforehand. See the DCS ExportScript documentation on "Creating an export file". https://github.com/sda/DCS-ExportScripts/wiki/Dokumentation-in-English For all modules supported by the DCS ExportScript, there is a matching file that comes with Ikarus. 
 
 <a name="Accessories" />
 
