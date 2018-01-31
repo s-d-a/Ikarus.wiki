@@ -597,27 +597,112 @@ Each line contains the corresponding DCS ID, including the first one.
 
 ### Switch
 
+Click on the button "Add Record" on the tab "Switch".
+
+For the newly created entry in the list, click on the button "Detail".
+
+The following data must be specified in the window that opens.
+
+- Panel: Selection of the panel on which the switch is to be displayed.
+- Class name: Selection of the appropriate type of switch.
+- List without name: Selection of the switch function and ID, the list depends on the previously selected Switch Class.
+- Image ON: Name of the image file that represents the ON position of the switch or the handle of the knob.
+- Image OFF: Name of the image file that represents the OFF position of a simple switch or the center of an on-off-on switch. (Optional or empty)
+- Image ON: Name of the image file that represents the second ON position of the on-off-on switch. (Optional or empty)
+- Pos. X / Pos. Y: Vertical and horizontal position of the switch on the panel, the coordinates describe the upper left corner of the switch. (Optional)
+- Size: The size (width), in pixels, in which the switch should be displayed. (Optional) 
+
+All settings marked Optional can also be made later.
+
+With a click on the "Transfer" button, the settings are transferred to the list.
+
+After clicking on the "Refresh" button, the new switch is displayed on the panel.
+
+If you have made a mistake, open the detail window again and correct the settings. After a further "refresh" the changes are displayed.
+
+The position, size and rotation of the switch can be changed as described under Instruments.
+
+The red buttons of different switches should not overlap, otherwise the switches can not be clearly operated. 
+
 <a name="Lamps" />
 
 ### Lamps
+
+Click on the button "Add Record" on the tab "Lamps".
+
+For the newly created entry in the list, click on the button "Detail".
+
+The following data must be specified in the window that opens.
+
+- Panel: Selection of the panel on which the lamp is to be displayed.
+- List without name: Selection of the lamp function and ID.
+- Image ON: Name of the image file representing the on mode.
+- Image OFF: Name of the image file that represents the Off mode.
+- Pos. X / Pos. Y: Vertical and horizontal position of the lamp on the panel, the coordinates describe the upper left corner of the lamp. (Optional)
+- Size: The size (width), in pixels, in which the lamp is to be displayed. (Optional) 
+
+All settings marked Optional can also be made later.
+
+With a click on the "Transfer" button, the settings are transferred to the list.
+
+After a click on the "Refresh" button, the new lamp will be displayed on the panel.
+
+If you have made a mistake, open the detail window again and correct the settings. After a further "refresh" the changes are displayed.
+
+The position, size and rotation of the lamp can be changed as described under Instruments. 
 
 <a name="Accessoires" />
 
 ### Accessoires
 
+Click on the button "Add Record" on the tab "Accessories".
+
+For the newly created entry in the list, click on the button "Detail".
+
+The following data must be specified in the window that opens.
+
+- Panel: Selection of the panel on which the accessory should be displayed.
+- Image: Name of the image file.
+- Pos. X / Pos. Y: Vertical and horizontal position of the accessory on the panel. The coordinates describe the upper left corner of the lamp. (Optional)
+- Size: The size (width), in pixels, in which the accessory should be displayed. (Optional) 
+
+All settings marked Optional can also be made later.
+
+With a click on the "Transfer" button, the settings are transferred to the list.
+
+After clicking on the "Refresh" button, the new accessory is displayed on the panel.
+
+If you have made a mistake, open the detail window again and correct the settings. After a further "refresh" the changes are displayed.
+
+The position, size and rotation of the accessory can be changed as described under Instruments. 
+
 <a name="Editing_an_existing_Icarus_profile" />
 
 ## Editing an existing Ikarus profile
+
+With existing profiles, you can change everything, whether it's the position, size and number of panels, or other objects, such as the instruments, switches, lights and accessories, or just the graphics.
 
 <a name="Provisions_for_the_graphics_used" />
 
 ## Provisions for the graphics used
 
+All graphics for the backgrounds, frames, instrument glasses, switches, lamps and accessories should be saved in PNG format, as only this format offers reasonable support for transparency. The color depth used should be 8bit or 32bit.
+
+Graphics for switches must always be created in such a way that the base of the switch coincides in all positions. With a toggle switch, for example, the base must always be in the middle. 
+
 [[images/Switches.png]]
+
+For rotary encoders (Rotarys) and rotary switches (MultiSwiches) only one graphic is needed, as the graphic is only rotated here. Therefore, it is important that the graphic is square and the center of the knob is in the middle of the graphic.
 
 <a name="Windows_screen_settings_and_icarus_configuration" />
 
 ## Windows screen settings and Ikarus configuration
+
+Under Windows, monitors can be positioned differently. This then has a corresponding effect on the settings in Icarus.
+
+Here are two examples:
+
+Two monitors next to each other, with the monitor number 1 intended for the game. 
 
 [[images/Monitoroptions-H-1.PNG]] [[images/Monitoroptions-H-2.PNG]]
 
@@ -627,3 +712,5 @@ Each line contains the corresponding DCS ID, including the first one.
 [[images/Monitoroptions-V-1.PNG]] [[images/Monitoroptions-V-2.PNG]]
 
 [[images/Ikarus-Optionen-V.PNG]]
+
+Windows screen settings
