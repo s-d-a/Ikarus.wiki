@@ -710,7 +710,7 @@ Windows screen settings
 
 [[images/Ikarus-Optionen-V.PNG]]
 
-All panels are now displayed on Monitor 2 (pos X.
+All panels are now displayed on Monitor 2 (Pos. X).
 
 Two monitors with each other, with the monitor number 1 is intended for the game.
 
@@ -720,4 +720,4 @@ Windows screen settings
 
 [[images/Ikarus-Optionen-H.PNG]]
 
-All panels are now displayed on Monitor 2 (pos Y).
+All panels are now displayed on Monitor 2 (Pos. Y).
