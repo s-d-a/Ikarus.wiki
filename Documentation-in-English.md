@@ -57,14 +57,76 @@ For the operation of Ikarus a suitable export script is needed so that Icarus ca
 <a name="Ikarus_overview" />
 
 ## Ikarus overview
+The Ikarus main window is roughly divided into three parts.
 
+At the top is the tab area, for switching between the individual areas. There are the tabs "Instruments", "Intrumentfunction", "Switches", "Lamps", "Accessories", "Configuration" and "Log". 
+[[images/Ikarus-Main-Menu.png]]
 
+Underneath is the actual configuration area of ​​the respective tab.
+
+At the bottom is the area for the buttons. There are the buttons "Add Record", "Delete Record", "Capture", "Exit", "Show / Close Cockpit", "Load" and "Save". 
+
+[[images/Ikarus-Main-Buttons.png]]
+
+The "Add Record" and "Delete Record" buttons are used to create and remove new entries (for instruments, instrument functions, switches, lamps and accessories) in the displayed tab area.
+
+The button "Capture" creates a screenshot of Ikarus.
+
+Icarus is terminated with the button "Exit".
+
+The "Show Cockpit" button displays the cockpit panel of the loaded profile, changing the name of the button to "Close Cockpit". If you click on the "Close Cockpit" button, the cockpit panel is closed again.
+
+The button "Load" opens a dialog for loading Ikarus profiles.
+
+To save Ikarus profiles the button "Save" has to be used. 
 ## The individual tabs and their functions
 
 <a name="Instruments" />
 
 ### Instruments
+Under the tab "Instruments" all existing instruments of the profile are listed. Here you can also create a new instrument via the button "Add Record" and delete it after marking an entry by clicking the button "Delete Record".
 
+The list of instruments includes the following columns. 
+
+*Without name:* For the button "Detail" for defining the instrument.
+*ID:* Unique ID of the created instruments.
+*Panel:* ID of the panel on which the instrument is to be displayed.
+*Name:* Name of the instrument.
+*Class:* Internal name of the instruments class.
+*Pos. X:* Horizontal position of the instrument on the respective panel, in pixels.
+*Pos. Y:* Vertical position of the instrument on the respective panel, in pixels.
+*Size px:* size (width) of the instrument in pixels, the height is scaled to fit.
+*Rotate:* The indication in degrees rotates the instrument clockwise.
+*Image of Frame:* Name of the image file to be drawn as a frame around the instrument.
+*Image of Glass:* Name of the image file to be used for the illumination effect of the instrument.
+
+The values ​​in the columns can all be edited later, but this is only possible for the columns "Pos. X "," Pos.Y "," Size px "and" Rotate "for exact positioning of the instrument makes sense.
+
+Click on the button "Detail" to open a small subwindow for easy definition of the instrument. Here you can make his settings under the following points.
+
+*Panel:* Selection of the panel on which the instrument is to be displayed. (Panels must first be created under the tab "Configuration".)
+*Class:* List of all instruments and displays Ikarus supports. Here only the suitable instrument must be selected.
+*Name:* For the naming of the instrument.
+*Pos. X / Pos. Y:* Vertical and horizontal position of the instrument on the panel, the coordinates describe the upper left corner of the instrument.
+*Size:* The size, in pixels, in which the instrument should be displayed.
+*Rotate:* The rotation, in degrees, of the instrument.
+*Image for Frame / Image for Glass:* Name of the respective image file.
+
+After clicking on the folder icon, a file dialog opens for selecting the image file. Button Transfer: To apply the settings to the overview.
+
+Special instruments
+
+There are three special "instruments". These are the display, the monitor and the Kneeboard.
+
+Displays show the transferred data and are especially suitable for frequencies or other numerical values.
+
+There are three different types of displays that differ in the font shown.
+
+Display Standard Windows Font "New Courier".
+
+Display7Segment Font in the design of a 7-segment display.
+
+DisplayDotMatrix Font in the design of a dot-matrix display. 
 <a name="Instrumentfunctions" />
 
 ### Instrumentfunctions
