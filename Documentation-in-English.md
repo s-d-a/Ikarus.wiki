@@ -42,13 +42,17 @@ Ikarus does not need to be reinstalled, you can do it right after unzipping.
 
 For the displays and monitor displays Ikarus needs some special fonts. These are located in the subfolder Font and must be installed in Windows. Double-click on the font and then click on "Install".
 
-[[images/Sicherheitswarnung.png]]
 To start Ikarus switch to the subfolder Ikarus and double-click the program Ikarus.
-
 If Windows prevents you from running the program, you must explicitly allow it.
 
+[[images/Sicherheitswarnung.png]]
 
+To do this 1. remove the hook and 2. click on "Run".
 
+When you first start, Windows Firewall asks if you want to allow Ikarus to communicate on your network. You should allow this, otherwise Ikarus can not receive data from DCS and send it to DCS.
+
+>**Attention**:
+For the operation of Ikarus a suitable export script is needed so that Icarus can get data from DCS. The best way to use our DCS ExportScript, which you can find on our GitHub page. https://github.com/sda/DCS-ExportScripts 
 <a name="Ikarus_over_view" />
 
 ## Ikarus over view
