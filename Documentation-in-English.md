@@ -90,25 +90,25 @@ The list of instruments includes the following columns.
 
 *Without name:* For the button "Detail" for defining the instrument.
 
-*ID:* Unique ID of the created instruments.
+*ID:* The unique ID of the created instruments.
 
-*Panel:* ID of the panel on which the instrument is to be displayed.
+*Panel:* The ID of the panel on which the instrument is to be displayed.
 
-*Name:* Name of the instrument.
+*Name:* The Name of the instrument.
 
-*Class:* Internal name of the instruments class.
+*Class:* The internal name of the instruments class.
 
-*Pos. X:* Horizontal position of the instrument on the respective panel, in pixels.
+*Pos. X:* The horizontal position of the instrument on the respective panel, in pixels.
 
-*Pos. Y:* Vertical position of the instrument on the respective panel, in pixels.
+*Pos. Y:* The vertical position of the instrument on the respective panel, in pixels.
 
-*Size px:* Size (width) of the instrument in pixels, the height is scaled to fit.
+*Size px:* The size (width) of the instrument in pixels, the height is scaled to fit.
 
 *Rotate:* The indication in degrees rotates the instrument clockwise.
 
-*Image of Frame:* Name of the image file to be drawn as a frame around the instrument.
+*Image of Frame:* The name of the image file to be drawn as a frame around the instrument.
 
-*Image of Glass:* Name of the image file to be used for the illumination effect of the instrument.
+*Image of Glass:* The name of the image file to be used for the illumination effect of the instrument.
 
 The values ​​in the columns can all be edited later, but this is only possible for the columns "Pos. X "," Pos.Y "," Size px "and" Rotate "for exact positioning of the instrument makes sense.
 
@@ -188,13 +188,13 @@ Under the tab "Instrumentfunctions" the input values ​​of the selected instr
 
 The list of instrument functions includes the following columns.
 
-*ID:* ID of the instrument to which this entry applies.
+*ID:* The ID of the instrument to which this entry applies.
 
-*ID Fct:* Unique ID of the entries.
+*ID Fct:* The unique ID of the entries.
 
-*Name:* Name / description of the input value.
+*Name:* The  name / description of the input value.
 
-*DCS ID:* Export ID from the DCS ExportScript. See the appropriate script of the module.
+*DCS ID:* The export ID from the DCS ExportScript. See the appropriate script of the module.
 
 *Asci:* Specifies whether the received values ​​are to be interpreted and displayed as ASCI characters, eg for displays or monitors.
 
@@ -217,17 +217,17 @@ The "Switch" list contains the following columns.
 
 *Without name:* For the button "Detail" to define the switch. ID: Unique ID of the created switch.
 
-*Panel:* ID of the panel on which the switch is to be displayed.
+*Panel:* The ID of the panel on which the switch is to be displayed.
 
-*Class:* Type and internal name of the switch class.
+*Class:* The type and internal name of the switch class.
 
-*Function:* Description of the switch function.
+*Function:* The description of the switch function.
 
-*Pos. X:* Horizontal position of the switch on the respective panel, in pixels.
+*Pos. X:* The horizontal position of the switch on the respective panel, in pixels.
 
-*Pos. Y:* Vertical position of the switch on the respective panel, in pixels.
+*Pos. Y:* The vertical position of the switch on the respective panel, in pixels.
 
-*Size px:* Size (width) of the switch in pixels, the height is scaled to fit.
+*Size px:* The size (width) of the switch in pixels, the height is scaled to fit.
 
 *Rotate:* The indication in degrees rotates the switch clockwise.
 
@@ -307,21 +307,21 @@ Without name: For the "Detail" button for defining the lamp.
 
 *ID:* Unique ID of the applied lamps.
 
-*Panel:* ID of the panel on which the lamp is to be displayed.
+*Panel:* The ID of the panel on which the lamp is to be displayed.
 
-*Function:* Description of the lamp function.
+*Function:* The description of the lamp function.
 
-*Pos. X:* Horizontal position of the lamp on the respective panel, in pixels.
+*Pos. X:* The horizontal position of the lamp on the respective panel, in pixels.
 
-*Pos. Y:* Vertical position of the lamp on the respective panel, in pixels.
+*Pos. Y:* The vertical position of the lamp on the respective panel, in pixels.
 
-*Size px:* Size (width) of the lamp in pixels, the height is scaled to fit.
+*Size px:* The size (width) of the lamp in pixels, the height is scaled to fit.
 
 *Rotate:* The indication in degrees rotates the lamp clockwise.
 
-*Image ON:* Name of the image file representing the lamp in on mode.
+*Image ON:* The name of the image file representing the lamp in on mode.
 
-*Image OFF:* Name of the image file that represents the lamp in Off mode.
+*Image OFF:* The name of the image file that represents the lamp in Off mode.
 
 The values ​​in the columns can all be edited later, but this is only possible for the columns "Pos. X "," Pos.Y "," Size px "and" Rotate "for exact positioning of the lamp makes sense.
 
@@ -331,9 +331,9 @@ Click on the button "Detail" to open a small subwindow for easy definition of th
 
 *List without name:* Selection of the lamp function and ID.
 
-*Image ON:* Name of the image file representing the on mode.
+*Image ON:* The name of the image file representing the on mode.
 
-*Image OFF:* Name of the image file that represents the Off mode.
+*Image OFF:* The name of the image file that represents the Off mode.
 
 *Pos. X / Pos. Y:* Vertical and horizontal position of the lamp on the panel, the coordinates describe the upper left corner of the lamp.
 
@@ -353,21 +353,21 @@ The list of accessories includes the following columns.
 
 *Without name:* For the button "Detail" to define the accessory.
 
-*ID:* Unique ID of the created accessory.
+*ID:* The unique ID of the created accessory.
 
-*Panel:* ID of the panel on which the accessory is to be displayed.
+*Panel:* The ID of the panel on which the accessory is to be displayed.
 
-*Description:* Designation of the accessory.
+*Description:* The designation of the accessory.
 
-*Pos. X:* Horizontal position of the accessory on the respective panel, in pixels.
+*Pos. X:* The horizontal position of the accessory on the respective panel, in pixels.
 
-*Pos. Y:* Vertical position of the accessory on the respective panel, in pixels.
+*Pos. Y:* The vertical position of the accessory on the respective panel, in pixels.
 
-*Size px:* Size (width) of the accessory in pixels, the height is scaled to fit.
+*Size px:* The size (width) of the accessory in pixels, the height is scaled to fit.
 
 *Rotate:* The indication in degrees rotates the accessory in a clockwise direction.
 
-*Image:* Name of the image file to be drawn as an accessory.
+*Image:* The name of the image file to be drawn as an accessory.
 
 The values ​​in the columns can all be edited later, but this is only possible for the columns "Pos. X "," Pos.Y "," Size px "and" Rotate "for exact positioning of the accessory makes sense.
 
@@ -377,13 +377,13 @@ Panel: Selection of the panel on which the accessory should be displayed. (Panel
 
 *Name:* For the description of the accessory.
 
-*Pos. X / Pos. Y:* Vertical and horizontal position of the accessory on the panel, the coordinates describe the upper left corner of the accessory.
+*Pos. X / Pos. Y:* The vertical and horizontal position of the accessory on the panel, the coordinates describe the upper left corner of the accessory.
 
 *Size:* The size, in pixels, in which the accessory should be displayed.
 
 *Rotate:* The rotation, in degrees, of the accessory
 
-*Image:* Name of the image file of the accessory.
+*Image:* The name of the image file of the accessory.
 
 After clicking on the folder icon, a file dialog opens for selecting the image file. Button Transfer: To apply the settings to the overview. 
 
@@ -429,33 +429,33 @@ The list of "Cockpit Panels" includes the following columns.
 
 *Panel:* Unique ID of the created panels.
 
-*Description:* Name of the panel, will be displayed later in the detail window.
+*Description:* The name of the panel, will be displayed later in the detail window.
 
-*Pos. X:* Horizontal position of the panel, in pixels. The specification refers to all monitors, eg 0 is on the far left of the first Windows monitor.
+*Pos. X:* The horizontal position of the panel, in pixels. The specification refers to all monitors, eg 0 is on the far left of the first Windows monitor.
 
-*Pos. Y:* Vertical position of the panel, in pixels. The specification refers to all monitors, eg 0 is at the top of the first Windows monitor.
+*Pos. Y:* The vertical position of the panel, in pixels. The specification refers to all monitors, eg 0 is at the top of the first Windows monitor.
 
 *Width / Height:* The size (width and height) of the panels in pixels.
 
-*Background Day:* Name of the image file, for the normal background of the panel.
+*Background Day:* The name of the image file, for the normal background of the panel.
 
-*Background Night:* Name of the image file, for the night view background of the panel.
+*Background Night:* The name of the image file, for the night view background of the panel.
 
 The values ​​in the columns can all be edited later. But this is only for the columns "Pos. X "," Pos.Y "," Width "and" Height "for exact positioning of the panel makes sense.
 
 Clicking on the "Detail" button opens a small subwindow for easy definition of the panel. Here you can make his settings under the following points.
 
-*Panel:* Unique ID of the panel.
+*Panel:* The unique ID of the panel.
 
 *Description:* For the description of the panel, the window will be displayed later in the detail
 
-Pos. X / Pos. Y:* Vertical and horizontal position of the panel. The coordinates describe the upper left corner of the panel.
+Pos. X / Pos. Y:* The vertical and horizontal position of the panel. The coordinates describe the upper left corner of the panel.
 
 *Width / Height:* The size (width and height) of the panels, in pixels.
 
-*Background Day:* Name of the image file, for the normal background of the panel.
+*Background Day:* The name of the image file, for the normal background of the panel.
 
-*Background Night:* Name of the image file, for the night view background of the panel.
+*Background Night:* The name of the image file, for the night view background of the panel.
 
 After clicking on the folder icon, a file dialog opens for selecting the image file. Button Transfer: To apply the settings to the overview. 
 
@@ -522,10 +522,10 @@ The following data must be specified in the window that opens.
 - Panel: The panel on which the instrument is to be displayed.
 - Class: Select the desired instrument, see the instrument overview.
 - Name: For the naming of the instrument. (Optional)
-- Pos. X / Pos. Y: Vertical and horizontal position of the instrument on the panel, the coordinates describe the upper left corner of the instrument. (Optional)
+- Pos. X / Pos. Y: The vertical and horizontal position of the instrument on the panel, the coordinates describe the upper left corner of the instrument. (Optional)
 - Size: The size, in pixels, in which the instrument should be displayed. (Optional)
 - Rotate: The rotation, in degrees, of the instrument. (Optional)
-- Image for Frame / Image for Glass: Name of the respective image file. (Optional) 
+- Image for Frame / Image for Glass: The name of the respective image file. (Optional) 
 
 All settings marked Optional can also be made later.
 
@@ -636,9 +636,9 @@ The following data must be specified in the window that opens.
 
 - Panel: Selection of the panel on which the lamp is to be displayed.
 - List without name: Selection of the lamp function and ID.
-- Image ON: Name of the image file representing the on mode.
-- Image OFF: Name of the image file that represents the Off mode.
-- Pos. X / Pos. Y: Vertical and horizontal position of the lamp on the panel, the coordinates describe the upper left corner of the lamp. (Optional)
+- Image ON: The name of the image file representing the on mode.
+- Image OFF: The name of the image file that represents the Off mode.
+- Pos. X / Pos. Y: The vertical and horizontal position of the lamp on the panel, the coordinates describe the upper left corner of the lamp. (Optional)
 - Size: The size (width), in pixels, in which the lamp is to be displayed. (Optional) 
 
 All settings marked Optional can also be made later.
@@ -662,8 +662,8 @@ For the newly created entry in the list, click on the button "Detail".
 The following data must be specified in the window that opens.
 
 - Panel: Selection of the panel on which the accessory should be displayed.
-- Image: Name of the image file.
-- Pos. X / Pos. Y: Vertical and horizontal position of the accessory on the panel. The coordinates describe the upper left corner of the lamp. (Optional)
+- Image: The name of the image file.
+- Pos. X / Pos. Y: The vertical and horizontal position of the accessory on the panel. The coordinates describe the upper left corner of the lamp. (Optional)
 - Size: The size (width), in pixels, in which the accessory should be displayed. (Optional) 
 
 All settings marked Optional can also be made later.
