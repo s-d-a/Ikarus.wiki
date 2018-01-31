@@ -2,7 +2,7 @@
 
 1. [Instructions](#Instruction)
 2. [Download and setup](#Download_and_setup)
-3. [Ikarus over view](#Ikarus_overview)
+3. [A Ikarus over view](#Ikarus_overview)
   * *[Instruments](#Instruments)*
   * *[Instrumentfunctions](#Instrumentfunctions)*
   * *[Switch](#Switch)*
@@ -10,7 +10,7 @@
   * *[Accessories](#Accessories)*
   * *[Configuration](#Configuration)*
   * *[Log](#Log)*
-4. [Description of editor mode](#Description_of_editor_mode)  
+4. [A description of editor mode](#Description_of_editor_mode)  
 5. [Create a new Ikarus profile](#Create_a_new_Ikarus_profile)
   * *[To prepare](#To_prepare)*
   * *[Instruments](#Instruments)*
