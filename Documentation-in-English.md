@@ -40,7 +40,7 @@ Download the appropriate version and extract the zip file to a location of your 
 
 Ikarus does not need to be reinstalled, you can do it right after unzipping.
 
-For the displays and monitor displays Ikarus needs some special fonts. These are located in the subfolder Font and must be installed in Windows. Double-click on the font and then click on "Install".
+For the displays Ikarus needs some special fonts. These are located in the subfolder Font and must be installed in Windows. Double-click on the font and then click on "Install".
 
 To start Ikarus switch to the subfolder Ikarus and double-click the program Ikarus.
 If Windows prevents you from running the program, you must explicitly allow it.
