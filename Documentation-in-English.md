@@ -34,6 +34,21 @@ In addition, there are different types of switches to communicate with the simul
 
 ## Download and setup
 
+The latest version of Ikarus can be found on our GitHub page at https://github.com/sda/Ikarus/archive/master.zip Marked as Stable Versions of Ikarus can be found on our GitHub page at Release ( https: // github. com / sda / icarus / releases ).
+
+Download the appropriate version and extract the zip file to a location of your choice, eg "This PC → Documents".
+
+Ikarus does not need to be reinstalled, you can do it right after unzipping.
+
+For the displays and monitor displays Ikarus needs some special fonts. These are located in the subfolder Font and must be installed in Windows. Double-click on the font and then click on "Install".
+
+[[images/Sicherheitswarnung.png]]
+To start Ikarus switch to the subfolder Ikarus and double-click the program Ikarus.
+
+If Windows prevents you from running the program, you must explicitly allow it.
+
+
+
 <a name="Ikarus_over_view" />
 
 ## Ikarus over view
