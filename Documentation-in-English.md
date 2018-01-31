@@ -89,15 +89,25 @@ Under the tab "Instruments" all existing instruments of the profile are listed. 
 The list of instruments includes the following columns. 
 
 *Without name:* For the button "Detail" for defining the instrument.
+
 *ID:* Unique ID of the created instruments.
+
 *Panel:* ID of the panel on which the instrument is to be displayed.
+
 *Name:* Name of the instrument.
+
 *Class:* Internal name of the instruments class.
+
 *Pos. X:* Horizontal position of the instrument on the respective panel, in pixels.
+
 *Pos. Y:* Vertical position of the instrument on the respective panel, in pixels.
+
 *Size px:* size (width) of the instrument in pixels, the height is scaled to fit.
+
 *Rotate:* The indication in degrees rotates the instrument clockwise.
+
 *Image of Frame:* Name of the image file to be drawn as a frame around the instrument.
+
 *Image of Glass:* Name of the image file to be used for the illumination effect of the instrument.
 
 The values ​​in the columns can all be edited later, but this is only possible for the columns "Pos. X "," Pos.Y "," Size px "and" Rotate "for exact positioning of the instrument makes sense.
@@ -105,11 +115,17 @@ The values ​​in the columns can all be edited later, but this is only possib
 Click on the button "Detail" to open a small subwindow for easy definition of the instrument. Here you can make his settings under the following points.
 
 *Panel:* Selection of the panel on which the instrument is to be displayed. (Panels must first be created under the tab "Configuration".)
+
 *Class:* List of all instruments and displays Ikarus supports. Here only the suitable instrument must be selected.
+
 *Name:* For the naming of the instrument.
+
 *Pos. X / Pos. Y:* Vertical and horizontal position of the instrument on the panel, the coordinates describe the upper left corner of the instrument.
+
 *Size:* The size, in pixels, in which the instrument should be displayed.
+
 *Rotate:* The rotation, in degrees, of the instrument.
+
 *Image for Frame / Image for Glass:* Name of the respective image file.
 
 After clicking on the folder icon, a file dialog opens for selecting the image file. Button Transfer: To apply the settings to the overview.
