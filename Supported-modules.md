@@ -1,4 +1,4 @@
-You get pre-configured solutions for the DCS modules:
+You get pre-configured solutions for these DCS modules:
 
 - A-10A
 - A-10C
