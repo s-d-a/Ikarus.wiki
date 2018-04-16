@@ -2,6 +2,7 @@ You get pre-configured solutions for these DCS modules:
 
 - A-10A
 - A-10C
+- AV-8B Night Attack
 - AJS37
 - BF-109-K
 - F-15C
