@@ -202,8 +202,15 @@ The list of instrument functions includes the following columns.
 
 *Output:* Description of the output value, eg Displayed value from 0 to 10 (0,10) (default value) or -180 to 180 (-180,180). In the case of a display or monitor instrument, the selection of displayed characters or characters, lines is specified here (eg 8 <- for an 8-character display, or 24.10 <- for a monitor with 24 characters per line and 10 lines).
 
+*In:* Input value from the ExportScript or Test slider.
+
+*Out °:* The angle around which the pointer has moved from the zero position.
+
 *Test:* If Icarus is in the "Editor Mode" (tab Configuration), the instrument function for the input value can be tested here by moving the slider. This makes it possible to determine, for example, which pointer the entry has. 
 <a name="Switch" />
+
+>**Attention:** The "In" and "Out °" columns only show values in "Editor Mode" when the corresponding test knob has been moved.
+If the instrument processes negative values, the negative values are displayed accordingly.
 
 >**Attention:** For a monitor, the following must be observed. The text color and the number of characters and lines must only be entered in the first line of the instrument function. Each line contains the corresponding DCS ID, including the first one.
 
@@ -565,7 +572,9 @@ In the A-10C.lua ExportScript the following is noted for this instrument: [12] =
 
 We are interested in the information in the curly brackets. The first parenthesis block indicates the input values ​​and the second parenthesis block indicates what should be displayed. The content of the first brackets block can be adopted in the input column and only needs to be extended by a 0 in the middle.
 
-For the output column it gets a little bit more complicated. Here you should create a screenshot of the instrument and load it into a graphics program. Then it has to be measured with an angle measurement function how big the angle between the 0 position and 1000 is, this value is then written to the corresponding input value in the output column. The measurement must be made for all values ​​and always specify the angle from the 0 position.
+For the output column it gets a little more complicated. Here the test controller must be moved until the pointer is at the corresponding value, e.g. 1000.
+Then the "Out °" column shows the corresponding angular dimension.
+This value must be transferred to the Output column. It is important that for each value in the Input column there is a corresponding angle in the Output column.
 
 Finally, the following should be in the input and output column.
 
@@ -583,7 +592,10 @@ The following example for the VVI of the A-10C:
  Variometer.  output = { - 1.0 , - 0.5 , - 0.29 , 0.29 , 0.5 , 1.0 }
  Variometer.  controller = controllers.  variometers 
 
-Attention If the instrument is a display or a monitor, the tick must be set in the "Asci" column. This will not change the value sent to Ikarus.
+>**Attention:** There are only a few instruments where the values in the Input/Output column can be changed.
+These instruments already have the corresponding information in the profiles supplied.
+
+>**Attention:** If the instrument is a display or a monitor, the tick must be set in the "Asci" column. This will not change the value sent to Ikarus.
 
 In the input column, a color value can be specified in the form of a HEX value, eg 95E295 for a light green.
 
