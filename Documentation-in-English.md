@@ -564,7 +564,7 @@ Select the ID of the corresponding function from the export file and enter it in
 
 In the column "ID Fct" you can simply adopt the corresponding description.
 
-Normally you can leave the default values ​​in the input and output column. For instruments that do not have a linear progression of the scale, enter the values ​​that describe the non-linear progression in the Input and Output column.
+Normally you can leave the default values ​​in the input and output column. For some instruments, an input value can be assigned to output values here.
 
 Example: A-10C Variometer (VVI), the instrument has a positive and negative scale with non-linear gradient.
 
