@@ -55,7 +55,7 @@ Dazu 1. den Haken entfernen und 2. auf "Ausführen" klicken.
 
 Beim ersten Start fragt die Windows Firewall ob Sie Ikarus die Kommunikation in Ihrem Netzwerk erlauben wollen. Dies sollten Sie zulassen, ansonsten kann Ikarus keine Daten von DCS empfangen und an DCS senden.
 
->**Achtung**:
+>**Achtung:**
 Für den Betrieb von Ikarus ist ein passendes Export Script nötigt, damit Ikarus Daten von DCS bekommen kann.
 Am besten nutzen Sie unser DCS ExportScript, das Sie auf unsere GitHub Seite finden. https://github.com/s-d-a/DCS-ExportScripts
 
@@ -170,8 +170,8 @@ Monitore zeigen die übergebenen Daten an und eignen sich für mehrzeilige Ausga
 
 *MonitorDotMatrix* Font im Design einer Dot-Matrix Anzeige.
 
->**Achtung: **
-Durch die Einschränkung der Fonts kann es zu Darstellungsproblemen bei Sonderzeichen und NICHT lateinische Schriftsystem (z.B. Kyrillisch) kommen.
+>**Achtung:**
+Durch Einschränkung der Fonts kann es zu Darstellungsproblemen bei Sonderzeichen und NICHT lateinische Schriftsystem (z.B. Kyrillisch) kommen.
 
 
 Das Kneeboard Instrument ist etwas ganz spezielles, es ist die Ikarus eigene Implementierung eines Kniebrettes für den Flugplan und weitere nützliche Informationen.
@@ -223,7 +223,16 @@ Die Liste der „Instrumentfunctions“ beinhaltet folgende Spalten.
 
 *Output:* Beschreibung des Output Wertes, z.B. Angezeigter Wert von 0 bis 10 (0,10) (Default-Wert) oder -180 bis 180 (-180,180). Bei einem Display oder Monitor Instrument wird hier die Auswahl der dargestellten Zeichen oder Zeichen, Zeilen angegeben (z.B. 8 <- für ein 8 Zeichen Display, oder 24,10 <- für ein Monitor mit 24 Zeichen pro Zeile und 10 Zeilen).
 
+*In:* Eingangswert vom ExportScript oder Test Regler.
+
+*Out °:* Das Winkelmaß um das sich der Zeiger von der Nullstellung aus bewegt hat.
+
 *Test:* Befindet sich Ikarus in dem „Editor Mode“ (Karteireiter Configuration), kann hier durch bewegen des Sliders die Instrumentenfunktion für den Eingangswert getestet werden. Damit ist es z.B. möglich festzustellen auf welchen Zeiger sich der Eintrag auswirkt.
+
+>**Achtung:**
+Die "In" und "Out °" Spalten zeigen nur im „Editor Mode“ Werte an, wenn der Entsprechende Test Regler bewegt wurde.
+Falls das Instrument negative Werte verarbeitet, werden entsprechend die negativen Werte angezeigt.
+
 
 >**Achtung:**
 Bei einem Monitor muss folgendes beachtet werden.
@@ -289,7 +298,7 @@ Bei einem Klick auf den Button „Detail“ öffnet sich ein kleines Unterfenste
 Nach einem Klick auf dem Ordnersymbol, öffnet sich ein Dateidialog zum Auswählen der Bilddatei.
 Button Transfer: Zum Übernehmen der Einstellungen in die Übersicht.
 
->**Achtung**:
+>**Achtung:**
 Damit eine Schalter-Funktion im Detail-Fenster angezeigt und genutzt werden kann, muss diese vorher definiert werden.
 Siehe dazu die Dokumentation vom DCS ExportScript zum Thema „Erstellen einer Exportdatei“. https://github.com/s-d-a/DCS-ExportScripts/wiki/Dokumentation-in-Deutsch
 Für alle durch das DCS ExportScript unterstütze Module gibt es eine passende Datei, die mit Ikarus mit geliefert wird.
@@ -374,7 +383,7 @@ Nach einem Klick auf dem Ordnersymbol, öffnet sich ein Dateidialog zum Auswähl
 Button Transfer: Zum Übernehmen der Einstellungen in die Übersicht.
 
 
->**Achtung**:
+>**Achtung:**
 Damit im Detail-Fenster eine Lampen-Funktion angezeigt und genutzt werden kann, muss diese vorher definiert werden.
 Siehe dazu die Dokumentation vom DCS ExportScript zum Thema „Erstellen einer Exportdatei“. https://github.com/s-d-a/DCS-ExportScripts/wiki/Dokumentation-in-Deutsch
 Für alle durch das DCS ExportScript unterstütze Module gibt es eine passende Datei, die mit Ikarus mit geliefert wird.
@@ -500,7 +509,7 @@ Nach einem Klick auf dem Ordnersymbol, öffnet sich ein Dateidialog zum Auswähl
 Button Transfer: Zum Übernehmen der Einstellungen in die Übersicht.
 
 
->**Achtung**:
+>**Achtung:**
 Die Panel Hintergrundgrafiken sollten der in Width und Hight angegebenen Größe entsprechen, ansonsten wird die Grafik abgeschnitten oder der Rest des Panels transparent dargestellt.
 
 <a name="Log" />
@@ -514,7 +523,7 @@ Dazu muss einfach der Button „Copy to clipboard“ gedrückt werden und dann d
 
 Der Button „Refresh“ aktualisiert die Log Ansicht.
 
->**Achtung**:
+>**Achtung:**
 Das Loggen sollte nur im Fehlerfall und zur Analyse kurzzeitig aktiviert werden, ansonsten können große Datenmengen generiert werden, die zu einer hohen Speicherauslastung führen.
 
 
@@ -533,7 +542,7 @@ Bei Schaltern und Lampen wird jeweils ein Orangefarbener Rahmen um das Objekt ge
 Bei Schaltern wird zusätzlich, je nach Typ, ein oder zwei rot umrahmte Flächen eingezeichnet. Diese Bereiche stellen die Fläche dar, die für das Klick-Ereignis, zum Betätigen des Schalters, zuständig sind. Es ist darauf zu achten, das sich die roten Flächen bei benachbarten Schaltern nicht überdecken. Ansonsten könnte es schwierig werden den Schalter zu betätigen.
 Schalter lassen sich nur verschieben, wenn der Mausklick innerhalb des Orangefarbenen Bereiches erfolgt.
 
->**Achtung**:
+>**Achtung;**
 Falls Objekte beim Bewegen anfangen herum zuspringen, vergrößern Sie sie einfach oder editieren Sie die Position über die X und Y Werte.
 
 <a name="Erstellen_eines_neuen_Ikarus-Profils" />
@@ -615,7 +624,9 @@ Im A-10C.lua ExportScript ist zu diesem Instrument folgendes vermerkt:
 
 Uns interessieren die Angaben in den geschweiften Klammern. Der erste Klammernblock gibt die Input Werte an und der zweite Klammernblock das was angezeigt werden soll. Der Inhalt des ersten Klammernblock kann so in die Input Spalte übernommen werden und muss nur in der Mitte um eine 0 erweitert werden. 
 
-Für die Output Spalte wird es ein wenig komplizierter. Hier sollte man sich ein Screenshot des Instruments erzeugen und diesen in einen Grafikprogramm laden. Dann muss mit einer Winkelmessfunktion ausgemessen werden wie groß der Winkel zwischen der 0 Stellung und 1000 ist, dieser Wert wird dann zu dem entsprechenden Input Wert in der Output Spalte geschrieben. Das Ausmessen muss für alle Werte erfolgen und immer den Winkel von der 0 Stellung aus angeben. 
+Für die Output Spalte wird es ein wenig komplizierter. Hier muss der Test-Regler bewegt werden bis der Zeiger auf den entsprechenden Wert steht, z.B. 1000.
+Dann steht in der "Out °" Spalte das entsprechende Winkelmaß.
+Dieser Wert muss in die Output Spalte übernommen werden. Wichtig ist, das es zur jedem Wert in der Input Spalte ein entsprechendes Winkelmaß in der Output Spalte gibt. 
 
 Zum Schluss sollte folgendes in der Input und Output Spalte stehen.
 
@@ -634,7 +645,11 @@ Variometer.input			= {-6000, -2000, -1000, 1000, 2000, 6000}
 Variometer.output			= {-1.0, -0.5, -0.29, 0.29, 0.5, 1.0}
 Variometer.controller		= controllers.Variometer
 ```
-**Achtung**
+>**Achtung:**
+Es gibt nur einige Instrumente bei denen die Werte in der Input/Output Spalte geändert werden können.
+Diese Instrumente haben bereits entsprechende Angaben in den mitgelieferten Profilen.
+
+>**Achtung:**
 Falls es sich bei den Instrument um ein Display oder Monitor handelt, muss in der Spalte „Asci“ der Haken gesetzt werden. Damit wird der an Ikarus gesendete Wert nicht verändert.
 
 In der Input Spalte kann ein Farbwert in Form eines HEX Wertes angegeben werden, z.B. 95E295  für ein Helles Grün.
