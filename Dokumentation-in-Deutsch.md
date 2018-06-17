@@ -615,7 +615,7 @@ Suchen Sie sich aus der Export Datei die ID der entsprechenden Funktion raus und
 In die Spalte „ID Fct“ können Sie einfach die entsprechende Beschreibung übernehmen.
 
 Im Normalfall können Sie die Default-Werte in der Input und Output Spalte belassen.
-Bei Instrumenten, die keinen linearen Verlauf der Skala haben, müssen in der Input und Output Spalte die Werte eingegeben werden, die den nicht linearen Verlauf beschreiben. 
+Bei einigen Instrumenten, kann hier eine Eingangswerte zu Ausgangswerte Zuweisung gemacht werden.
 
 Dazu folgendes Beispiel: A-10C Variometer (VVI), das Instrument hat eine positive und negative Skala mit nicht linearen Verlauf.
 
