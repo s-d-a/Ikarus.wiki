@@ -5,6 +5,7 @@ You get pre-configured solutions for these DCS modules:
 - AV-8B Night Attack
 - AJS37
 - BF-109-K
+- FA-18C Hornet
 - F-15C
 - F-5E
 - F-86F Sabre
