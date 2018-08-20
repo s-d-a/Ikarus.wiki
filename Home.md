@@ -1,7 +1,7 @@
 # Ikarus
 
 ## Version 1.1
-for Ikarus 1.3.x
+for Ikarus 1.4.x
 
 Copyright by HJP and tomcat97 (graphics)
 
