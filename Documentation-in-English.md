@@ -38,7 +38,7 @@ The latest version of Ikarus can be found on our GitHub page at https://github.c
 
 Download the appropriate version and extract the zip file to a location of your choice, eg "This PC → Documents".
 
-Ikarus does not need to be reinstalled, you can do it right after unzipping.
+Ikarus does not need to be installed, you can run it right after unzipping.
 
 For the displays Ikarus needs some special fonts. These are located in the subfolder Font and must be installed in Windows. Double-click on the font and then click on "Install".
 
