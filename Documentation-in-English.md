@@ -18,9 +18,9 @@
   * *[Switch](#Switch)*
   * *[Lamps](#Lamps)*
   * *[Accessoires](#Accessoires)*
-6. [Editing an existing Ikarus profile](#Editing_an_existing_Icarus_profile)
+6. [Editing an existing Ikarus profile](#Editing_an_existing_Ikarus_profile)
 7. [Provisions for the graphics used](#Provisions_for_the_graphics_used)
-8. [Windows screen settings and icarus configuration](#Windows_screen_settings_and_icarus_configuration)
+8. [Windows screen settings and Ikarus configuration](#Windows_screen_settings_and_ikarus_configuration)
 
 <a name="Instruction" />
 
@@ -34,7 +34,7 @@ In addition, there are different types of switches to communicate with the simul
 
 ## Download and setup
 
-The latest version of Ikarus can be found on our GitHub page at https://github.com/sda/Ikarus/archive/master.zip Marked as Stable Versions of Ikarus can be found on our GitHub page at Release ( https: // github. com / sda / icarus / releases ).
+The latest version of Ikarus can be found on our GitHub page at https://github.com/s-d-a/Ikarus/archive/master.zip Marked as Stable Versions of Ikarus can be found on our GitHub page at Release ( https://github.com/s-d-a/ikarus/releases ).
 
 Download the appropriate version and extract the zip file to a location of your choice, eg "This PC → Documents".
 
@@ -52,7 +52,7 @@ To do this 1. remove the hook and 2. click on "Run".
 When you first start, Windows Firewall asks if you want to allow Ikarus to communicate on your network. You should allow this, otherwise Ikarus can not receive data from DCS and send it to DCS.
 
 >**Attention**:
-For the operation of Ikarus a suitable export script is needed so that Icarus can get data from DCS. The best way to use our DCS ExportScript, which you can find on our GitHub page. https://github.com/sda/DCS-ExportScripts 
+For the operation of Ikarus a suitable export script is needed so that Ikarus can get data from DCS. The best way to use our DCS ExportScript, which you can find on our GitHub page. https://github.com/s-d-a/DCS-ExportScripts 
 
 <a name="Ikarus_overview" />
 
@@ -72,7 +72,7 @@ The "Add Record" and "Delete Record" buttons are used to create and remove new e
 
 The button "Capture" creates a screenshot of Ikarus.
 
-Icarus is terminated with the button "Exit".
+Ikarus is terminated with the button "Exit".
 
 The "Show Cockpit" button displays the cockpit panel of the loaded profile, changing the name of the button to "Close Cockpit". If you click on the "Close Cockpit" button, the cockpit panel is closed again.
 
@@ -206,7 +206,7 @@ The list of instrument functions includes the following columns.
 
 *Out °:* The angle around which the pointer has moved from the zero position.
 
-*Test:* If Icarus is in the "Editor Mode" (tab Configuration), the instrument function for the input value can be tested here by moving the slider. This makes it possible to determine, for example, which pointer the entry has. 
+*Test:* If Ikarus is in the "Editor Mode" (tab Configuration), the instrument function for the input value can be tested here by moving the slider. This makes it possible to determine, for example, which pointer the entry has. 
 <a name="Switch" />
 
 >**Attention:** The "In" and "Out °" columns only show values in "Editor Mode" when the corresponding test knob has been moved.
@@ -270,7 +270,7 @@ Clicking on the "Detail" button opens a small subwindow for easy definition of t
 
 After clicking on the folder icon, a file dialog opens for selecting the image file. Button Transfer: To apply the settings to the overview.
 
->**Attention:** For a switch function to be displayed and used in the detail window, it must be defined beforehand. See the DCS ExportScript documentation on "Creating an export file". https://github.com/sda/DCS-ExportScripts/wiki/Dokumentation-in-English For all modules supported by the DCS ExportScript, there is a matching file that comes with Ikarus. 
+>**Attention:** For a switch function to be displayed and used in the detail window, it must be defined beforehand. See the DCS ExportScript documentation on "Creating an export file". https://github.com/s-d-a/DCS-ExportScripts/wiki/Documentation-in-English#Create For all modules supported by the DCS ExportScript, there is a matching file that comes with Ikarus. 
 
 ###Overview of the switch types.###
 
@@ -348,7 +348,7 @@ Click on the button "Detail" to open a small subwindow for easy definition of th
 
 After clicking on the folder icon, a file dialog opens for selecting the image file. Button Transfer: To apply the settings to the overview.
 
->**Attention:** In order for a lamp function to be displayed and used in the detail window, this must be defined beforehand. See the DCS ExportScript documentation on "Creating an export file". https://github.com/sda/DCS-ExportScripts/wiki/Dokumentation-in-English For all modules supported by the DCS ExportScript, there is a matching file that comes with Ikarus. 
+>**Attention:** In order for a lamp function to be displayed and used in the detail window, this must be defined beforehand. See the DCS ExportScript documentation on "Creating an export file". https://github.com/s-d-a/DCS-ExportScripts/wiki/Documentation-in-English#Create For all modules supported by the DCS ExportScript, there is a matching file that comes with Ikarus. 
 
 <a name="Accessories" />
 
@@ -498,7 +498,7 @@ For switches and lamps, an orange frame is drawn around the object to make posit
 
 ## Create a new Ikarus profile
 
-To create a new Icarus profile, proceed as follows.
+To create a new Ikarus profile, proceed as follows.
 
 <a name="To_prepare" />
 
@@ -688,7 +688,7 @@ If you have made a mistake, open the detail window again and correct the setting
 
 The position, size and rotation of the accessory can be changed as described under Instruments. 
 
-<a name="Editing_an_existing_Icarus_profile" />
+<a name="Editing_an_existing_Ikarus_profile" />
 
 ## Editing an existing Ikarus profile
 
@@ -706,11 +706,11 @@ Graphics for switches must always be created in such a way that the base of the 
 
 For rotary encoders (Rotarys) and rotary switches (MultiSwiches) only one graphic is needed, as the graphic is only rotated here. Therefore, it is important that the graphic is square and the center of the knob is in the middle of the graphic.
 
-<a name="Windows_screen_settings_and_icarus_configuration" />
+<a name="Windows_screen_settings_and_ikarus_configuration" />
 
 ## Windows screen settings and Ikarus configuration
 
-Under Windows, monitors can be positioned differently. This then has a corresponding effect on the settings in Icarus.
+Under Windows, monitors can be positioned differently. This then has a corresponding effect on the settings in Ikarus.
 
 Here are two examples:
 
