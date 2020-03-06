@@ -17,7 +17,7 @@
   * *[Functions of instrument](#Functions_of_instrument)*
   * *[Switch](#Switch)*
   * *[Lamps](#Lamps)*
-  * *[Accessoires](#Accessoires)*
+  * *[Accessories](#Accessories)*
 6. [Editing an existing Ikarus profile](#Editing_an_existing_Ikarus_profile)
 7. [Provisions for the graphics used](#Provisions_for_the_graphics_used)
 8. [Windows screen settings and Ikarus configuration](#Windows_screen_settings_and_ikarus_configuration)
@@ -466,7 +466,7 @@ Pos. X / Pos. Y:* The vertical and horizontal position of the panel. The coordin
 
 After clicking on the folder icon, a file dialog opens for selecting the image file. Button Transfer: To apply the settings to the overview. 
 
->**Attention**: The panel background graphics should match the size specified in Width and Hight, otherwise the graphic will be cropped or the rest of the panel will be transparent.
+>**Attention**: The panel background graphics should match the size specified in Width and Height, otherwise the graphic will be cropped or the rest of the panel will be transparent.
 
 <a name="Log" />
 
@@ -552,11 +552,11 @@ You can also change the position, size and rotation of the instrument in the res
 
 ### Functions of instrument
 
-The data to be displayed by the instrument is set to the "Intrument function" tab.
+The data to be displayed by the instrument is set to the "Instrumentfunctions" tab.
 
 For this purpose, the instrument to be set must first be clicked.
 
-Then a new entry is created on the tab "Intrumentfunction" by clicking on the button "Add Record".
+Then a new entry is created on the tab "Instrumentfunctions" by clicking on the button "Add Record".
 
 By moving the slider you can see which instrument function this input value has.
 
@@ -568,7 +568,8 @@ Normally you can leave the default values ​​in the input and output column. 
 
 Example: A-10C Variometer (VVI), the instrument has a positive and negative scale with non-linear gradient.
 
-In the A-10C.lua ExportScript the following is noted for this instrument: [12] = "%.4f", -- Variometer (VVI) {-1.0, -0.5, -0.29, 0.29, 0.5, 1.0} {-6000, -2000, -1000, 1000, 2000, 6000}
+In the A-10C.lua ExportScript the following is noted for this instrument: 
+`[12] = "%.4f", -- Variometer (VVI) {-1.0, -0.5, -0.29, 0.29, 0.5, 1.0} {-6000, -2000, -1000, 1000, 2000, 6000}`
 
 We are interested in the information in the curly brackets. The first parenthesis block indicates the input values ​​and the second parenthesis block indicates what should be displayed. The content of the first brackets block can be adopted in the input column and only needs to be extended by a 0 in the middle.
 
@@ -578,20 +579,21 @@ This value must be transferred to the Output column. It is important that for ea
 
 Finally, the following should be in the input and output column.
 
-Input: -1.0, -0.5, -0.29, 0, 0.29, 0.5, 1.0 Output: -170, -85, -50, 0, 50, 85, 170
+Input: -1.0, -0.5, -0.29, 0, 0.29, 0.5, 1.0 
+Output: -170, -85, -50, 0, 50, 85, 170
 
 The number of values ​​in the input and output column must always match.
 
 If the corresponding values ​​do not exist in the ExportScript file, please refer to the mainpanel_ini.lua file of the module.
 
 The following example for the VVI of the A-10C:
-
+```lua
  Variometer = CreateGauge ()
- Variometer.  arg_number = 12
- Variometer.  input = { - 6000 , - 2000 , - 1000 , 1000 , 2000 , 6000 }
- Variometer.  output = { - 1.0 , - 0.5 , - 0.29 , 0.29 , 0.5 , 1.0 }
- Variometer.  controller = controllers.  variometers 
-
+ Variometer.arg_number = 12
+ Variometer.input = { - 6000 , - 2000 , - 1000 , 1000 , 2000 , 6000 }
+ Variometer.output = { - 1.0 , - 0.5 , - 0.29 , 0.29 , 0.5 , 1.0 }
+ Variometer.controller = controllers.  variometers 
+```
 >**Attention:** There are only a few instruments where the values in the Input/Output column can be changed.
 These instruments already have the corresponding information in the profiles supplied.
 
@@ -663,9 +665,9 @@ If you have made a mistake, open the detail window again and correct the setting
 
 The position, size and rotation of the lamp can be changed as described under Instruments. 
 
-<a name="Accessoires" />
+<a name="Accessories" />
 
-### Accessoires
+### Accessories
 
 Click on the button "Add Record" on the tab "Accessories".
 
