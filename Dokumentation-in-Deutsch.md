@@ -17,7 +17,7 @@
   * *[Funktionen eines Instrumentes](#Funktionen_eines_Instrumentes)*
   * *[Schalter](#Schalter)*
   * *[Lampen](#Lampen)*
-  * *[Accessoires](#Accessoires)*
+  * *[Accessories](#Accessories)*
 6. [Editieren eines vorhandenen Ikarus-Profils](#Editieren_eines_vorhandenen_Ikarus-Profils)
 7. [Bestimmungen für die verwendeten Grafiken](#Bestimmungen_für_die_verwendeten_Grafiken)
 8. [Windows Bildschirmeinstellungen und Ikarus Konfiguration](#Windows_Bildschirmeinstellungen_und_Ikarus_Konfiguration)
@@ -67,7 +67,7 @@ Am besten nutzen Sie unser DCS ExportScript, das Sie auf unsere GitHub Seite fin
 Das Ikarus Hauptfenster ist grob in drei Teile aufgeteilt.
 
 Ganz oben ist der Karteireiter-Bereich, zum Umschalten zwischen den einzelnen Bereichen.
-Es gibt hier die Karteireiter „Instruments“, „Intrumentfunction“, „Switches“, „Lamps“, „Accessories“, „Configuration“ und „Log“.
+Es gibt hier die Karteireiter „Instruments“, „Instrumentfunctions“, „Switches“, „Lamps“, „Accessories“, „Configuration“ und „Log“.
 
 [[images/Ikarus-Main-Menu.png]]
 
@@ -510,7 +510,7 @@ Button Transfer: Zum Übernehmen der Einstellungen in die Übersicht.
 
 
 >**Achtung:**
-Die Panel Hintergrundgrafiken sollten der in Width und Hight angegebenen Größe entsprechen, ansonsten wird die Grafik abgeschnitten oder der Rest des Panels transparent dargestellt.
+Die Panel Hintergrundgrafiken sollten der in Width und Height angegebenen Größe entsprechen, ansonsten wird die Grafik abgeschnitten oder der Rest des Panels transparent dargestellt.
 
 <a name="Log" />
 
@@ -602,11 +602,11 @@ Die Position, Größe und die Rotation des Instrumentes können sie auch bei den
 
 ### Funktionen eines Instrumentes
 
-Welche Daten das Instrument anzeigen soll, wird auf den Karteireiter „Intrumentfunction“ eingestellt. 
+Welche Daten das Instrument anzeigen soll, wird auf den Karteireiter „Instrumentfunctions“ eingestellt. 
 
 Dazu muss vorher das einzustellende Instrument angeklickt werden. 
 
-Anschließend wird auf dem Karteireiter „Intrumentfunction“ durch einen Klick auf den Button „Add Record“ ein neuer Eintrag erzeugt. 
+Anschließend wird auf dem Karteireiter „Instrumentfunctions“ durch einen Klick auf den Button „Add Record“ ein neuer Eintrag erzeugt. 
 
 Durch bewegen des Sliders sehen Sie auf welche Instrumenten Funktion dieser Eingangswert sich auswirkt.
 
@@ -639,10 +639,10 @@ Falls es die entsprechenden Werte nicht in der ExportScript Datei gibt, schauen 
 
 Folgendes Beispiel für das VVI der A-10C:
 ```lua
-Variometer					= CreateGauge()
+Variometer			= CreateGauge()
 Variometer.arg_number		= 12
-Variometer.input			= {-6000, -2000, -1000, 1000, 2000, 6000}
-Variometer.output			= {-1.0, -0.5, -0.29, 0.29, 0.5, 1.0}
+Variometer.input		= {-6000, -2000, -1000, 1000, 2000, 6000}
+Variometer.output		= {-1.0, -0.5, -0.29, 0.29, 0.5, 1.0}
 Variometer.controller		= controllers.Variometer
 ```
 >**Achtung:**
@@ -717,9 +717,9 @@ Falls sie einen Fehler gemacht haben, öffnen Sie das Detail-Fenster noch einmal
 
 Die Position, Größe und Rotation der Lampe lässt sich, wie unter Instrumente beschrieben, ändern.
 
-<a name="Accessoires" />
+<a name="Accessories" />
 
-### Accessoires
+### Accessories
 
 Auf dem Karteireiter „Accessories“ den Button „Add Record“ klicken.
 
